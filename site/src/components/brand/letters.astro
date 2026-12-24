@@ -4,7 +4,7 @@ type Props = Readonly<{ class?: string }>;
 const { class: className } = Astro.props;
 ---
 
-<svg viewBox="0 -78 444 276" class={className} aria-hidden="true">
+<svg viewBox="0 -78 444 276" class:list={['shared-letters', className]} aria-hidden="true">
   <path
     fill="currentColor"
     fill-rule="evenodd"

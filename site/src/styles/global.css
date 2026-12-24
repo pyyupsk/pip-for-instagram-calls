@@ -140,6 +140,30 @@
   }
 }
 
+/* An element with the same name on two pages moves from one place to the other. */
+@utility shared-letters {
+  view-transition-name: letters;
+}
+
+@utility shared-window {
+  view-transition-name: window;
+}
+
+::view-transition-group(*) {
+  animation-duration: 0.45s;
+  animation-timing-function: var(--ease-settle);
+}
+
+/* The old text is gone before the new text arrives, so the two never overlap. */
+::view-transition-old(root) {
+  animation-duration: 0.12s;
+}
+
+::view-transition-new(root) {
+  animation-delay: 0.12s;
+  animation-duration: 0.25s;
+}
+
 @layer base {
   body {
     -webkit-font-smoothing: antialiased;

@@ -1,8 +1,9 @@
 ---
+import Letters from '@/components/brand/letters.astro';
+import Window from '@/components/brand/window.astro';
 import Footer from '@/components/home/footer.astro';
 import Section from '@/components/privacy/section.astro';
 import Page from '@/layouts/page.astro';
-import wordmark from '../../../assets/logo/wordmark.svg?url';
 ---
 
 <Page
@@ -10,8 +11,9 @@ import wordmark from '../../../assets/logo/wordmark.svg?url';
   description="PiP for Instagram Calls collects no data. Read what the extension looks at on Instagram, why it needs each permission, and what this site does."
 >
   <header class="wrap pt-6">
-    <a href="/" class="inline-block py-2.5">
-      <img src={wordmark} alt="pip home" width="444" height="276" class="h-12 w-auto">
+    <a href="/" aria-label="pip home" class="relative inline-block">
+      <Letters class="h-14" />
+      <span class="on-the-dot"><Window class="w-full" /></span>
     </a>
   </header>
   <main class="wrap pt-16 lg:pt-24">
