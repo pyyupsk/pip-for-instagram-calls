@@ -6,7 +6,7 @@
   "scripts": {
     "build": "astro build",
     "check": "astro check && biome check",
-    "deploy": "astro build && cf deploy ./dist",
+    "deploy": "astro build && cf deploy --prebuilt",
     "dev": "astro dev",
     "format": "biome check --write",
     "preview": "astro preview"
@@ -20,6 +20,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/sitemap": "^3.7.8",
     "@biomejs/biome": "^2.6.12",
     "@pyyupsk/vite-fonts": "^0.4.2",

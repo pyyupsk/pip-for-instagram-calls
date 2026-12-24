@@ -17,6 +17,7 @@ async function injectIntoOpenCalls() {
 }
 
 async function openSite({ reason, previousVersion }: Browser.runtime.InstalledDetails) {
+  await browser.runtime.setUninstallURL(`${SITE}/goodbye/`);
   if (reason === 'install') await browser.tabs.create({ url: `${SITE}/welcome/` });
 
   const { version } = browser.runtime.getManifest();

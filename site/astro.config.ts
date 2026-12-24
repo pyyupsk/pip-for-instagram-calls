@@ -1,3 +1,4 @@
+import cloudflare from '@astrojs/cloudflare';
 import sitemap from '@astrojs/sitemap';
 import { fonts } from '@pyyupsk/vite-fonts/astro';
 import tailwindcss from '@tailwindcss/vite';
@@ -5,8 +6,10 @@ import { defineConfig } from 'astro/config';
 
 export default defineConfig({
   site: 'https://pip.fasu.dev',
+  adapter: cloudflare({ imageService: 'passthrough' }),
+  session: false,
   integrations: [
-    sitemap({ filter: (page) => !page.endsWith('/welcome/') }),
+    sitemap({ filter: (page) => !/\/(welcome|goodbye)\//.test(page) }),
     fonts({
       families: {
         sans: {
