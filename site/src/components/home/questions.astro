@@ -28,9 +28,9 @@ const QUESTIONS = [
     </div>
     <div class="border-line border-b md:col-span-3">
       {QUESTIONS.map(({ question, answer }, index) => (
-        <details class="border-line border-t py-5" open={index === 0}>
-          <summary class="cursor-pointer text-xl font-bold">{question}</summary>
-          <p class="text-mute max-w-2xl pt-2.5">{answer}</p>
+        <details class="unfold border-line border-t" open={index === 0}>
+          <summary class="cursor-pointer py-5 text-xl font-bold">{question}</summary>
+          <p class="text-mute max-w-2xl pb-5 text-pretty">{answer}</p>
         </details>
       ))}
     </div>

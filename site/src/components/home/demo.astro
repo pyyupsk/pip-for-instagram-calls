@@ -32,7 +32,7 @@ import Window from '@/components/brand/window.astro';
         <button
           type="button"
           data-pop
-          class="absolute top-5 right-5 z-20 flex h-12 cursor-pointer items-center gap-2 rounded-full bg-white pr-5 pl-3.5 text-base font-bold group-data-[tab=other]:hidden"
+          class="press absolute top-5 right-5 z-20 flex h-12 cursor-pointer items-center gap-2 rounded-full bg-white pr-5 pl-3.5 text-base font-bold group-data-[tab=other]:hidden"
         >
           <svg
             viewBox="0 0 24 24"
@@ -44,7 +44,10 @@ import Window from '@/components/brand/window.astro';
               d="M21 9V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10c0 1.1.9 2 2 2h4M14 13h6a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-6a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"
             ></path>
           </svg>
-          <span data-pop-label>Pop out</span>
+          <span class="grid *:col-start-1 *:row-start-1">
+            <span class="label-swap group-not-data-out:label-shown">Pop out</span>
+            <span class="label-swap group-data-out:label-shown">Put back</span>
+          </span>
         </button>
         <div
           class="hidden h-full gap-4 px-6 pt-10 group-data-[tab=other]:grid group-data-[tab=other]:content-start lg:px-32 lg:pt-20"

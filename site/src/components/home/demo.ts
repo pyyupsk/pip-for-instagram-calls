@@ -3,7 +3,6 @@ export {};
 const demo = document.querySelector<HTMLElement>('[data-demo]');
 const say = document.querySelector<HTMLElement>('[data-say]');
 const pop = document.querySelector<HTMLElement>('[data-pop]');
-const label = document.querySelector<HTMLElement>('[data-pop-label]');
 
 const LINES = {
   call: 'Click “Pop out” in the call.',
@@ -12,7 +11,7 @@ const LINES = {
   'other out': 'You switched tabs, and they are still there.',
 };
 
-if (demo && say && pop && label) {
+if (demo && say && pop) {
   const tabs = demo.querySelectorAll<HTMLElement>('[data-show]');
 
   const show = (tab: 'call' | 'other') => {
@@ -20,7 +19,6 @@ if (demo && say && pop && label) {
 
     demo.dataset.tab = tab;
     for (const button of tabs) button.ariaPressed = String(button.dataset.show === tab);
-    label.textContent = out ? 'Put back' : 'Pop out';
     say.textContent = LINES[out ? (`${tab} out` as const) : tab];
   };
 

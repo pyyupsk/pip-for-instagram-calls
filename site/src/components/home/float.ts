@@ -40,6 +40,7 @@ function corner(): Box {
 
 if (dot && perch && demo && seat && pip) {
   let early = Number.POSITIVE_INFINITY;
+  let perched = 1;
 
   // The window travels with the scroll: the "i", the button, the demo's call, the corner.
   const draw = () => {
@@ -59,21 +60,28 @@ if (dot && perch && demo && seat && pip) {
     pip.style.width = `${home.width}px`;
     pip.style.opacity = unseen && out > 0 ? String(out) : '1';
 
+    // It gives a little when it sits down on the button, and only on the way down.
+    const sitting = between(0, innerHeight * 0.4);
+    if (sitting === 1 && perched < 1 && scrollY < land && !still.matches) {
+      pip.firstElementChild?.animate(
+        { scale: ['1 1', '1.06 0.9', '0.98 1.03', '1 1'], transformOrigin: 'bottom' },
+        { duration: 320, easing: 'ease-out' },
+      );
+    }
+    perched = sitting;
+
     // Up to the demo it moves inside the page, so it never trails behind the text. After that it is fixed.
     const fixed = out > 0;
     const seated = seat.getBoundingClientRect();
     const box = fixed
       ? mix(seated, corner(), out)
-      : mix(
-          mix(home, perch.getBoundingClientRect(), between(0, innerHeight * 0.4)),
-          seated,
-          between(leave, land),
-        );
+      : mix(mix(home, perch.getBoundingClientRect(), sitting), seated, between(leave, land));
     const origin = fixed ? { left: 0, top: 0 } : home;
 
     pip.style.position = fixed ? 'fixed' : 'absolute';
     pip.style.transform = `translate(${box.left - origin.left}px, ${box.top - origin.top}px) scale(${box.width / home.width})`;
     pip.classList.toggle('drop-shadow-window', fixed);
+    pip.toggleAttribute('data-out', 'out' in demo.dataset);
   };
 
   if (!still.matches) {

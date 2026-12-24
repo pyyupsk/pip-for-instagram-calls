@@ -23,6 +23,19 @@
 
   --container-page: 70rem;
   --drop-shadow-window: 0 0.75rem 1.5rem rgb(0 0 0 / 0.2);
+  --ease-settle: cubic-bezier(0.2, 0, 0, 1);
+
+  --animate-blink: blink 6s 2s infinite;
+  @keyframes blink {
+    0%,
+    2.5%,
+    100% {
+      scale: 1 1;
+    }
+    1.2% {
+      scale: 1 0.1;
+    }
+  }
 }
 
 @utility wrap {
@@ -51,6 +64,79 @@
 
   @media (prefers-reduced-motion: reduce) {
     transition: none;
+  }
+}
+
+@utility transform-fill {
+  transform-box: fill-box;
+}
+
+@utility press {
+  transition: 0.15s ease-out;
+  transition-property: scale, background-color;
+
+  &:active {
+    scale: 0.96;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    scale: none;
+  }
+}
+
+@utility mouth {
+  transform-box: fill-box;
+  transform-origin: top;
+  transition: 0.3s var(--ease-settle);
+  transition-property: scale, opacity;
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+/* The old label leaves faster than the new one arrives. Hidden, so a screen reader hears one name. */
+@utility label-swap {
+  visibility: hidden;
+  opacity: 0;
+  translate: 0 -0.25rem;
+  transition: 0.12s ease-out;
+  transition-property: opacity, translate, visibility;
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+@utility label-shown {
+  visibility: visible;
+  opacity: 1;
+  translate: 0 0;
+  transition-duration: 0.18s;
+}
+
+/* Browsers without ::details-content open the answer at once. */
+@utility unfold {
+  interpolate-size: allow-keywords;
+
+  &::details-content {
+    height: 0;
+    overflow: clip;
+    opacity: 0;
+    transition: 0.25s var(--ease-settle);
+    transition-property: height, opacity, content-visibility;
+    transition-behavior: allow-discrete;
+  }
+
+  &[open]::details-content {
+    height: auto;
+    opacity: 1;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &::details-content {
+      transition: none;
+    }
   }
 }
 

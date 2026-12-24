@@ -5,18 +5,18 @@ import Button from '@/components/ui/button.astro';
 import { CHANGELOG_URL, PRIVACY_URL, SOURCE_URL, STORE_URL } from '@/links';
 ---
 
-<header class="wrap flex min-h-svh flex-col gap-6 pt-6 pb-11">
+<header class="wrap flex min-h-svh flex-col gap-6 pt-3.5 pb-11">
   <nav aria-label="Site" class="flex justify-end gap-6 font-medium">
-    <a href={CHANGELOG_URL} class="hover:underline">Changelog</a>
-    <a href={PRIVACY_URL} class="hover:underline">Privacy</a>
-    <a href={SOURCE_URL} class="hover:underline max-sm:hidden">GitHub</a>
+    <a href={CHANGELOG_URL} class="py-2.5 hover:underline">Changelog</a>
+    <a href={PRIVACY_URL} class="py-2.5 hover:underline">Privacy</a>
+    <a href={SOURCE_URL} class="py-2.5 hover:underline max-sm:hidden">GitHub</a>
   </nav>
   <div class="fit-wordmark relative mx-auto my-auto">
     <Letters class="w-full" />
     <div data-dot class="on-the-dot">
       <div
         data-window
-        class="pointer-events-none absolute top-0 left-0 z-10 w-full origin-top-left"
+        class="group pointer-events-none absolute top-0 left-0 z-10 w-full origin-top-left"
       >
         <Window class="w-full" />
       </div>
@@ -25,7 +25,7 @@ import { CHANGELOG_URL, PRIVACY_URL, SOURCE_URL, STORE_URL } from '@/links';
   <div class="flex flex-wrap items-end justify-between gap-x-14 gap-y-7">
     <div class="max-w-xl">
       <h1 class="text-title mb-4 font-extrabold text-balance">Switch tabs. They stay.</h1>
-      <p class="text-lead text-mute">
+      <p class="text-lead text-mute text-pretty">
         Pip keeps your Instagram video call in a small window on top of everything else you do.
       </p>
     </div>
