@@ -3,6 +3,8 @@ import { createPip, type PipFailure } from '@/lib/pip';
 import { pickVideo } from '@/utils/pick-video';
 import { findToolbarByIcon, findToolbarSlot } from '@/utils/toolbar-slot';
 
+const NOTICE_TIME = 6000;
+
 type Messages = Readonly<
   Record<PipFailure, string> & { enter: string; exit: string; unsupported: string }
 >;
@@ -50,13 +52,19 @@ function startSession(messages: Messages) {
     ui.host.style.display = 'inline-block';
   }
 
+  let noticeTimer: ReturnType<typeof setTimeout> | undefined;
+
   async function onToggle() {
+    clearTimeout(noticeTimer);
     ui.hideTooltip();
     ui.showNotice('');
     ui.setDisabled(true);
     const result = await pip.toggle();
     ui.setDisabled(false);
-    if (!result.ok) ui.showNotice(messages[result.error]);
+    if (result.ok) return;
+
+    ui.showNotice(messages[result.error]);
+    noticeTimer = setTimeout(() => ui.showNotice(''), NOTICE_TIME);
   }
 
   if (supported) {
@@ -72,6 +80,7 @@ function startSession(messages: Messages) {
   return {
     place,
     dispose() {
+      clearTimeout(noticeTimer);
       ui.button.removeEventListener('click', onToggle);
       pip.dispose();
       ui.dispose();

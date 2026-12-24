@@ -17,7 +17,7 @@ svg { width: 32px; height: 32px; transition: color 200ms cubic-bezier(.08, .52, 
 #tooltip::before { content: ''; position: absolute; top: -4.9px; left: calc(50% - 7px); width: 14px; height: 14px; border-radius: 3px 0 0; background: inherit; transform: rotate(45deg); }
 #tooltip span { position: relative; }
 @media (prefers-reduced-motion: reduce) { button::after, svg { transition: none; } }
-#notice { position: absolute; top: 48px; right: 0; width: max-content; max-width: min(280px, calc(100vw - 24px)); padding: 8px 12px; border-radius: 12px; color: #fff; background: #262626; }
+#notice { position: absolute; top: 48px; inset-inline-end: 0; width: max-content; max-width: min(280px, calc(100vw - 24px)); padding: 8px 12px; border-radius: 12px; color: #fff; background: #262626; }
 #notice:empty { display: none; }
 `;
 
