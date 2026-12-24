@@ -44,4 +44,4 @@ Instagram turns off the right-click menu and disables picture-in-picture on its 
 
 ## License
 
-[MIT](./LICENSE) License © 2026 [Pongsakorn Thipayanate](https://github.com/pyyupsk). Icon from [Lucide](https://lucide.dev), ISC License. [Privacy policy](https://fasu.dev/pip/privacy/). Not affiliated with Instagram or Meta.
+[MIT](./LICENSE) License © 2026 [Pongsakorn Thipayanate](https://github.com/pyyupsk). Icon from [Lucide](https://lucide.dev), ISC License. [Privacy policy](https://pip.fasu.dev/privacy/). Not affiliated with Instagram or Meta.

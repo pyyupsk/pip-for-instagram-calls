@@ -1,0 +1,10 @@
+---
+type Props = Readonly<{ title: string }>;
+
+const { title } = Astro.props;
+---
+
+<section class="border-line grid gap-x-16 gap-y-3 border-t py-9 md:grid-cols-5">
+  <h2 class="text-xl font-bold text-balance md:col-span-2">{title}</h2>
+  <div class="text-mute grid gap-4 text-pretty md:col-span-3"><slot /></div>
+</section>

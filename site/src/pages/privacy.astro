@@ -1,0 +1,83 @@
+---
+import Footer from '@/components/home/footer.astro';
+import Section from '@/components/privacy/section.astro';
+import Page from '@/layouts/page.astro';
+import wordmark from '../../../assets/logo/wordmark.svg?url';
+---
+
+<Page
+  title="Privacy Policy for PiP for Instagram Calls | pip"
+  description="PiP for Instagram Calls collects no data. Read what the extension looks at on Instagram, why it needs each permission, and what this site does."
+>
+  <header class="wrap pt-6">
+    <a href="/" class="inline-block py-2.5">
+      <img src={wordmark} alt="pip home" width="444" height="276" class="h-12 w-auto">
+    </a>
+  </header>
+  <main class="wrap pt-16 lg:pt-24">
+    <h1 class="text-title mb-5 font-extrabold text-balance">Your calls stay yours</h1>
+    <p class="text-lead text-mute max-w-2xl text-pretty">
+      This is the privacy policy for PiP for Instagram Calls. The extension does not collect, store,
+      sell or share any personal or usage data.
+    </p>
+    <p class="text-mute mt-5 mb-14 text-base">
+      Last updated <time datetime="2026-12-24">December 24, 2026</time>
+    </p>
+    <Section title="What the extension looks at">
+      <p>
+        On instagram.com, it checks the page address to know when you are in a call. During a call,
+        it looks at the page to find the call buttons and the video. It uses them only to place its
+        own button and to open the video in a small window.
+      </p>
+      <p>
+        This happens on your device. Nothing is saved, and nothing is sent to the developer or to
+        any other server.
+      </p>
+    </Section>
+    <Section title="What it leaves alone">
+      <p>
+        It does not read your messages, contacts or account details. It does not change your
+        microphone or camera. It has no account, analytics, advertising or tracking.
+      </p>
+    </Section>
+    <Section title="Why it asks for permissions">
+      <p>Access to instagram.com lets it add the button. It cannot run on any other site.</p>
+      <p>
+        The “scripting” permission adds the button to Instagram tabs that are already open when you
+        install or update the extension, or when the browser starts.
+      </p>
+    </Section>
+    <Section title="This website">
+      <p>
+        pip.fasu.dev sets no cookies and has no analytics or advertising. Its fonts and images come
+        from the site itself.
+      </p>
+      <p>
+        Cloudflare hosts the site. Like any web host, it receives your IP address and browser
+        details when you open a page. Its{' '}
+        <a
+          href="https://www.cloudflare.com/privacypolicy/"
+          class="text-ink underline underline-offset-4"
+          >privacy policy</a
+        >{' '}
+        explains how it handles them.
+      </p>
+    </Section>
+    <Section title="Other companies">
+      <p>
+        Instagram, a product of Meta, handles your call under its own privacy policy. The Chrome Web
+        Store, run by Google, handles the installation and updates.
+      </p>
+    </Section>
+    <Section title="Changes and questions">
+      <p>If this policy changes, the new version appears on this page with a new date.</p>
+      <p>
+        Send questions to{' '}
+        <a href="mailto:contact@fasu.dev" class="text-ink underline underline-offset-4"
+          >contact@fasu.dev</a
+        >.
+      </p>
+    </Section>
+  </main>
+  <Footer />
+</Page>
