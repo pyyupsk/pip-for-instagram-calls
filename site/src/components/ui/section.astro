@@ -1,0 +1,17 @@
+---
+type Props = Readonly<{ title: string; date?: Date }>;
+
+const { title, date } = Astro.props;
+---
+
+<section class="border-line grid gap-x-16 gap-y-3 border-t py-9 md:grid-cols-5">
+  <div class="md:col-span-2">
+    <h2 class="text-xl font-bold text-balance">{title}</h2>
+    {date && (
+      <time datetime={date.toISOString().slice(0, 10)} class="text-mute text-base">
+        {date.toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' })}
+      </time>
+    )}
+  </div>
+  <div class="text-mute grid gap-4 text-pretty md:col-span-3"><slot /></div>
+</section>

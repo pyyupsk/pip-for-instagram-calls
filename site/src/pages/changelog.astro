@@ -1,0 +1,62 @@
+---
+import Footer from '@/components/home/footer.astro';
+import Header from '@/components/ui/header.astro';
+import Section from '@/components/ui/section.astro';
+import Page from '@/layouts/page.astro';
+import { SOURCE_URL } from '@/links';
+
+const VERSIONS = [
+  {
+    version: '1.1.0',
+    date: '2026-12-24',
+    changes: [
+      'The button now sits next to the settings in calls in any language. Before, it looked for the English names of the call buttons first and could end up in the wrong place.',
+      'The button and its messages now appear in 45 languages. They follow the language of your browser.',
+      'The button has the same background as the other call buttons.',
+      'The extension has a new icon. Its name is pip.',
+      'A welcome page explains how to use the extension after you install it.',
+    ],
+  },
+  {
+    version: '1.0.1',
+    date: '2026-11-19',
+    changes: [
+      'The button works again if the small window fails to close. Before, it stayed disabled.',
+      'The button appears in every Instagram tab that was open when you installed the extension, so you do not have to reload.',
+    ],
+  },
+  {
+    version: '1.0.0',
+    date: '2026-10-25',
+    changes: [
+      'The first version. It adds a button to Instagram video calls that keeps the call in a small window while you use other tabs.',
+    ],
+  },
+];
+---
+
+<Page
+  title="Changelog for PiP for Instagram Calls | pip"
+  description="See what changed in each version of PiP for Instagram Calls, the Chrome extension that keeps Instagram video calls in a small window on top of your tabs."
+>
+  <Header />
+  <main class="wrap pt-16 lg:pt-24">
+    <h1 class="text-title mb-5 font-extrabold text-balance">What is new in pip</h1>
+    <p class="text-lead text-mute mb-14 max-w-2xl text-pretty">
+      Chrome updates the extension for you. For the full list of code changes, see the{' '}
+      <a href={`${SOURCE_URL}/releases`} class="text-ink underline underline-offset-4"
+        >releases on GitHub</a
+      >.
+    </p>
+    {VERSIONS.map(({ version, date, changes }) => (
+      <Section title={version} date={new Date(date)}>
+        <ul class="grid list-disc gap-4 pl-5">
+          {changes.map((change) => (
+            <li>{change}</li>
+          ))}
+        </ul>
+      </Section>
+    ))}
+  </main>
+  <Footer />
+</Page>

@@ -1,3 +1,9 @@
+import type { Browser } from 'wxt/browser';
+
+import { hasNewFeatures } from '@/utils/versions';
+
+const SITE = 'https://pip.fasu.dev';
+
 async function injectIntoOpenCalls() {
   const tabs = await browser.tabs.query({ url: 'https://www.instagram.com/*' });
   await Promise.all(
@@ -10,12 +16,17 @@ async function injectIntoOpenCalls() {
   );
 }
 
-async function welcome({ reason }: { reason: string }) {
-  if (reason === 'install') await browser.tabs.create({ url: 'https://pip.fasu.dev/welcome/' });
+async function openSite({ reason, previousVersion }: Browser.runtime.InstalledDetails) {
+  if (reason === 'install') await browser.tabs.create({ url: `${SITE}/welcome/` });
+
+  const { version } = browser.runtime.getManifest();
+  if (reason === 'update' && previousVersion && hasNewFeatures(previousVersion, version)) {
+    await browser.tabs.create({ url: `${SITE}/changelog/`, active: false });
+  }
 }
 
 export default defineBackground(() => {
   browser.runtime.onInstalled.addListener(injectIntoOpenCalls);
-  browser.runtime.onInstalled.addListener(welcome);
+  browser.runtime.onInstalled.addListener(openSite);
   browser.runtime.onStartup.addListener(injectIntoOpenCalls);
 });
