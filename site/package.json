@@ -9,7 +9,7 @@
     "deploy": "cf deploy --prebuilt",
     "dev": "astro dev",
     "format": "biome check --write",
-    "migrate": "cf d1 migrations apply b58562ca-926c-489d-a599-5711d1b423f5",
+    "migrate": "cf d1 migrations apply 7513f1c1-07ff-4406-8b52-9c33725a45f4",
     "preview": "astro preview",
     "smoke": "bun scripts/smoke.ts",
     "test": "bun test"
