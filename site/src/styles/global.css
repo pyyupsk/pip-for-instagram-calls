@@ -22,7 +22,6 @@
   --text-lead--line-height: 1.5;
 
   --container-page: 70rem;
-  --drop-shadow-window: 0 0.75rem 1.5rem rgb(0 0 0 / 0.2);
   --ease-settle: cubic-bezier(0.2, 0, 0, 1);
 
   --animate-blink: blink 6s 2s infinite;
@@ -60,11 +59,35 @@
 /* Only the position moves. Hiding is instant, or the window lingers on a tab that must not show it. */
 @utility glide {
   transition: 0.5s cubic-bezier(0.65, 0, 0.35, 1);
-  transition-property: top, left, width, max-width, margin, translate;
+  transition-property: top, left, width, max-width, margin, translate, --lift;
 
   @media (prefers-reduced-motion: reduce) {
     transition: none;
   }
+}
+
+/* How far the window is off the page, from 0 to 1. Registered, so CSS can fade it. */
+@property --lift {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+
+/* How much the window is scaled, so its shadow keeps one size. */
+@property --zoom {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 1;
+}
+
+@utility lift {
+  filter: drop-shadow(
+    0 calc(0.75rem / var(--zoom)) calc(1.5rem / var(--zoom)) rgb(0 0 0 / calc(0.2 * var(--lift)))
+  );
+}
+
+@utility lifted {
+  --lift: 1;
 }
 
 @utility transform-fill {

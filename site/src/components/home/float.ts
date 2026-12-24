@@ -1,42 +1,10 @@
-import Lenis from 'lenis';
-
-type Box = Readonly<{ left: number; top: number; width: number }>;
-
-const RATIO = 124 / 168;
+import { between, corner, lenis, mix, still } from '@/motion';
 
 const dot = document.querySelector<HTMLElement>('[data-dot]');
 const perch = document.querySelector<HTMLElement>('[data-perch]');
 const demo = document.querySelector<HTMLElement>('[data-demo]');
 const seat = document.querySelector<HTMLElement>('[data-seat]');
 const pip = document.querySelector<HTMLElement>('[data-window]');
-const narrow = matchMedia('(width < 40rem)');
-const still = matchMedia('(prefers-reduced-motion: reduce)');
-
-function between(from: number, to: number): number {
-  const t = Math.min(1, Math.max(0, (scrollY - from) / (to - from)));
-  if (still.matches) return Math.round(t);
-
-  return (1 - Math.cos(Math.PI * t)) / 2;
-}
-
-function mix(a: Box, b: Box, p: number): Box {
-  return {
-    left: a.left + (b.left - a.left) * p,
-    top: a.top + (b.top - a.top) * p,
-    width: a.width + (b.width - a.width) * p,
-  };
-}
-
-function corner(): Box {
-  const width = narrow.matches ? 120 : 208;
-  const gap = narrow.matches ? 14 : 28;
-
-  return {
-    left: document.documentElement.clientWidth - width - gap,
-    top: innerHeight - width * RATIO - gap,
-    width,
-  };
-}
 
 if (dot && perch && demo && seat && pip) {
   let early = Number.POSITIVE_INFINITY;
@@ -80,15 +48,13 @@ if (dot && perch && demo && seat && pip) {
 
     pip.style.position = fixed ? 'fixed' : 'absolute';
     pip.style.transform = `translate(${box.left - origin.left}px, ${box.top - origin.top}px) scale(${box.width / home.width})`;
-    pip.classList.toggle('drop-shadow-window', fixed);
+    // Popped out in the demo, it already has its full shadow when it leaves.
+    pip.style.setProperty('--lift', String(fixed && 'out' in demo.dataset ? 1 : out));
+    pip.style.setProperty('--zoom', String(box.width / home.width));
     pip.toggleAttribute('data-out', 'out' in demo.dataset);
   };
 
-  if (!still.matches) {
-    // Eases the mouse wheel only. Touch keeps the phone's own scrolling.
-    new Lenis({ autoRaf: true, lerp: 0.12 }).on('scroll', draw);
-  }
-
+  lenis?.on('scroll', draw);
   addEventListener('scroll', draw, { passive: true });
   new ResizeObserver(draw).observe(document.documentElement);
   demo.addEventListener('click', () => {

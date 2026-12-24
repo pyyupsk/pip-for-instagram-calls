@@ -15,7 +15,14 @@ import Page from '@/layouts/page.astro';
     <div
       class="wrap grid min-h-svh place-content-center justify-items-center gap-6 py-16 text-center"
     >
-      <Window class="w-52 lg:w-64" />
+      <div data-place class="relative aspect-42/31 w-52 lg:w-64">
+        <div
+          data-window
+          class="pointer-events-none absolute top-0 left-0 z-10 w-full origin-top-left"
+        >
+          <Window class="w-full" />
+        </div>
+      </div>
       <h1 class="text-title font-extrabold text-balance">Pip is ready to float</h1>
       <p class="text-lead text-mute max-w-xl text-pretty">
         Start a video call on Instagram and look at the top right corner. It works in tabs you
@@ -27,3 +34,5 @@ import Page from '@/layouts/page.astro';
   </main>
   <Footer />
 </Page>
+
+<script src="../components/welcome/float.ts"></script>
