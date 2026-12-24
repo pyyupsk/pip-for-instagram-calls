@@ -6,6 +6,15 @@ import icon from '../../../assets/logo/mark-small.svg?url';
 // Google does not know these two codes, so they get the closest ones it does know.
 const HREFLANG: Record<string, string> = { 'es-419': 'es-mx', fil: 'tl' };
 
+const PREFETCH = {
+  prefetch: [
+    {
+      where: { and: [{ href_matches: '/*' }, { not: { href_matches: '/' } }] },
+      eagerness: 'moderate',
+    },
+  ],
+};
+
 type Props = Readonly<{ title: string; description: string; hidden?: boolean }>;
 
 const { title, description, hidden = false } = Astro.props;
@@ -61,6 +70,8 @@ const image = new URL('/og.png', Astro.site);
       content="The word pip, with a smiling video window as the dot of the i"
     >
     <meta name="twitter:card" content="summary_large_image">
+    {/* Fetches a page when the pointer rests on its link. "/" depends on the cookie, so it waits. */}
+    <script is:inline type="speculationrules" set:html={JSON.stringify(PREFETCH)} />
     <slot name="head" />
   </head>
   <body class="text-lg wrap-anywhere">
