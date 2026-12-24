@@ -17,6 +17,8 @@ export default defineConfig({
           family: 'Figtree',
           weights: ['variable'],
           subsets: ['latin', 'latin-ext'],
+          // Never swaps the font under text that is already on the screen.
+          display: 'optional',
           variable: '--font-sans',
           // On Linux, system-ui can pick a handwriting font for Arabic.
           fallback: ['Noto Sans Arabic', 'system-ui', 'sans-serif'],
