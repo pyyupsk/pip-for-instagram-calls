@@ -13,7 +13,7 @@ export const POST: APIRoute = async ({ request, redirect }) => {
   if (
     typeof reason !== 'string' ||
     typeof text !== 'string' ||
-    !REASONS.some((known) => known === reason)
+    !(REASONS as readonly string[]).includes(reason)
   ) {
     return new Response('Go back and pick a reason.', { status: 400 });
   }
