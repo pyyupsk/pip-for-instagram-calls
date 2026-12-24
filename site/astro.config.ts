@@ -6,7 +6,7 @@ import { defineConfig } from 'astro/config';
 export default defineConfig({
   site: 'https://pip.fasu.dev',
   integrations: [
-    sitemap(),
+    sitemap({ filter: (page) => !page.endsWith('/welcome/') }),
     fonts({
       families: {
         sans: {
