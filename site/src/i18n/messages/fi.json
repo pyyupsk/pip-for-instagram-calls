@@ -5,12 +5,12 @@
     "source": "Lähdekoodi",
     "language": "Kieli"
   },
-  "legal": "Ei yhteydessä Instagramiin tai Metaan, eivätkä ne tue tai sponsoroi tätä laajennusta. Instagram on Meta Platforms, Inc:n tavaramerkki.",
+  "legal": "Ei yhteydessä Instagram-palveluun tai Metaan, eivätkä ne tue tai sponsoroi tätä laajennusta. Instagram on Meta Platforms, Inc:n tavaramerkki.",
   "home": {
     "title": "Kuva kuvassa Instagram-videopuheluille",
     "description": "Lisää kuva kuvassa Instagram-videopuheluihin Chromessa. Puhelu pysyy pienessä ikkunassa kaikkien välilehtien ja sovellusten päällä. Ilmainen, ei tiliä eikä seurantaa.",
     "headline": "Vaihda välilehteä.\nPuhelu pysyy.",
-    "lead": "PiP Instagram-puheluille lisää kuva kuvassa -tilan Instagramin videopuheluihin. Puhelu pysyy pienessä ikkunassa kaiken muun päällä.",
+    "lead": "PiP Instagram-puheluille lisää kuva kuvassa -tilan Instagram-videopuheluihin. Puhelu pysyy pienessä ikkunassa kaiken muun päällä.",
     "install": "Lisää Chromeen",
     "price": "Ilmainen, tietokoneen Chromeen"
   },
@@ -67,7 +67,7 @@
   "welcome": {
     "title": "Tervetuloa: PiP Instagram-puheluille",
     "headline": "Pip on valmis kellumaan",
-    "lead": "PiP Instagram-puheluille on asennettu. Aloita videopuhelu Instagramissa ja katso oikeaan yläkulmaan. Se toimii myös jo avoinna olleissa välilehdissä, joten mitään ei tarvitse ladata uudelleen.",
+    "lead": "PiP Instagram-puheluille on asennettu. Aloita videopuhelu Instagram-palvelussa ja katso oikeaan yläkulmaan. Se toimii myös jo avoinna olleissa välilehdissä, joten mitään ei tarvitse ladata uudelleen.",
     "open": "Avaa Instagram"
   },
   "goodbye": {

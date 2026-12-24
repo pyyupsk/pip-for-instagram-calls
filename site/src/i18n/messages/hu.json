@@ -5,7 +5,7 @@
     "source": "Forráskód",
     "language": "Nyelv"
   },
-  "legal": "Nem áll kapcsolatban az Instagrammal vagy a Metával, és azok nem támogatják és nem szponzorálják. Az Instagram a Meta Platforms, Inc. védjegye.",
+  "legal": "Nem áll kapcsolatban az Instagram szolgáltatással vagy a Metával, és azok nem támogatják és nem szponzorálják. Az Instagram a Meta Platforms, Inc. védjegye.",
   "home": {
     "title": "Kép a képben Instagram-videohívásokhoz",
     "description": "Kép a képben mód Instagram-videohívásokhoz a Chrome-ban. A hívás kis ablakban marad minden lap és alkalmazás felett. Ingyenes, fiók és követés nélkül.",
@@ -67,7 +67,7 @@
   "welcome": {
     "title": "Üdvözöl a(z) PiP Instagram-hívásokhoz",
     "headline": "Pip készen áll a lebegésre",
-    "lead": "A(z) PiP Instagram-hívásokhoz telepítve van. Indíts videohívást az Instagramon, és nézd meg a jobb felső sarkot. A már nyitott lapokon is működik, így semmit sem kell újratölteni.",
+    "lead": "A(z) PiP Instagram-hívásokhoz telepítve van. Indíts videohívást az Instagram oldalán, és nézd meg a jobb felső sarkot. A már nyitott lapokon is működik, így semmit sem kell újratölteni.",
     "open": "Instagram megnyitása"
   },
   "goodbye": {

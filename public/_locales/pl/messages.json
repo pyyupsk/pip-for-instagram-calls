@@ -1,9 +1,9 @@
 {
   "name": {
-    "message": "PiP do rozmów na Instagramie"
+    "message": "PiP do rozmów w serwisie Instagram"
   },
   "description": {
-    "message": "Obraz w obrazie (PiP) do rozmów wideo na Instagramie. Wideo zostaje w pływającym oknie, gdy korzystasz z innych kart."
+    "message": "Obraz w obrazie (PiP) do rozmów wideo w serwisie Instagram. Wideo zostaje w pływającym oknie, gdy korzystasz z innych kart."
   },
   "enter": {
     "message": "Włącz obraz w obrazie"

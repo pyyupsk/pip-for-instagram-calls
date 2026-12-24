@@ -5,12 +5,12 @@
     "source": "Izvorni kod",
     "language": "Jezik"
   },
-  "legal": "Nije povezano s Instagramom ni tvrtkom Meta, niti ga oni podržavaju ili sponzoriraju. Instagram je zaštitni znak tvrtke Meta Platforms, Inc.",
+  "legal": "Nije povezano s platformom Instagram ni tvrtkom Meta, niti ga oni podržavaju ili sponzoriraju. Instagram je zaštitni znak tvrtke Meta Platforms, Inc.",
   "home": {
-    "title": "Slika u slici za videopozive na Instagramu",
-    "description": "Dodajte sliku u slici videopozivima na Instagramu u Chromeu. Poziv ostaje u malom prozoru iznad svih kartica i aplikacija. Besplatno, bez računa i bez praćenja.",
+    "title": "Slika u slici za videopozive na platformi Instagram",
+    "description": "Dodajte sliku u slici videopozivima na platformi Instagram u Chromeu. Poziv ostaje u malom prozoru iznad svih kartica i aplikacija. Besplatno, bez računa i bez praćenja.",
     "headline": "Promijenite karticu.\nPoziv ostaje.",
-    "lead": "PiP za Instagram pozive dodaje sliku u slici videopozivima na Instagramu. Poziv ostaje u malom prozoru iznad svega što radite.",
+    "lead": "PiP za Instagram pozive dodaje sliku u slici videopozivima na platformi Instagram. Poziv ostaje u malom prozoru iznad svega što radite.",
     "install": "Dodaj u Chrome",
     "price": "Besplatno, za Chrome na računalu"
   },
@@ -47,7 +47,7 @@
     "title": "Pitanja",
     "list": [
       {
-        "question": "Zašto slika u slici ne radi u pozivima na Instagramu?",
+        "question": "Zašto slika u slici ne radi u pozivima na platformi Instagram?",
         "answer": "Instagram je isključuje za video u pozivu, zajedno s izbornikom desnog klika. Chrome i dalje može prikazati taj video u malom prozoru, ali stranica nema gumb za to. Ovo proširenje dodaje gumb."
       },
       {
@@ -67,7 +67,7 @@
   "welcome": {
     "title": "Dobro došli u PiP za Instagram pozive",
     "headline": "Pip je spreman za plutanje",
-    "lead": "Proširenje PiP za Instagram pozive je instalirano. Započnite videopoziv na Instagramu i pogledajte gore desno. Radi i u karticama koje su već bile otvorene, pa ništa ne treba ponovno učitavati.",
+    "lead": "Proširenje PiP za Instagram pozive je instalirano. Započnite videopoziv na platformi Instagram i pogledajte gore desno. Radi i u karticama koje su već bile otvorene, pa ništa ne treba ponovno učitavati.",
     "open": "Otvori Instagram"
   },
   "goodbye": {

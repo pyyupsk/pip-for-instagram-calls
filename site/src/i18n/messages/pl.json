@@ -5,12 +5,12 @@
     "source": "Kod źródłowy",
     "language": "Język"
   },
-  "legal": "Rozszerzenie nie jest powiązane z Instagramem ani firmą Meta, nie jest też przez nie wspierane ani sponsorowane. Instagram jest znakiem towarowym Meta Platforms, Inc.",
+  "legal": "Rozszerzenie nie jest powiązane z serwisem Instagram ani firmą Meta, nie jest też przez nie wspierane ani sponsorowane. Instagram jest znakiem towarowym Meta Platforms, Inc.",
   "home": {
-    "title": "Obraz w obrazie do rozmów wideo na Instagramie",
-    "description": "Dodaj obraz w obrazie do rozmów wideo na Instagramie w Chrome. Rozmowa zostaje w małym oknie nad każdą kartą i aplikacją. Za darmo, bez konta i bez śledzenia.",
+    "title": "Obraz w obrazie do rozmów wideo w serwisie Instagram",
+    "description": "Dodaj obraz w obrazie do rozmów wideo w serwisie Instagram w Chrome. Rozmowa zostaje w małym oknie nad każdą kartą i aplikacją. Za darmo, bez konta i bez śledzenia.",
     "headline": "Zmień kartę.\nRozmowa zostaje.",
-    "lead": "PiP do rozmów na Instagramie dodaje obraz w obrazie do rozmów wideo na Instagramie. Rozmowa zostaje w małym oknie nad wszystkim, co robisz.",
+    "lead": "PiP do rozmów w serwisie Instagram dodaje obraz w obrazie do rozmów wideo w serwisie Instagram. Rozmowa zostaje w małym oknie nad wszystkim, co robisz.",
     "install": "Dodaj do Chrome",
     "price": "Za darmo, do Chrome na komputerze"
   },
@@ -47,7 +47,7 @@
     "title": "Pytania",
     "list": [
       {
-        "question": "Dlaczego obraz w obrazie nie działa w rozmowach na Instagramie?",
+        "question": "Dlaczego obraz w obrazie nie działa w rozmowach w serwisie Instagram?",
         "answer": "Instagram wyłącza go dla wideo w rozmowie, razem z menu prawego przycisku myszy. Chrome nadal może pokazać to wideo w małym oknie, ale na stronie nie ma do tego przycisku. To rozszerzenie go dodaje."
       },
       {
@@ -65,15 +65,15 @@
     ]
   },
   "welcome": {
-    "title": "Witamy w PiP do rozmów na Instagramie",
+    "title": "Witamy w PiP do rozmów w serwisie Instagram",
     "headline": "Pip jest gotowy do pływania",
-    "lead": "Rozszerzenie PiP do rozmów na Instagramie jest zainstalowane. Zacznij rozmowę wideo na Instagramie i spójrz w prawy górny róg. Działa też w kartach, które były już otwarte, więc nie trzeba niczego odświeżać.",
+    "lead": "Rozszerzenie PiP do rozmów w serwisie Instagram jest zainstalowane. Zacznij rozmowę wideo w serwisie Instagram i spójrz w prawy górny róg. Działa też w kartach, które były już otwarte, więc nie trzeba niczego odświeżać.",
     "open": "Otwórz Instagram"
   },
   "goodbye": {
-    "title": "Do widzenia, PiP do rozmów na Instagramie",
+    "title": "Do widzenia, PiP do rozmów w serwisie Instagram",
     "headline": "Pip opuścił rozmowę",
-    "lead": "Rozszerzenie PiP do rozmów na Instagramie zostało usunięte z Chrome.",
+    "lead": "Rozszerzenie PiP do rozmów w serwisie Instagram zostało usunięte z Chrome.",
     "restore": "Usunięte przez pomyłkę? Dodaj je ponownie",
     "question": "Dlaczego je usuwasz?",
     "reasons": {

@@ -20,4 +20,6 @@ test.each(readdirSync(ROOT))('%s is complete and fits the store', async (locale)
   expect(Object.values(messages).every(({ message }) => message.trim() !== '')).toBe(true);
   expect(messages.name?.message.length).toBeLessThanOrEqual(75);
   expect(messages.description?.message.length).toBeLessThanOrEqual(132);
+  // Meta does not allow a changed form of its name, such as "Instagramu".
+  expect(JSON.stringify(messages)).not.toMatch(/Instagram\p{Script=Latin}/u);
 });

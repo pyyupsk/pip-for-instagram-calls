@@ -5,12 +5,12 @@
     "source": "Zdrojový kód",
     "language": "Jazyk"
   },
-  "legal": "Nie sme spojení s Instagramom ani spoločnosťou Meta a ani jedna z nich toto rozšírenie neschvaľuje ani nesponzoruje. Instagram je ochranná známka spoločnosti Meta Platforms, Inc.",
+  "legal": "Nie sme spojení so službou Instagram ani spoločnosťou Meta a ani jedna z nich toto rozšírenie neschvaľuje ani nesponzoruje. Instagram je ochranná známka spoločnosti Meta Platforms, Inc.",
   "home": {
-    "title": "Obraz v obraze pre videohovory na Instagrame",
-    "description": "Pridajte k videohovorom na Instagrame obraz v obraze v Chrome. Hovor zostane v malom okne nad všetkými kartami a aplikáciami. Zadarmo, bez účtu a bez sledovania.",
+    "title": "Obraz v obraze pre videohovory v službe Instagram",
+    "description": "Pridajte k videohovorom v službe Instagram obraz v obraze v Chrome. Hovor zostane v malom okne nad všetkými kartami a aplikáciami. Zadarmo, bez účtu a bez sledovania.",
     "headline": "Prepnite kartu.\nHovor zostane.",
-    "lead": "PiP pre hovory na Instagrame pridáva obraz v obraze k videohovorom na Instagrame. Hovor zostane v malom okne nad všetkým, čo robíte.",
+    "lead": "PiP pre hovory v službe Instagram pridáva obraz v obraze k videohovorom v službe Instagram. Hovor zostane v malom okne nad všetkým, čo robíte.",
     "install": "Pridať do Chromu",
     "price": "Zadarmo, pre Chrome v počítači"
   },
@@ -47,7 +47,7 @@
     "title": "Otázky",
     "list": [
       {
-        "question": "Prečo v hovoroch na Instagrame nefunguje obraz v obraze?",
+        "question": "Prečo v hovoroch v službe Instagram nefunguje obraz v obraze?",
         "answer": "Instagram ho pri videu v hovore vypína, rovnako ako ponuku pravého tlačidla. Chrome dokáže video v malom okne stále zobraziť, ale stránka na to nemá tlačidlo. Toto rozšírenie ho pridáva."
       },
       {
@@ -65,15 +65,15 @@
     ]
   },
   "welcome": {
-    "title": "Víta vás PiP pre hovory na Instagrame",
+    "title": "Víta vás PiP pre hovory v službe Instagram",
     "headline": "Pip je pripravený plávať",
-    "lead": "Rozšírenie PiP pre hovory na Instagrame je nainštalované. Začnite videohovor na Instagrame a pozrite sa vpravo hore. Funguje aj na kartách, ktoré už boli otvorené, takže netreba nič načítať znova.",
+    "lead": "Rozšírenie PiP pre hovory v službe Instagram je nainštalované. Začnite videohovor v službe Instagram a pozrite sa vpravo hore. Funguje aj na kartách, ktoré už boli otvorené, takže netreba nič načítať znova.",
     "open": "Otvoriť Instagram"
   },
   "goodbye": {
-    "title": "Lúči sa PiP pre hovory na Instagrame",
+    "title": "Lúči sa PiP pre hovory v službe Instagram",
     "headline": "Pip opustil hovor",
-    "lead": "Rozšírenie PiP pre hovory na Instagrame bolo z Chromu odstránené.",
+    "lead": "Rozšírenie PiP pre hovory v službe Instagram bolo z Chromu odstránené.",
     "restore": "Odstránené omylom? Pridajte ho znova",
     "question": "Prečo ste ho odstránili?",
     "reasons": {

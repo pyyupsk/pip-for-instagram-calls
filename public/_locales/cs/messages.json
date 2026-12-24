@@ -1,9 +1,9 @@
 {
   "name": {
-    "message": "PiP pro hovory na Instagramu"
+    "message": "PiP pro hovory ve službě Instagram"
   },
   "description": {
-    "message": "Obraz v obraze (PiP) pro videohovory na Instagramu. Video zůstane v plovoucím okně, i když používáte jiné karty."
+    "message": "Obraz v obraze (PiP) pro videohovory ve službě Instagram. Video zůstane v plovoucím okně, i když používáte jiné karty."
   },
   "enter": {
     "message": "Zapnout obraz v obraze"

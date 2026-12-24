@@ -47,4 +47,6 @@ test.each(LOCALES)('%s has every text', async (locale) => {
   expect(shape(messages)).toEqual(shape(en));
   expect(messages.home.title.length).toBeLessThanOrEqual(60);
   expect(messages.home.description.length).toBeLessThanOrEqual(200);
+  // Meta does not allow a changed form of its name, such as "Instagramu".
+  expect(JSON.stringify(messages)).not.toMatch(/Instagram\p{Script=Latin}/u);
 });
