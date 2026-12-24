@@ -20,5 +20,5 @@
   "sortPackageJson": {
     "sortScripts": true
   },
-  "ignorePatterns": ["**/.output/**", "**/.wxt/**", "**/node_modules/**"]
+  "ignorePatterns": ["**/.output/**", "**/.wxt/**", "**/node_modules/**", "site/**"]
 }

@@ -1,0 +1,39 @@
+---
+import Letters from '@/components/brand/letters.astro';
+import Window from '@/components/brand/window.astro';
+import Button from '@/components/ui/button.astro';
+import { CHANGELOG_URL, PRIVACY_URL, SOURCE_URL, STORE_URL } from '@/links';
+---
+
+<header class="wrap flex min-h-svh flex-col gap-6 pt-6 pb-11">
+  <nav aria-label="Site" class="flex justify-end gap-6 font-medium">
+    <a href={CHANGELOG_URL} class="hover:underline">Changelog</a>
+    <a href={PRIVACY_URL} class="hover:underline">Privacy</a>
+    <a href={SOURCE_URL} class="hover:underline max-sm:hidden">GitHub</a>
+  </nav>
+  <div class="fit-wordmark relative mx-auto my-auto">
+    <Letters class="w-full" />
+    <div data-dot class="on-the-dot">
+      <div
+        data-window
+        class="pointer-events-none absolute top-0 left-0 z-10 w-full origin-top-left"
+      >
+        <Window class="w-full" />
+      </div>
+    </div>
+  </div>
+  <div class="flex flex-wrap items-end justify-between gap-x-14 gap-y-7">
+    <div class="max-w-xl">
+      <h1 class="text-title mb-4 font-extrabold text-balance">Switch tabs. They stay.</h1>
+      <p class="text-lead text-mute">
+        Pip keeps your Instagram video call in a small window on top of everything else you do.
+      </p>
+    </div>
+    <div class="grid gap-2.5 max-sm:w-full">
+      <Button href={STORE_URL}>Add to Chrome</Button>
+      <p class="text-mute text-base">Free, for Chrome on a computer</p>
+    </div>
+  </div>
+</header>
+
+<script src="./float.ts"></script>

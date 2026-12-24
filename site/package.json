@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "pip-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "astro build",
+    "check": "astro check && biome check",
+    "deploy": "astro build && cf deploy ./dist",
+    "dev": "astro dev",
+    "format": "biome check --write",
+    "preview": "astro preview"
+  },
+  "overrides": {
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@biomejs/biome": "^2.6.12",
+    "@pyyupsk/vite-fonts": "^0.4.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.3",
+    "cf": "^1.4.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "5"
+  }
+}

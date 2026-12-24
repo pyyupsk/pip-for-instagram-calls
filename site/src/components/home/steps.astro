@@ -1,0 +1,83 @@
+---
+const STEPS = [
+  {
+    title: 'Start a video call',
+    text: 'On instagram.com, in Chrome. The button is not there before the call starts.',
+  },
+  {
+    title: 'Click the button in the corner',
+    text: 'It is at the top right of the call, next to the settings.',
+  },
+  {
+    title: 'Go to any tab or app',
+    text: 'The video floats on top. Move it or resize it. Click again to put it back.',
+  },
+];
+---
+
+<section class="bg-ink py-20 text-white lg:py-32">
+  <div class="wrap grid items-center gap-x-20 gap-y-14 md:grid-cols-2">
+    <div>
+      <h2 class="text-section mb-10 font-extrabold text-balance">How to pop it out</h2>
+      <ol class="grid gap-8">
+        {STEPS.map(({ title, text }, index) => (
+          <li class="flex gap-5">
+            <span class="text-mute-on-ink text-2xl font-extrabold" aria-hidden="true">
+              {index + 1}
+            </span>
+            <div>
+              <h3 class="text-2xl font-extrabold tracking-tight">{title}</h3>
+              <p class="text-mute-on-ink mt-1.5">{text}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+    <figure class="bg-ink-soft flex h-80 flex-col items-end rounded-3xl p-6 lg:h-110 lg:p-10">
+      <div class="flex gap-3 lg:gap-4">
+        <span class="text-ink grid size-16 place-items-center rounded-full bg-white lg:size-20">
+          <svg
+            viewBox="0 0 24 24"
+            class="size-8 fill-none stroke-current stroke-2 lg:size-10"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linejoin="round"
+              d="M21 9V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10c0 1.1.9 2 2 2h4M14 13h6a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-6a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"
+            ></path>
+          </svg>
+        </span>
+        <span class="grid size-16 place-items-center rounded-full bg-white/18 lg:size-20">
+          <svg
+            viewBox="0 0 24 24"
+            class="size-8 fill-none stroke-current stroke-2 lg:size-10"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linejoin="round"
+              d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"
+            ></path>
+            <circle cx="12" cy="12" r="3"></circle>
+          </svg>
+        </span>
+        <span class="grid size-16 place-items-center rounded-full bg-white/18 lg:size-20">
+          <svg
+            viewBox="0 0 24 24"
+            class="size-8 fill-none stroke-current stroke-2 lg:size-10"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M14 4h6v6m0-6-7 7M10 20H4v-6m0 6 7-7"
+            ></path>
+          </svg>
+        </span>
+      </div>
+      <figcaption class="text-mute-on-ink mt-auto w-full">
+        The top right corner of a call. The first button is the one this extension adds. In a real
+        call it matches the others.
+      </figcaption>
+    </figure>
+  </div>
+</section>

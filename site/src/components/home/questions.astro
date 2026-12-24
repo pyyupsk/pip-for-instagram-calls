@@ -1,0 +1,38 @@
+---
+import Button from '@/components/ui/button.astro';
+import { STORE_URL } from '@/links';
+
+const QUESTIONS = [
+  {
+    question: 'I installed it and nothing changed',
+    answer:
+      'That is normal. The button only appears during a call, at the top right of the call page.',
+  },
+  {
+    question: 'Can it show a voice call?',
+    answer: 'No. The window shows video, so the other person’s camera has to be on.',
+  },
+  {
+    question: 'Can you see my calls?',
+    answer:
+      'No. Everything happens in your browser. The extension has no account and no tracking, and it sends nothing anywhere.',
+  },
+];
+---
+
+<section class="py-20 lg:py-32">
+  <div class="wrap grid gap-x-16 gap-y-10 md:grid-cols-5">
+    <div class="md:col-span-2">
+      <h2 class="text-section mb-7 font-extrabold">Questions</h2>
+      <Button href={STORE_URL}>Add to Chrome</Button>
+    </div>
+    <div class="border-line border-b md:col-span-3">
+      {QUESTIONS.map(({ question, answer }, index) => (
+        <details class="border-line border-t py-5" open={index === 0}>
+          <summary class="cursor-pointer text-xl font-bold">{question}</summary>
+          <p class="text-mute max-w-2xl pt-2.5">{answer}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

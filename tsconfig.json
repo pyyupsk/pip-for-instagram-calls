@@ -1,5 +1,6 @@
 {
   "extends": "./.wxt/tsconfig.json",
+  "exclude": ["site", "node_modules", ".output"],
   "compilerOptions": {
     "types": ["bun"]
   }

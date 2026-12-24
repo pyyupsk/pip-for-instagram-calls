@@ -1,0 +1,12 @@
+---
+type Props = Readonly<{ href: string }>;
+
+const { href } = Astro.props;
+---
+
+<a
+  {href}
+  class="bg-ink hover:bg-ink-soft inline-flex min-h-14 items-center justify-center rounded-2xl px-7 font-bold text-white transition-colors max-sm:w-full"
+>
+  <slot />
+</a>
