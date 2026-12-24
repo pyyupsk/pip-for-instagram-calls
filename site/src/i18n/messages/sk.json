@@ -1,0 +1,95 @@
+{
+  "name": "PiP pre hovory na Instagrame",
+  "nav": {
+    "changelog": "Novinky",
+    "privacy": "Súkromie",
+    "source": "Zdrojový kód",
+    "language": "Jazyk"
+  },
+  "legal": "Nie sme spojení s Instagramom ani spoločnosťou Meta a ani jedna z nich toto rozšírenie neschvaľuje ani nesponzoruje. Instagram je ochranná známka spoločnosti Meta Platforms, Inc.",
+  "home": {
+    "title": "Obraz v obraze pre videohovory na Instagrame",
+    "description": "Pridajte k videohovorom na Instagrame obraz v obraze v Chrome. Hovor zostane v malom okne nad všetkými kartami a aplikáciami. Zadarmo, bez účtu a bez sledovania.",
+    "headline": "Prepnite kartu.\nHovor zostane.",
+    "lead": "PiP pre hovory na Instagrame pridáva obraz v obraze k videohovorom na Instagrame. Hovor zostane v malom okne nad všetkým, čo robíte.",
+    "install": "Pridať do Chromu",
+    "price": "Zadarmo, pre Chrome v počítači"
+  },
+  "demo": {
+    "title": "Vyskúšajte to tu",
+    "call": "Videohovor",
+    "other": "Iná karta",
+    "popOut": "Vysunúť",
+    "putBack": "Vrátiť",
+    "sayCall": "V hovore kliknite na „Vysunúť“.",
+    "sayCallOut": "Okno teraz pláva. Otvorte druhú kartu.",
+    "sayOther": "Hovor stále prebieha, ale nevidíte ho. Vráťte sa a vysuňte ho.",
+    "sayOtherOut": "Prepli ste kartu a hovor je stále viditeľný."
+  },
+  "steps": {
+    "title": "Ako hovor vysunúť",
+    "list": [
+      {
+        "title": "Začnite videohovor",
+        "text": "Na instagram.com v Chrome. Kým sa hovor nezačne, tlačidlo tam nie je."
+      },
+      {
+        "title": "Kliknite na tlačidlo v rohu",
+        "text": "Je v hovore vpravo hore, vedľa nastavení."
+      },
+      {
+        "title": "Prejdite na ľubovoľnú kartu alebo do aplikácie",
+        "text": "Video pláva navrchu. Presuňte ho alebo zmeňte jeho veľkosť. Ďalším kliknutím ho vrátite."
+      }
+    ],
+    "caption": "Pravý horný roh hovoru. Prvé tlačidlo pridáva toto rozšírenie. V skutočnom hovore vyzerá rovnako ako ostatné."
+  },
+  "questions": {
+    "title": "Otázky",
+    "list": [
+      {
+        "question": "Prečo v hovoroch na Instagrame nefunguje obraz v obraze?",
+        "answer": "Instagram ho pri videu v hovore vypína, rovnako ako ponuku pravého tlačidla. Chrome dokáže video v malom okne stále zobraziť, ale stránka na to nemá tlačidlo. Toto rozšírenie ho pridáva."
+      },
+      {
+        "question": "Rozšírenie mám nainštalované a nič sa nezmenilo",
+        "answer": "To je v poriadku. Tlačidlo sa objaví len počas hovoru, vpravo hore na stránke hovoru."
+      },
+      {
+        "question": "Funguje to s hlasovým hovorom?",
+        "answer": "Nie. Okno zobrazuje video, takže druhá osoba musí mať zapnutú kameru."
+      },
+      {
+        "question": "Vidíte moje hovory?",
+        "answer": "Nie. Všetko sa deje vo vašom prehliadači. Rozšírenie nemá účet ani sledovanie a nikam nič neposiela."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Víta vás PiP pre hovory na Instagrame",
+    "headline": "Pip je pripravený plávať",
+    "lead": "Rozšírenie PiP pre hovory na Instagrame je nainštalované. Začnite videohovor na Instagrame a pozrite sa vpravo hore. Funguje aj na kartách, ktoré už boli otvorené, takže netreba nič načítať znova.",
+    "open": "Otvoriť Instagram"
+  },
+  "goodbye": {
+    "title": "Lúči sa PiP pre hovory na Instagrame",
+    "headline": "Pip opustil hovor",
+    "lead": "Rozšírenie PiP pre hovory na Instagrame bolo z Chromu odstránené.",
+    "restore": "Odstránené omylom? Pridajte ho znova",
+    "question": "Prečo ste ho odstránili?",
+    "reasons": {
+      "button": "Tlačidlo sa mi nepodarilo nájsť",
+      "broken": "V mojom hovore to nefungovalo",
+      "unneeded": "Teraz ho nepotrebujem",
+      "other": "Niečo iné"
+    },
+    "detail": "Čo sa stalo? Pole môžete nechať prázdne.",
+    "send": "Odoslať odpoveď",
+    "stored": "Ukladá sa len dôvod, váš text a dátum. Nepíšte, prosím, mená ani iné osobné údaje."
+  },
+  "thanks": {
+    "headline": "Ďakujeme",
+    "lead": "Vaša odpoveď dorazila. Túto kartu môžete zavrieť.",
+    "home": "Prejsť na úvodnú stránku"
+  }
+}

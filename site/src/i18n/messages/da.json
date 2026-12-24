@@ -1,0 +1,95 @@
+{
+  "name": "PiP til Instagram-opkald",
+  "nav": {
+    "changelog": "Nyheder",
+    "privacy": "Privatliv",
+    "source": "Kildekode",
+    "language": "Sprog"
+  },
+  "legal": "Ikke tilknyttet, godkendt eller sponsoreret af Instagram eller Meta. Instagram er et varemærke tilhørende Meta Platforms, Inc.",
+  "home": {
+    "title": "Billede i billede til Instagram-videoopkald",
+    "description": "Føj billede i billede til Instagram-videoopkald i Chrome. Opkaldet bliver i et lille vindue oven på alle faner og apps. Gratis, uden konto og uden sporing.",
+    "headline": "Skift fane.\nOpkaldet bliver.",
+    "lead": "PiP til Instagram-opkald føjer billede i billede til Instagram-videoopkald. Opkaldet bliver i et lille vindue oven på alt det andet, du laver.",
+    "install": "Føj til Chrome",
+    "price": "Gratis, til Chrome på computeren"
+  },
+  "demo": {
+    "title": "Prøv det her",
+    "call": "Videoopkald",
+    "other": "En anden fane",
+    "popOut": "Løsn",
+    "putBack": "Sæt tilbage",
+    "sayCall": "Klik på “Løsn” i opkaldet.",
+    "sayCallOut": "Nu svæver det. Åbn den anden fane.",
+    "sayOther": "Opkaldet er stadig i gang, men du kan ikke se det. Gå tilbage, og løsn det.",
+    "sayOtherOut": "Du skiftede fane, og opkaldet er der stadig."
+  },
+  "steps": {
+    "title": "Sådan løsner du opkaldet",
+    "list": [
+      {
+        "title": "Start et videoopkald",
+        "text": "På instagram.com i Chrome. Knappen er der ikke, før opkaldet starter."
+      },
+      {
+        "title": "Klik på knappen i hjørnet",
+        "text": "Den er øverst til højre i opkaldet, ved siden af indstillingerne."
+      },
+      {
+        "title": "Gå til en hvilken som helst fane eller app",
+        "text": "Videoen svæver ovenpå. Flyt den, eller skift størrelse. Klik igen for at sætte den tilbage."
+      }
+    ],
+    "caption": "Øverste højre hjørne af et opkald. Den første knap er den, udvidelsen tilføjer. I et rigtigt opkald ligner den de andre."
+  },
+  "questions": {
+    "title": "Spørgsmål",
+    "list": [
+      {
+        "question": "Hvorfor virker billede i billede ikke i Instagram-opkald?",
+        "answer": "Instagram slår det fra for videoen i opkaldet sammen med højrekliksmenuen. Chrome kan stadig vise videoen i et lille vindue, men siden har ingen knap til det. Denne udvidelse tilføjer knappen."
+      },
+      {
+        "question": "Jeg installerede den, og intet ændrede sig",
+        "answer": "Det er normalt. Knappen vises kun under et opkald, øverst til højre på opkaldssiden."
+      },
+      {
+        "question": "Virker det med et taleopkald?",
+        "answer": "Nej. Vinduet viser video, så den anden persons kamera skal være tændt."
+      },
+      {
+        "question": "Kan I se mine opkald?",
+        "answer": "Nej. Alt sker i din browser. Udvidelsen har ingen konto og ingen sporing, og den sender ikke noget nogen steder hen."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Velkommen til PiP til Instagram-opkald",
+    "headline": "Pip er klar til at svæve",
+    "lead": "PiP til Instagram-opkald er installeret. Start et videoopkald på Instagram, og se øverst til højre. Det virker også i faner, du allerede havde åbne, så du behøver ikke genindlæse noget.",
+    "open": "Åbn Instagram"
+  },
+  "goodbye": {
+    "title": "Farvel fra PiP til Instagram-opkald",
+    "headline": "Pip har forladt opkaldet",
+    "lead": "PiP til Instagram-opkald er fjernet fra Chrome.",
+    "restore": "Fjernet ved en fejl? Tilføj den igen",
+    "question": "Hvorfor fjernede du den?",
+    "reasons": {
+      "button": "Jeg kunne ikke finde knappen",
+      "broken": "Den virkede ikke i mit opkald",
+      "unneeded": "Jeg har ikke brug for den nu",
+      "other": "Noget andet"
+    },
+    "detail": "Hvad skete der? Du kan lade feltet være tomt.",
+    "send": "Send svar",
+    "stored": "Kun årsagen, din tekst og datoen gemmes. Skriv ikke navne eller andre personlige oplysninger."
+  },
+  "thanks": {
+    "headline": "Tak",
+    "lead": "Dit svar er modtaget. Du kan lukke denne fane.",
+    "home": "Gå til forsiden"
+  }
+}

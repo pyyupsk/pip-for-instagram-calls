@@ -1,0 +1,95 @@
+{
+  "name": "PiP para llamadas de Instagram",
+  "nav": {
+    "changelog": "Novedades",
+    "privacy": "Privacidad",
+    "source": "Código fuente",
+    "language": "Idioma"
+  },
+  "legal": "Sin relación con Instagram ni Meta, que no respaldan ni patrocinan esta extensión. Instagram es una marca de Meta Platforms, Inc.",
+  "home": {
+    "title": "Imagen en imagen para videollamadas de Instagram",
+    "description": "Añade imagen en imagen a las videollamadas de Instagram en Chrome. La llamada sigue en una ventana pequeña sobre todas las pestañas y aplicaciones. Gratis, sin cuenta ni rastreo.",
+    "headline": "Cambia de pestaña.\nLa llamada sigue.",
+    "lead": "PiP para llamadas de Instagram añade imagen en imagen a las videollamadas de Instagram. La llamada sigue en una ventana pequeña por encima de todo lo que hagas.",
+    "install": "Añadir a Chrome",
+    "price": "Gratis, para Chrome en el ordenador"
+  },
+  "demo": {
+    "title": "Pruébalo aquí",
+    "call": "Videollamada",
+    "other": "Otra pestaña",
+    "popOut": "Sacar",
+    "putBack": "Devolver",
+    "sayCall": "Haz clic en «Sacar» en la llamada.",
+    "sayCallOut": "Ya está flotando. Ahora abre la otra pestaña.",
+    "sayOther": "La llamada sigue, pero no la ves. Vuelve y sácala.",
+    "sayOtherOut": "Has cambiado de pestaña y la llamada sigue ahí."
+  },
+  "steps": {
+    "title": "Cómo sacar la llamada",
+    "list": [
+      {
+        "title": "Empieza una videollamada",
+        "text": "En instagram.com, en Chrome. El botón no aparece antes de que empiece la llamada."
+      },
+      {
+        "title": "Haz clic en el botón de la esquina",
+        "text": "Está arriba a la derecha de la llamada, junto a los ajustes."
+      },
+      {
+        "title": "Ve a cualquier pestaña o aplicación",
+        "text": "El vídeo flota por encima. Muévelo o cambia su tamaño. Haz clic otra vez para devolverlo."
+      }
+    ],
+    "caption": "La esquina superior derecha de una llamada. El primer botón es el que añade esta extensión. En una llamada real es igual que los demás."
+  },
+  "questions": {
+    "title": "Preguntas",
+    "list": [
+      {
+        "question": "¿Por qué no funciona imagen en imagen en las llamadas de Instagram?",
+        "answer": "Instagram la desactiva en el vídeo de la llamada, junto con el menú del clic derecho. Chrome aún puede mostrar ese vídeo en una ventana pequeña, pero la página no tiene un botón para hacerlo. Esta extensión añade el botón."
+      },
+      {
+        "question": "La he instalado y no ha cambiado nada",
+        "answer": "Es normal. El botón solo aparece durante una llamada, arriba a la derecha de la página."
+      },
+      {
+        "question": "¿Funciona con llamadas de voz?",
+        "answer": "No. La ventana muestra vídeo, así que la otra persona tiene que tener la cámara encendida."
+      },
+      {
+        "question": "¿Podéis ver mis llamadas?",
+        "answer": "No. Todo ocurre en tu navegador. La extensión no tiene cuenta ni rastreo, y no envía nada a ningún sitio."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Te damos la bienvenida a PiP para llamadas de Instagram",
+    "headline": "Pip está listo para flotar",
+    "lead": "PiP para llamadas de Instagram está instalado. Empieza una videollamada en Instagram y mira arriba a la derecha. También funciona en las pestañas que ya tenías abiertas, así que no hay que recargar nada.",
+    "open": "Abrir Instagram"
+  },
+  "goodbye": {
+    "title": "Adiós de parte de PiP para llamadas de Instagram",
+    "headline": "Pip ha salido de la llamada",
+    "lead": "PiP para llamadas de Instagram se ha eliminado de Chrome.",
+    "restore": "¿Fue sin querer? Vuelve a añadirlo",
+    "question": "¿Por qué lo has eliminado?",
+    "reasons": {
+      "button": "No encontré el botón",
+      "broken": "No funcionó en mi llamada",
+      "unneeded": "Ahora no lo necesito",
+      "other": "Otro motivo"
+    },
+    "detail": "¿Qué ha pasado? Puedes dejarlo en blanco.",
+    "send": "Enviar respuesta",
+    "stored": "Solo se guardan el motivo, tu texto y la fecha. No escribas nombres ni otros datos personales."
+  },
+  "thanks": {
+    "headline": "Gracias",
+    "lead": "Tu respuesta ha llegado. Puedes cerrar esta pestaña.",
+    "home": "Ir a la página de inicio"
+  }
+}

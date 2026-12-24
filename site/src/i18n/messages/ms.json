@@ -1,0 +1,95 @@
+{
+  "name": "PiP untuk Panggilan Instagram",
+  "nav": {
+    "changelog": "Apa yang baharu",
+    "privacy": "Privasi",
+    "source": "Kod sumber",
+    "language": "Bahasa"
+  },
+  "legal": "Tiada kaitan dengan Instagram atau Meta dan tidak disokong atau ditaja oleh mereka. Instagram ialah tanda dagangan Meta Platforms, Inc.",
+  "home": {
+    "title": "Gambar dalam gambar untuk panggilan video Instagram",
+    "description": "Tambahkan gambar dalam gambar pada panggilan video Instagram dalam Chrome. Panggilan kekal dalam tetingkap kecil di atas semua tab dan aplikasi. Percuma, tanpa akaun atau penjejakan.",
+    "headline": "Tukar tab.\nPanggilan kekal.",
+    "lead": "PiP untuk Panggilan Instagram menambahkan gambar dalam gambar pada panggilan video Instagram. Panggilan kekal dalam tetingkap kecil di atas apa sahaja yang anda buat.",
+    "install": "Tambahkan pada Chrome",
+    "price": "Percuma, untuk Chrome pada komputer"
+  },
+  "demo": {
+    "title": "Cuba di sini",
+    "call": "Panggilan video",
+    "other": "Tab lain",
+    "popOut": "Keluarkan",
+    "putBack": "Kembalikan",
+    "sayCall": "Klik “Keluarkan” dalam panggilan.",
+    "sayCallOut": "Kini ia terapung. Buka tab yang lain.",
+    "sayOther": "Panggilan masih berjalan, tetapi anda tidak nampak. Kembali dan keluarkannya.",
+    "sayOtherOut": "Anda bertukar tab, dan panggilan masih di sini."
+  },
+  "steps": {
+    "title": "Cara mengeluarkan panggilan",
+    "list": [
+      {
+        "title": "Mulakan panggilan video",
+        "text": "Di instagram.com, dalam Chrome. Butang tidak muncul sebelum panggilan bermula."
+      },
+      {
+        "title": "Klik butang di penjuru",
+        "text": "Ia berada di kanan atas panggilan, di sebelah tetapan."
+      },
+      {
+        "title": "Pergi ke mana-mana tab atau aplikasi",
+        "text": "Video terapung di atas. Alihkan atau ubah saiznya. Klik sekali lagi untuk mengembalikannya."
+      }
+    ],
+    "caption": "Penjuru kanan atas panggilan. Butang pertama ialah butang yang ditambahkan oleh sambungan ini. Dalam panggilan sebenar, rupanya sama seperti butang lain."
+  },
+  "questions": {
+    "title": "Soalan",
+    "list": [
+      {
+        "question": "Mengapa gambar dalam gambar tidak berfungsi dalam panggilan Instagram?",
+        "answer": "Instagram mematikannya untuk video panggilan, bersama menu klik kanan. Chrome masih boleh menunjukkan video itu dalam tetingkap kecil, tetapi halaman tiada butang untuknya. Sambungan ini menambahkan butang itu."
+      },
+      {
+        "question": "Saya sudah memasangnya tetapi tiada yang berubah",
+        "answer": "Itu biasa. Butang hanya muncul semasa panggilan, di kanan atas halaman panggilan."
+      },
+      {
+        "question": "Bolehkah digunakan untuk panggilan suara?",
+        "answer": "Tidak. Tetingkap menunjukkan video, jadi kamera pihak satu lagi mesti dihidupkan."
+      },
+      {
+        "question": "Bolehkah kamu melihat panggilan saya?",
+        "answer": "Tidak. Semuanya berlaku dalam pelayar anda. Sambungan ini tiada akaun, tiada penjejakan dan tidak menghantar apa-apa ke mana-mana."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Selamat datang ke PiP untuk Panggilan Instagram",
+    "headline": "Pip sedia untuk terapung",
+    "lead": "PiP untuk Panggilan Instagram telah dipasang. Mulakan panggilan video di Instagram dan lihat penjuru kanan atas. Ia juga berfungsi dalam tab yang sudah dibuka, jadi tidak perlu memuat semula.",
+    "open": "Buka Instagram"
+  },
+  "goodbye": {
+    "title": "Selamat tinggal daripada PiP untuk Panggilan Instagram",
+    "headline": "Pip telah keluar daripada panggilan",
+    "lead": "PiP untuk Panggilan Instagram telah dialih keluar daripada Chrome.",
+    "restore": "Tersilap alih keluar? Tambahkan semula",
+    "question": "Mengapa anda mengalih keluarnya?",
+    "reasons": {
+      "button": "Saya tidak jumpa butangnya",
+      "broken": "Ia tidak berfungsi dalam panggilan saya",
+      "unneeded": "Saya tidak memerlukannya sekarang",
+      "other": "Sebab lain"
+    },
+    "detail": "Apa yang berlaku? Boleh dibiarkan kosong.",
+    "send": "Hantar jawapan",
+    "stored": "Hanya sebab, teks anda dan tarikh disimpan. Jangan tulis nama atau maklumat peribadi lain."
+  },
+  "thanks": {
+    "headline": "Terima kasih",
+    "lead": "Jawapan anda telah diterima. Anda boleh menutup tab ini.",
+    "home": "Pergi ke halaman utama"
+  }
+}

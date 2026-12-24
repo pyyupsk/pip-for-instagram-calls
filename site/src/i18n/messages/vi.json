@@ -1,0 +1,95 @@
+{
+  "name": "PiP cho cuộc gọi Instagram",
+  "nav": {
+    "changelog": "Mới",
+    "privacy": "Quyền riêng tư",
+    "source": "Mã nguồn",
+    "language": "Ngôn ngữ"
+  },
+  "legal": "Không liên kết với Instagram hay Meta và không được họ chứng thực hay tài trợ. Instagram là nhãn hiệu của Meta Platforms, Inc.",
+  "home": {
+    "title": "Hình trong hình cho cuộc gọi video Instagram",
+    "description": "Thêm hình trong hình vào cuộc gọi video Instagram trong Chrome. Cuộc gọi ở lại trong cửa sổ nhỏ trên mọi thẻ và ứng dụng. Miễn phí, không cần tài khoản, không theo dõi.",
+    "headline": "Chuyển thẻ.\nCuộc gọi vẫn ở đó.",
+    "lead": "PiP cho cuộc gọi Instagram thêm hình trong hình vào cuộc gọi video Instagram. Cuộc gọi ở lại trong cửa sổ nhỏ phía trên mọi việc bạn làm.",
+    "install": "Thêm vào Chrome",
+    "price": "Miễn phí, cho Chrome trên máy tính"
+  },
+  "demo": {
+    "title": "Thử ngay tại đây",
+    "call": "Cuộc gọi video",
+    "other": "Thẻ khác",
+    "popOut": "Tách ra",
+    "putBack": "Đưa về",
+    "sayCall": "Nhấp vào “Tách ra” trong cuộc gọi.",
+    "sayCallOut": "Cửa sổ đang nổi. Giờ hãy mở thẻ kia.",
+    "sayOther": "Cuộc gọi vẫn tiếp tục nhưng bạn không thấy. Hãy quay lại và tách nó ra.",
+    "sayOtherOut": "Bạn đã chuyển thẻ và cuộc gọi vẫn ở đây."
+  },
+  "steps": {
+    "title": "Cách tách cuộc gọi ra",
+    "list": [
+      {
+        "title": "Bắt đầu cuộc gọi video",
+        "text": "Trên instagram.com, trong Chrome. Nút chưa xuất hiện trước khi cuộc gọi bắt đầu."
+      },
+      {
+        "title": "Nhấp vào nút ở góc",
+        "text": "Nút nằm ở góc trên bên phải cuộc gọi, cạnh phần cài đặt."
+      },
+      {
+        "title": "Chuyển sang bất kỳ thẻ hay ứng dụng nào",
+        "text": "Video nổi ở trên cùng. Bạn có thể di chuyển hoặc đổi kích thước. Nhấp lần nữa để đưa về chỗ cũ."
+      }
+    ],
+    "caption": "Góc trên bên phải của cuộc gọi. Nút đầu tiên là nút do tiện ích này thêm vào. Trong cuộc gọi thật, nó trông giống các nút khác."
+  },
+  "questions": {
+    "title": "Câu hỏi",
+    "list": [
+      {
+        "question": "Tại sao hình trong hình không hoạt động trong cuộc gọi Instagram?",
+        "answer": "Instagram tắt tính năng này với video trong cuộc gọi, cùng với menu chuột phải. Chrome vẫn có thể hiện video đó trong cửa sổ nhỏ, nhưng trang không có nút để làm việc này. Tiện ích này thêm nút đó."
+      },
+      {
+        "question": "Tôi đã cài mà không có gì thay đổi",
+        "answer": "Điều đó là bình thường. Nút chỉ xuất hiện trong lúc gọi, ở góc trên bên phải trang cuộc gọi."
+      },
+      {
+        "question": "Có dùng được với cuộc gọi thoại không?",
+        "answer": "Không. Cửa sổ hiển thị video, nên camera của người kia phải đang bật."
+      },
+      {
+        "question": "Các bạn có xem được cuộc gọi của tôi không?",
+        "answer": "Không. Mọi thứ diễn ra trong trình duyệt của bạn. Tiện ích không có tài khoản, không theo dõi và không gửi gì đi đâu cả."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Chào mừng bạn đến với PiP cho cuộc gọi Instagram",
+    "headline": "Pip đã sẵn sàng nổi lên",
+    "lead": "PiP cho cuộc gọi Instagram đã được cài đặt. Hãy bắt đầu cuộc gọi video trên Instagram và nhìn góc trên bên phải. Tiện ích hoạt động cả trong các thẻ đã mở sẵn, nên không cần tải lại gì.",
+    "open": "Mở Instagram"
+  },
+  "goodbye": {
+    "title": "Tạm biệt từ PiP cho cuộc gọi Instagram",
+    "headline": "Pip đã rời cuộc gọi",
+    "lead": "PiP cho cuộc gọi Instagram đã được xóa khỏi Chrome.",
+    "restore": "Bạn xóa nhầm? Thêm lại tại đây",
+    "question": "Vì sao bạn xóa?",
+    "reasons": {
+      "button": "Tôi không tìm thấy nút",
+      "broken": "Không hoạt động trong cuộc gọi của tôi",
+      "unneeded": "Hiện tôi không cần",
+      "other": "Lý do khác"
+    },
+    "detail": "Chuyện gì đã xảy ra? Bạn có thể để trống.",
+    "send": "Gửi câu trả lời",
+    "stored": "Chỉ lưu lý do, nội dung bạn viết và ngày. Vui lòng không ghi tên hay thông tin cá nhân khác."
+  },
+  "thanks": {
+    "headline": "Cảm ơn bạn",
+    "lead": "Đã nhận được câu trả lời. Bạn có thể đóng thẻ này.",
+    "home": "Đến trang chủ"
+  }
+}

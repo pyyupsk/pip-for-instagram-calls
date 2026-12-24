@@ -1,0 +1,95 @@
+{
+  "name": "Instagram Aramaları için PiP",
+  "nav": {
+    "changelog": "Yenilikler",
+    "privacy": "Gizlilik",
+    "source": "Kaynak kodu",
+    "language": "Dil"
+  },
+  "legal": "Instagram veya Meta ile bağlantılı değildir, onlar tarafından onaylanmamış ve desteklenmemiştir. Instagram, Meta Platforms, Inc. şirketinin ticari markasıdır.",
+  "home": {
+    "title": "Instagram görüntülü aramaları için pencere içinde pencere",
+    "description": "Chrome’da Instagram görüntülü aramalarına pencere içinde pencere ekleyin. Arama, her sekmenin ve uygulamanın üstünde küçük bir pencerede kalır. Ücretsiz, hesap ve izleme yok.",
+    "headline": "Sekme değiştirin.\nArama kalır.",
+    "lead": "Instagram Aramaları için PiP, Instagram görüntülü aramalarına pencere içinde pencere ekler. Arama, yaptığınız her şeyin üstünde küçük bir pencerede kalır.",
+    "install": "Chrome’a ekle",
+    "price": "Ücretsiz, bilgisayardaki Chrome için"
+  },
+  "demo": {
+    "title": "Burada deneyin",
+    "call": "Görüntülü arama",
+    "other": "Başka sekme",
+    "popOut": "Dışarı al",
+    "putBack": "Geri koy",
+    "sayCall": "Aramada “Dışarı al” düğmesini tıklayın.",
+    "sayCallOut": "Pencere artık yüzüyor. Şimdi diğer sekmeyi açın.",
+    "sayOther": "Arama sürüyor ama onu görmüyorsunuz. Geri dönüp dışarı alın.",
+    "sayOtherOut": "Sekme değiştirdiniz, arama hâlâ burada."
+  },
+  "steps": {
+    "title": "Arama nasıl dışarı alınır",
+    "list": [
+      {
+        "title": "Görüntülü arama başlatın",
+        "text": "Chrome’da, instagram.com adresinde. Arama başlamadan düğme görünmez."
+      },
+      {
+        "title": "Köşedeki düğmeyi tıklayın",
+        "text": "Aramanın sağ üstünde, ayarların yanındadır."
+      },
+      {
+        "title": "Herhangi bir sekmeye veya uygulamaya geçin",
+        "text": "Video üstte kalır. Taşıyın veya yeniden boyutlandırın. Geri koymak için düğmeyi yeniden tıklayın."
+      }
+    ],
+    "caption": "Aramanın sağ üst köşesi. İlk düğmeyi bu uzantı ekler. Gerçek bir aramada diğerleri gibi görünür."
+  },
+  "questions": {
+    "title": "Sorular",
+    "list": [
+      {
+        "question": "Pencere içinde pencere Instagram aramalarında neden çalışmıyor?",
+        "answer": "Instagram bunu arama videosu için sağ tık menüsüyle birlikte kapatır. Chrome bu videoyu yine de küçük bir pencerede gösterebilir ama sayfada bunun için düğme yoktur. Bu uzantı o düğmeyi ekler."
+      },
+      {
+        "question": "Yükledim ama hiçbir şey değişmedi",
+        "answer": "Bu normal. Düğme yalnızca arama sırasında, arama sayfasının sağ üstünde görünür."
+      },
+      {
+        "question": "Sesli aramada çalışır mı?",
+        "answer": "Hayır. Pencere video gösterir, bu yüzden karşıdaki kişinin kamerası açık olmalıdır."
+      },
+      {
+        "question": "Aramalarımı görebiliyor musunuz?",
+        "answer": "Hayır. Her şey tarayıcınızda olur. Uzantıda hesap ve izleme yoktur, hiçbir yere hiçbir şey göndermez."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Hoş geldiniz: Instagram Aramaları için PiP",
+    "headline": "Pip yüzmeye hazır",
+    "lead": "Instagram Aramaları için PiP yüklendi. Instagram’da görüntülü arama başlatın ve sağ üst köşeye bakın. Önceden açık olan sekmelerde de çalışır, yani hiçbir şeyi yeniden yüklemeniz gerekmez.",
+    "open": "Instagram’ı aç"
+  },
+  "goodbye": {
+    "title": "Hoşça kalın: Instagram Aramaları için PiP",
+    "headline": "Pip aramadan ayrıldı",
+    "lead": "Instagram Aramaları için PiP Chrome’dan kaldırıldı.",
+    "restore": "Yanlışlıkla mı kaldırdınız? Yeniden ekleyin",
+    "question": "Neden kaldırdınız?",
+    "reasons": {
+      "button": "Düğmeyi bulamadım",
+      "broken": "Aramamda çalışmadı",
+      "unneeded": "Şu anda ihtiyacım yok",
+      "other": "Başka bir neden"
+    },
+    "detail": "Ne oldu? Boş bırakabilirsiniz.",
+    "send": "Yanıtı gönder",
+    "stored": "Yalnızca neden, metniniz ve tarih saklanır. Lütfen ad veya başka kişisel bilgi yazmayın."
+  },
+  "thanks": {
+    "headline": "Teşekkürler",
+    "lead": "Yanıtınız ulaştı. Bu sekmeyi kapatabilirsiniz.",
+    "home": "Ana sayfaya git"
+  }
+}

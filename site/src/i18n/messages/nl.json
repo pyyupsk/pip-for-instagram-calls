@@ -1,0 +1,95 @@
+{
+  "name": "PiP voor Instagram-gesprekken",
+  "nav": {
+    "changelog": "Wat is er nieuw",
+    "privacy": "Privacy",
+    "source": "Broncode",
+    "language": "Taal"
+  },
+  "legal": "Niet verbonden aan Instagram of Meta en niet door hen goedgekeurd of gesponsord. Instagram is een handelsmerk van Meta Platforms, Inc.",
+  "home": {
+    "title": "Scherm-in-scherm voor Instagram-videogesprekken",
+    "description": "Voeg scherm-in-scherm toe aan Instagram-videogesprekken in Chrome. Het gesprek blijft in een klein venster boven elk tabblad en elke app. Gratis, zonder account of tracking.",
+    "headline": "Wissel van tabblad.\nHet gesprek blijft.",
+    "lead": "PiP voor Instagram-gesprekken voegt scherm-in-scherm toe aan Instagram-videogesprekken. Het gesprek blijft in een klein venster boven alles wat je verder doet.",
+    "install": "Toevoegen aan Chrome",
+    "price": "Gratis, voor Chrome op de computer"
+  },
+  "demo": {
+    "title": "Probeer het hier",
+    "call": "Videogesprek",
+    "other": "Ander tabblad",
+    "popOut": "Losmaken",
+    "putBack": "Terugzetten",
+    "sayCall": "Klik in het gesprek op ‘Losmaken’.",
+    "sayCallOut": "Het venster zweeft. Open nu het andere tabblad.",
+    "sayOther": "Het gesprek loopt nog, maar je ziet het niet. Ga terug en maak het los.",
+    "sayOtherOut": "Je bent van tabblad gewisseld en het gesprek is er nog."
+  },
+  "steps": {
+    "title": "Zo maak je het gesprek los",
+    "list": [
+      {
+        "title": "Start een videogesprek",
+        "text": "Op instagram.com, in Chrome. De knop is er pas als het gesprek begint."
+      },
+      {
+        "title": "Klik op de knop in de hoek",
+        "text": "Die staat rechtsboven in het gesprek, naast de instellingen."
+      },
+      {
+        "title": "Ga naar een ander tabblad of een andere app",
+        "text": "De video zweeft erboven. Verplaats hem of pas de grootte aan. Klik nog een keer om hem terug te zetten."
+      }
+    ],
+    "caption": "De rechterbovenhoek van een gesprek. De eerste knop wordt door deze extensie toegevoegd. In een echt gesprek ziet hij eruit als de andere."
+  },
+  "questions": {
+    "title": "Vragen",
+    "list": [
+      {
+        "question": "Waarom werkt scherm-in-scherm niet in Instagram-gesprekken?",
+        "answer": "Instagram zet het uit voor de video van het gesprek, samen met het rechtermuisknopmenu. Chrome kan die video nog steeds in een klein venster tonen, maar de pagina heeft er geen knop voor. Deze extensie voegt de knop toe."
+      },
+      {
+        "question": "Ik heb het geïnstalleerd en er is niets veranderd",
+        "answer": "Dat is normaal. De knop verschijnt alleen tijdens een gesprek, rechtsboven op de gesprekspagina."
+      },
+      {
+        "question": "Werkt het met een spraakgesprek?",
+        "answer": "Nee. Het venster toont video, dus de camera van de ander moet aan staan."
+      },
+      {
+        "question": "Kunnen jullie mijn gesprekken zien?",
+        "answer": "Nee. Alles gebeurt in je browser. De extensie heeft geen account en geen tracking en stuurt nergens iets naartoe."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Welkom bij PiP voor Instagram-gesprekken",
+    "headline": "Pip is klaar om te zweven",
+    "lead": "PiP voor Instagram-gesprekken is geïnstalleerd. Start een videogesprek op Instagram en kijk rechtsboven. Het werkt ook in tabbladen die al open waren, dus je hoeft niets opnieuw te laden.",
+    "open": "Instagram openen"
+  },
+  "goodbye": {
+    "title": "Tot ziens van PiP voor Instagram-gesprekken",
+    "headline": "Pip heeft opgehangen",
+    "lead": "PiP voor Instagram-gesprekken is verwijderd uit Chrome.",
+    "restore": "Per ongeluk verwijderd? Voeg het weer toe",
+    "question": "Waarom heb je het verwijderd?",
+    "reasons": {
+      "button": "Ik kon de knop niet vinden",
+      "broken": "Het werkte niet in mijn gesprek",
+      "unneeded": "Ik heb het nu niet nodig",
+      "other": "Iets anders"
+    },
+    "detail": "Wat is er gebeurd? Je mag dit leeg laten.",
+    "send": "Antwoord versturen",
+    "stored": "Alleen de reden, je tekst en de datum worden opgeslagen. Vermeld geen namen of andere persoonlijke gegevens."
+  },
+  "thanks": {
+    "headline": "Bedankt",
+    "lead": "Je antwoord is binnen. Je kunt dit tabblad sluiten.",
+    "home": "Naar de startpagina"
+  }
+}

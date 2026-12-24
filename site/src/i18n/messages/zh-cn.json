@@ -1,0 +1,95 @@
+{
+  "name": "Instagram 通话画中画 (PiP)",
+  "nav": {
+    "changelog": "新变化",
+    "privacy": "隐私",
+    "source": "源代码",
+    "language": "语言"
+  },
+  "legal": "与 Instagram 或 Meta 没有关联，也未获得其认可或赞助。Instagram 是 Meta Platforms, Inc. 的商标。",
+  "home": {
+    "title": "Instagram 视频通话画中画",
+    "description": "在 Chrome 中为 Instagram 视频通话添加画中画。通话保留在小窗口中，始终位于所有标签页和应用之上。免费，无需账号，没有跟踪。",
+    "headline": "切换标签页，\n通话还在。",
+    "lead": "Instagram 通话画中画 (PiP) 为 Instagram 视频通话添加画中画。无论您在做什么，通话都会保留在最上层的小窗口中。",
+    "install": "添加至 Chrome",
+    "price": "免费，适用于电脑版 Chrome"
+  },
+  "demo": {
+    "title": "在这里试试",
+    "call": "视频通话",
+    "other": "另一个标签页",
+    "popOut": "弹出",
+    "putBack": "放回",
+    "sayCall": "点击通话中的“弹出”。",
+    "sayCallOut": "窗口已经浮起来了。现在打开另一个标签页。",
+    "sayOther": "通话还在继续，但您看不到。请返回并将它弹出。",
+    "sayOtherOut": "您切换了标签页，通话仍然在这里。"
+  },
+  "steps": {
+    "title": "如何弹出通话",
+    "list": [
+      {
+        "title": "开始视频通话",
+        "text": "在 Chrome 中打开 instagram.com。通话开始前不会显示按钮。"
+      },
+      {
+        "title": "点击角落里的按钮",
+        "text": "它在通话画面的右上角，设置旁边。"
+      },
+      {
+        "title": "前往任意标签页或应用",
+        "text": "视频会浮在最上层。您可以移动它或调整大小。再次点击即可放回。"
+      }
+    ],
+    "caption": "通话画面的右上角。第一个按钮就是此扩展程序添加的。在真实通话中，它与其他按钮外观一致。"
+  },
+  "questions": {
+    "title": "问题",
+    "list": [
+      {
+        "question": "为什么 Instagram 通话无法使用画中画？",
+        "answer": "Instagram 对通话视频关闭了画中画，同时也关闭了右键菜单。Chrome 仍然可以在小窗口中显示该视频，但页面上没有对应的按钮。此扩展程序会添加这个按钮。"
+      },
+      {
+        "question": "我安装了，但什么都没变",
+        "answer": "这是正常的。按钮只在通话期间出现，位于通话页面的右上角。"
+      },
+      {
+        "question": "语音通话可以用吗？",
+        "answer": "不可以。窗口显示的是视频，因此对方必须打开摄像头。"
+      },
+      {
+        "question": "你们能看到我的通话吗？",
+        "answer": "不能。一切都在您的浏览器中进行。此扩展程序没有账号，没有跟踪，也不会向任何地方发送任何内容。"
+      }
+    ]
+  },
+  "welcome": {
+    "title": "欢迎使用 Instagram 通话画中画 (PiP)",
+    "headline": "Pip 已准备好浮起来",
+    "lead": "Instagram 通话画中画 (PiP) 已安装。在 Instagram 上开始视频通话，然后看右上角。之前已打开的标签页也可以使用，无需重新加载。",
+    "open": "打开 Instagram"
+  },
+  "goodbye": {
+    "title": "Instagram 通话画中画 (PiP) 向您道别",
+    "headline": "Pip 已离开通话",
+    "lead": "Instagram 通话画中画 (PiP) 已从 Chrome 中移除。",
+    "restore": "不小心移除了？重新添加",
+    "question": "您为什么移除它？",
+    "reasons": {
+      "button": "我找不到按钮",
+      "broken": "在我的通话中无法使用",
+      "unneeded": "我现在不需要它",
+      "other": "其他原因"
+    },
+    "detail": "发生了什么？可以留空。",
+    "send": "发送回答",
+    "stored": "只会保存原因、您填写的文字和日期。请不要填写姓名或其他个人信息。"
+  },
+  "thanks": {
+    "headline": "谢谢",
+    "lead": "已收到您的回答。您可以关闭此标签页。",
+    "home": "前往首页"
+  }
+}

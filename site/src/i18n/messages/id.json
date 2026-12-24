@@ -1,0 +1,95 @@
+{
+  "name": "PiP untuk Panggilan Instagram",
+  "nav": {
+    "changelog": "Yang baru",
+    "privacy": "Privasi",
+    "source": "Kode sumber",
+    "language": "Bahasa"
+  },
+  "legal": "Tidak berafiliasi dengan, didukung, atau disponsori oleh Instagram maupun Meta. Instagram adalah merek dagang Meta Platforms, Inc.",
+  "home": {
+    "title": "Picture-in-Picture untuk Panggilan Video Instagram",
+    "description": "Tambahkan picture-in-picture ke panggilan video Instagram di Chrome. Panggilan tetap di jendela kecil di atas semua tab dan aplikasi. Gratis, tanpa akun atau pelacakan.",
+    "headline": "Ganti tab.\nPanggilan tetap ada.",
+    "lead": "PiP untuk Panggilan Instagram menambahkan picture-in-picture ke panggilan video Instagram. Panggilan tetap di jendela kecil di atas apa pun yang Anda kerjakan.",
+    "install": "Tambahkan ke Chrome",
+    "price": "Gratis, untuk Chrome di komputer"
+  },
+  "demo": {
+    "title": "Coba di sini",
+    "call": "Panggilan video",
+    "other": "Tab lain",
+    "popOut": "Keluarkan",
+    "putBack": "Kembalikan",
+    "sayCall": "Klik “Keluarkan” di panggilan.",
+    "sayCallOut": "Sekarang sudah mengambang. Buka tab yang lain.",
+    "sayOther": "Panggilan masih berjalan, tetapi Anda tidak melihatnya. Kembali dan keluarkan.",
+    "sayOtherOut": "Anda berganti tab, dan panggilan masih di sini."
+  },
+  "steps": {
+    "title": "Cara mengeluarkan panggilan",
+    "list": [
+      {
+        "title": "Mulai panggilan video",
+        "text": "Di instagram.com, dengan Chrome. Tombol belum muncul sebelum panggilan dimulai."
+      },
+      {
+        "title": "Klik tombol di sudut",
+        "text": "Letaknya di kanan atas panggilan, di samping pengaturan."
+      },
+      {
+        "title": "Buka tab atau aplikasi mana pun",
+        "text": "Video mengambang di atas. Pindahkan atau ubah ukurannya. Klik lagi untuk mengembalikannya."
+      }
+    ],
+    "caption": "Sudut kanan atas panggilan. Tombol pertama adalah yang ditambahkan ekstensi ini. Di panggilan sungguhan, tampilannya sama dengan tombol lain."
+  },
+  "questions": {
+    "title": "Pertanyaan",
+    "list": [
+      {
+        "question": "Mengapa picture-in-picture tidak berfungsi di panggilan Instagram?",
+        "answer": "Instagram mematikannya untuk video panggilan, bersama menu klik kanan. Chrome masih bisa menampilkan video itu di jendela kecil, tetapi halamannya tidak punya tombol untuk itu. Ekstensi ini menambahkan tombolnya."
+      },
+      {
+        "question": "Saya sudah memasangnya dan tidak ada yang berubah",
+        "answer": "Itu normal. Tombol hanya muncul selama panggilan, di kanan atas halaman panggilan."
+      },
+      {
+        "question": "Bisa untuk panggilan suara?",
+        "answer": "Tidak. Jendela menampilkan video, jadi kamera lawan bicara harus menyala."
+      },
+      {
+        "question": "Bisakah kalian melihat panggilan saya?",
+        "answer": "Tidak. Semuanya terjadi di browser Anda. Ekstensi ini tidak memakai akun, tidak melacak, dan tidak mengirim apa pun ke mana pun."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Selamat datang di PiP untuk Panggilan Instagram",
+    "headline": "Pip siap mengambang",
+    "lead": "PiP untuk Panggilan Instagram sudah terpasang. Mulai panggilan video di Instagram dan lihat sudut kanan atas. Ini juga berfungsi di tab yang sudah terbuka, jadi tidak perlu memuat ulang.",
+    "open": "Buka Instagram"
+  },
+  "goodbye": {
+    "title": "Sampai jumpa dari PiP untuk Panggilan Instagram",
+    "headline": "Pip telah keluar dari panggilan",
+    "lead": "PiP untuk Panggilan Instagram dihapus dari Chrome.",
+    "restore": "Tidak sengaja terhapus? Tambahkan lagi",
+    "question": "Mengapa Anda menghapusnya?",
+    "reasons": {
+      "button": "Saya tidak menemukan tombolnya",
+      "broken": "Tidak berfungsi di panggilan saya",
+      "unneeded": "Saya tidak membutuhkannya sekarang",
+      "other": "Alasan lain"
+    },
+    "detail": "Apa yang terjadi? Boleh dikosongkan.",
+    "send": "Kirim jawaban",
+    "stored": "Hanya alasan, teks Anda, dan tanggal yang disimpan. Jangan tulis nama atau data pribadi lain."
+  },
+  "thanks": {
+    "headline": "Terima kasih",
+    "lead": "Jawaban Anda sudah sampai. Anda boleh menutup tab ini.",
+    "home": "Buka halaman utama"
+  }
+}

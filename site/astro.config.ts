@@ -15,6 +15,7 @@ export default defineConfig({
         sans: {
           family: 'Figtree',
           weights: ['variable'],
+          subsets: ['latin', 'latin-ext'],
           variable: '--font-sans',
           // On Linux, system-ui can pick a handwriting font for Arabic.
           fallback: ['Noto Sans Arabic', 'system-ui', 'sans-serif'],

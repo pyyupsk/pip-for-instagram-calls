@@ -1,0 +1,95 @@
+{
+  "name": "PiP für Instagram-Anrufe",
+  "nav": {
+    "changelog": "Neuigkeiten",
+    "privacy": "Datenschutz",
+    "source": "Quellcode",
+    "language": "Sprache"
+  },
+  "legal": "Nicht mit Instagram oder Meta verbunden und von beiden weder unterstützt noch gesponsert. Instagram ist eine Marke von Meta Platforms, Inc.",
+  "home": {
+    "title": "Bild-in-Bild für Instagram-Videoanrufe",
+    "description": "Bild-in-Bild für Instagram-Videoanrufe in Chrome. Der Anruf bleibt in einem kleinen Fenster über allen Tabs und Apps. Kostenlos, ohne Konto und ohne Tracking.",
+    "headline": "Tab wechseln.\nAnruf bleibt.",
+    "lead": "PiP für Instagram-Anrufe ergänzt Instagram-Videoanrufe um Bild-in-Bild. Der Anruf bleibt in einem kleinen Fenster über allem, was du sonst machst.",
+    "install": "Zu Chrome hinzufügen",
+    "price": "Kostenlos, für Chrome am Computer"
+  },
+  "demo": {
+    "title": "Probier es hier aus",
+    "call": "Videoanruf",
+    "other": "Anderer Tab",
+    "popOut": "Herauslösen",
+    "putBack": "Zurückholen",
+    "sayCall": "Klicke im Anruf auf „Herauslösen“.",
+    "sayCallOut": "Das Fenster schwebt. Öffne jetzt den anderen Tab.",
+    "sayOther": "Der Anruf läuft noch, aber du siehst ihn nicht. Geh zurück und löse ihn heraus.",
+    "sayOtherOut": "Du hast den Tab gewechselt, und der Anruf ist noch da."
+  },
+  "steps": {
+    "title": "So löst du den Anruf heraus",
+    "list": [
+      {
+        "title": "Starte einen Videoanruf",
+        "text": "Auf instagram.com, in Chrome. Vor Beginn des Anrufs ist der Button nicht zu sehen."
+      },
+      {
+        "title": "Klicke auf den Button in der Ecke",
+        "text": "Er ist oben rechts im Anruf, neben den Einstellungen."
+      },
+      {
+        "title": "Geh in einen beliebigen Tab oder eine App",
+        "text": "Das Video schwebt darüber. Verschiebe es oder ändere die Größe. Klicke noch einmal, um es zurückzuholen."
+      }
+    ],
+    "caption": "Die obere rechte Ecke eines Anrufs. Den ersten Button fügt diese Erweiterung hinzu. Im echten Anruf sieht er aus wie die anderen."
+  },
+  "questions": {
+    "title": "Fragen",
+    "list": [
+      {
+        "question": "Warum funktioniert Bild-in-Bild bei Instagram-Anrufen nicht?",
+        "answer": "Instagram schaltet es für das Anrufvideo ab, zusammen mit dem Rechtsklickmenü. Chrome kann das Video trotzdem in einem kleinen Fenster zeigen, aber die Seite hat keinen Button dafür. Diese Erweiterung fügt ihn hinzu."
+      },
+      {
+        "question": "Ich habe sie installiert und nichts hat sich geändert",
+        "answer": "Das ist normal. Der Button erscheint nur während eines Anrufs, oben rechts auf der Anrufseite."
+      },
+      {
+        "question": "Geht das auch bei Sprachanrufen?",
+        "answer": "Nein. Das Fenster zeigt Video, also muss die Kamera der anderen Person an sein."
+      },
+      {
+        "question": "Könnt ihr meine Anrufe sehen?",
+        "answer": "Nein. Alles passiert in deinem Browser. Die Erweiterung hat kein Konto und kein Tracking und sendet nirgendwohin etwas."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Willkommen bei PiP für Instagram-Anrufe",
+    "headline": "Pip ist startklar",
+    "lead": "PiP für Instagram-Anrufe ist installiert. Starte einen Videoanruf auf Instagram und schau in die obere rechte Ecke. Es funktioniert auch in Tabs, die schon offen waren, du musst also nichts neu laden.",
+    "open": "Instagram öffnen"
+  },
+  "goodbye": {
+    "title": "Tschüss von PiP für Instagram-Anrufe",
+    "headline": "Pip hat aufgelegt",
+    "lead": "PiP für Instagram-Anrufe wurde aus Chrome entfernt.",
+    "restore": "Aus Versehen entfernt? Wieder hinzufügen",
+    "question": "Warum hast du es entfernt?",
+    "reasons": {
+      "button": "Ich habe den Button nicht gefunden",
+      "broken": "In meinem Anruf hat es nicht funktioniert",
+      "unneeded": "Ich brauche es gerade nicht",
+      "other": "Etwas anderes"
+    },
+    "detail": "Was ist passiert? Du kannst das Feld leer lassen.",
+    "send": "Antwort senden",
+    "stored": "Gespeichert werden nur der Grund, dein Text und das Datum. Bitte gib keine Namen oder andere persönliche Daten an."
+  },
+  "thanks": {
+    "headline": "Danke",
+    "lead": "Deine Antwort ist angekommen. Du kannst diesen Tab schließen.",
+    "home": "Zur Startseite"
+  }
+}

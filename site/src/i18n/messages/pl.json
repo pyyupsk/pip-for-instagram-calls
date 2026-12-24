@@ -1,0 +1,95 @@
+{
+  "name": "PiP do rozmów na Instagramie",
+  "nav": {
+    "changelog": "Nowości",
+    "privacy": "Prywatność",
+    "source": "Kod źródłowy",
+    "language": "Język"
+  },
+  "legal": "Rozszerzenie nie jest powiązane z Instagramem ani firmą Meta, nie jest też przez nie wspierane ani sponsorowane. Instagram jest znakiem towarowym Meta Platforms, Inc.",
+  "home": {
+    "title": "Obraz w obrazie do rozmów wideo na Instagramie",
+    "description": "Dodaj obraz w obrazie do rozmów wideo na Instagramie w Chrome. Rozmowa zostaje w małym oknie nad każdą kartą i aplikacją. Za darmo, bez konta i bez śledzenia.",
+    "headline": "Zmień kartę.\nRozmowa zostaje.",
+    "lead": "PiP do rozmów na Instagramie dodaje obraz w obrazie do rozmów wideo na Instagramie. Rozmowa zostaje w małym oknie nad wszystkim, co robisz.",
+    "install": "Dodaj do Chrome",
+    "price": "Za darmo, do Chrome na komputerze"
+  },
+  "demo": {
+    "title": "Wypróbuj tutaj",
+    "call": "Rozmowa wideo",
+    "other": "Inna karta",
+    "popOut": "Wysuń",
+    "putBack": "Przywróć",
+    "sayCall": "Kliknij „Wysuń” w rozmowie.",
+    "sayCallOut": "Okno już pływa. Teraz otwórz drugą kartę.",
+    "sayOther": "Rozmowa trwa, ale jej nie widać. Wróć i ją wysuń.",
+    "sayOtherOut": "Karta jest inna, a rozmowa nadal tu jest."
+  },
+  "steps": {
+    "title": "Jak wysunąć rozmowę",
+    "list": [
+      {
+        "title": "Zacznij rozmowę wideo",
+        "text": "Na instagram.com, w Chrome. Przed rozpoczęciem rozmowy przycisku nie ma."
+      },
+      {
+        "title": "Kliknij przycisk w rogu",
+        "text": "Jest w prawym górnym rogu rozmowy, obok ustawień."
+      },
+      {
+        "title": "Przejdź do dowolnej karty lub aplikacji",
+        "text": "Wideo pływa na wierzchu. Możesz je przesunąć lub zmienić jego rozmiar. Kliknij ponownie, aby je przywrócić."
+      }
+    ],
+    "caption": "Prawy górny róg rozmowy. Pierwszy przycisk dodaje to rozszerzenie. W prawdziwej rozmowie wygląda jak pozostałe."
+  },
+  "questions": {
+    "title": "Pytania",
+    "list": [
+      {
+        "question": "Dlaczego obraz w obrazie nie działa w rozmowach na Instagramie?",
+        "answer": "Instagram wyłącza go dla wideo w rozmowie, razem z menu prawego przycisku myszy. Chrome nadal może pokazać to wideo w małym oknie, ale na stronie nie ma do tego przycisku. To rozszerzenie go dodaje."
+      },
+      {
+        "question": "Rozszerzenie jest zainstalowane i nic się nie zmieniło",
+        "answer": "To normalne. Przycisk pojawia się tylko podczas rozmowy, w prawym górnym rogu strony."
+      },
+      {
+        "question": "Czy działa z rozmową głosową?",
+        "answer": "Nie. Okno pokazuje wideo, więc druga osoba musi mieć włączoną kamerę."
+      },
+      {
+        "question": "Czy widzicie moje rozmowy?",
+        "answer": "Nie. Wszystko dzieje się w Twojej przeglądarce. Rozszerzenie nie ma konta ani śledzenia i niczego nigdzie nie wysyła."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Witamy w PiP do rozmów na Instagramie",
+    "headline": "Pip jest gotowy do pływania",
+    "lead": "Rozszerzenie PiP do rozmów na Instagramie jest zainstalowane. Zacznij rozmowę wideo na Instagramie i spójrz w prawy górny róg. Działa też w kartach, które były już otwarte, więc nie trzeba niczego odświeżać.",
+    "open": "Otwórz Instagram"
+  },
+  "goodbye": {
+    "title": "Do widzenia, PiP do rozmów na Instagramie",
+    "headline": "Pip opuścił rozmowę",
+    "lead": "Rozszerzenie PiP do rozmów na Instagramie zostało usunięte z Chrome.",
+    "restore": "Usunięte przez pomyłkę? Dodaj je ponownie",
+    "question": "Dlaczego je usuwasz?",
+    "reasons": {
+      "button": "Nie udało mi się znaleźć przycisku",
+      "broken": "Nie działało w mojej rozmowie",
+      "unneeded": "Teraz go nie potrzebuję",
+      "other": "Coś innego"
+    },
+    "detail": "Co się stało? Możesz zostawić to pole puste.",
+    "send": "Wyślij odpowiedź",
+    "stored": "Zapisujemy tylko powód, Twój tekst i datę. Nie podawaj imion ani innych danych osobowych."
+  },
+  "thanks": {
+    "headline": "Dziękujemy",
+    "lead": "Odpowiedź dotarła. Możesz zamknąć tę kartę.",
+    "home": "Przejdź do strony głównej"
+  }
+}

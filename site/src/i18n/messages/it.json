@@ -1,0 +1,95 @@
+{
+  "name": "PiP per le chiamate Instagram",
+  "nav": {
+    "changelog": "Novità",
+    "privacy": "Privacy",
+    "source": "Codice sorgente",
+    "language": "Lingua"
+  },
+  "legal": "Non affiliata a Instagram o Meta, né approvata o sponsorizzata da loro. Instagram è un marchio di Meta Platforms, Inc.",
+  "home": {
+    "title": "Picture in Picture per le videochiamate Instagram",
+    "description": "Aggiungi il Picture in Picture alle videochiamate Instagram in Chrome. La chiamata resta in una piccola finestra sopra ogni scheda e app. Gratis, senza account né tracciamento.",
+    "headline": "Cambia scheda.\nLa chiamata resta.",
+    "lead": "PiP per le chiamate Instagram aggiunge il Picture in Picture alle videochiamate Instagram. La chiamata resta in una piccola finestra sopra tutto quello che fai.",
+    "install": "Aggiungi a Chrome",
+    "price": "Gratis, per Chrome su computer"
+  },
+  "demo": {
+    "title": "Provalo qui",
+    "call": "Videochiamata",
+    "other": "Altra scheda",
+    "popOut": "Stacca",
+    "putBack": "Rimetti",
+    "sayCall": "Fai clic su “Stacca” nella chiamata.",
+    "sayCallOut": "Ora è mobile. Apri l’altra scheda.",
+    "sayOther": "La chiamata continua, ma non la vedi. Torna indietro e staccala.",
+    "sayOtherOut": "Hai cambiato scheda e la chiamata è ancora lì."
+  },
+  "steps": {
+    "title": "Come staccare la chiamata",
+    "list": [
+      {
+        "title": "Avvia una videochiamata",
+        "text": "Su instagram.com, in Chrome. Il pulsante non c’è prima che la chiamata inizi."
+      },
+      {
+        "title": "Fai clic sul pulsante nell’angolo",
+        "text": "È in alto a destra nella chiamata, accanto alle impostazioni."
+      },
+      {
+        "title": "Vai in qualsiasi scheda o app",
+        "text": "Il video resta in primo piano. Spostalo o ridimensionalo. Fai di nuovo clic per rimetterlo a posto."
+      }
+    ],
+    "caption": "L’angolo in alto a destra di una chiamata. Il primo pulsante è quello aggiunto da questa estensione. In una chiamata vera è uguale agli altri."
+  },
+  "questions": {
+    "title": "Domande",
+    "list": [
+      {
+        "question": "Perché il Picture in Picture non funziona nelle chiamate Instagram?",
+        "answer": "Instagram lo disattiva per il video della chiamata, insieme al menu del clic destro. Chrome può ancora mostrare quel video in una piccola finestra, ma la pagina non ha un pulsante per farlo. Questa estensione aggiunge il pulsante."
+      },
+      {
+        "question": "L’ho installata e non è cambiato niente",
+        "answer": "È normale. Il pulsante compare solo durante una chiamata, in alto a destra nella pagina."
+      },
+      {
+        "question": "Funziona con le chiamate vocali?",
+        "answer": "No. La finestra mostra il video, quindi la fotocamera dell’altra persona deve essere accesa."
+      },
+      {
+        "question": "Potete vedere le mie chiamate?",
+        "answer": "No. Tutto avviene nel tuo browser. L’estensione non ha account né tracciamento e non invia nulla da nessuna parte."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Ti diamo il benvenuto in PiP per le chiamate Instagram",
+    "headline": "Pip è pronto a fluttuare",
+    "lead": "PiP per le chiamate Instagram è installato. Avvia una videochiamata su Instagram e guarda in alto a destra. Funziona anche nelle schede già aperte, quindi non devi ricaricare niente.",
+    "open": "Apri Instagram"
+  },
+  "goodbye": {
+    "title": "Arrivederci da PiP per le chiamate Instagram",
+    "headline": "Pip ha lasciato la chiamata",
+    "lead": "PiP per le chiamate Instagram è stato rimosso da Chrome.",
+    "restore": "Rimosso per sbaglio? Aggiungilo di nuovo",
+    "question": "Perché l’hai rimosso?",
+    "reasons": {
+      "button": "Non ho trovato il pulsante",
+      "broken": "Non ha funzionato nella mia chiamata",
+      "unneeded": "Ora non mi serve",
+      "other": "Altro"
+    },
+    "detail": "Cos’è successo? Puoi lasciare vuoto.",
+    "send": "Invia risposta",
+    "stored": "Vengono salvati solo il motivo, il tuo testo e la data. Non scrivere nomi o altri dati personali."
+  },
+  "thanks": {
+    "headline": "Grazie",
+    "lead": "La tua risposta è arrivata. Puoi chiudere questa scheda.",
+    "home": "Vai alla pagina iniziale"
+  }
+}

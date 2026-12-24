@@ -1,0 +1,95 @@
+{
+  "name": "PiP pro hovory na Instagramu",
+  "nav": {
+    "changelog": "Novinky",
+    "privacy": "Soukromí",
+    "source": "Zdrojový kód",
+    "language": "Jazyk"
+  },
+  "legal": "Nejsme spojeni s Instagramem ani společností Meta a ani jedna z nich toto rozšíření neschvaluje ani nesponzoruje. Instagram je ochranná známka společnosti Meta Platforms, Inc.",
+  "home": {
+    "title": "Obraz v obraze pro videohovory na Instagramu",
+    "description": "Přidejte k videohovorům na Instagramu obraz v obraze v Chromu. Hovor zůstane v malém okně nad všemi kartami a aplikacemi. Zdarma, bez účtu a bez sledování.",
+    "headline": "Přepněte kartu.\nHovor zůstane.",
+    "lead": "PiP pro hovory na Instagramu přidává obraz v obraze k videohovorům na Instagramu. Hovor zůstane v malém okně nad vším, co děláte.",
+    "install": "Přidat do Chromu",
+    "price": "Zdarma, pro Chrome v počítači"
+  },
+  "demo": {
+    "title": "Vyzkoušejte to tady",
+    "call": "Videohovor",
+    "other": "Jiná karta",
+    "popOut": "Vysunout",
+    "putBack": "Vrátit",
+    "sayCall": "V hovoru klikněte na „Vysunout“.",
+    "sayCallOut": "Okno teď pluje. Otevřete druhou kartu.",
+    "sayOther": "Hovor stále běží, ale nevidíte ho. Vraťte se a vysuňte ho.",
+    "sayOtherOut": "Přepnuli jste kartu a hovor je pořád vidět."
+  },
+  "steps": {
+    "title": "Jak hovor vysunout",
+    "list": [
+      {
+        "title": "Zahajte videohovor",
+        "text": "Na instagram.com v Chromu. Než hovor začne, tlačítko tam není."
+      },
+      {
+        "title": "Klikněte na tlačítko v rohu",
+        "text": "Je v hovoru vpravo nahoře, vedle nastavení."
+      },
+      {
+        "title": "Přejděte na jakoukoli kartu nebo do aplikace",
+        "text": "Video pluje navrchu. Přesuňte ho nebo změňte jeho velikost. Dalším kliknutím ho vrátíte."
+      }
+    ],
+    "caption": "Pravý horní roh hovoru. První tlačítko přidává toto rozšíření. Ve skutečném hovoru vypadá stejně jako ostatní."
+  },
+  "questions": {
+    "title": "Otázky",
+    "list": [
+      {
+        "question": "Proč v hovorech na Instagramu nefunguje obraz v obraze?",
+        "answer": "Instagram ho u videa v hovoru vypíná, stejně jako nabídku pravého tlačítka. Chrome umí video v malém okně pořád zobrazit, ale stránka na to nemá tlačítko. Toto rozšíření ho přidává."
+      },
+      {
+        "question": "Rozšíření mám nainstalované a nic se nezměnilo",
+        "answer": "To je v pořádku. Tlačítko se objeví jen během hovoru, vpravo nahoře na stránce hovoru."
+      },
+      {
+        "question": "Funguje to s hlasovým hovorem?",
+        "answer": "Ne. Okno zobrazuje video, takže druhá osoba musí mít zapnutou kameru."
+      },
+      {
+        "question": "Vidíte moje hovory?",
+        "answer": "Ne. Všechno se děje ve vašem prohlížeči. Rozšíření nemá účet ani sledování a nikam nic neposílá."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Vítá vás PiP pro hovory na Instagramu",
+    "headline": "Pip je připravený plout",
+    "lead": "Rozšíření PiP pro hovory na Instagramu je nainstalované. Zahajte videohovor na Instagramu a podívejte se vpravo nahoru. Funguje i na kartách, které už byly otevřené, takže není třeba nic načítat znovu.",
+    "open": "Otevřít Instagram"
+  },
+  "goodbye": {
+    "title": "Loučí se PiP pro hovory na Instagramu",
+    "headline": "Pip opustil hovor",
+    "lead": "Rozšíření PiP pro hovory na Instagramu bylo z Chromu odebráno.",
+    "restore": "Odebráno omylem? Přidejte ho znovu",
+    "question": "Proč jste ho odebrali?",
+    "reasons": {
+      "button": "Tlačítko se mi nepodařilo najít",
+      "broken": "V mém hovoru to nefungovalo",
+      "unneeded": "Teď ho nepotřebuji",
+      "other": "Něco jiného"
+    },
+    "detail": "Co se stalo? Pole můžete nechat prázdné.",
+    "send": "Odeslat odpověď",
+    "stored": "Ukládá se jen důvod, váš text a datum. Nepište prosím jména ani jiné osobní údaje."
+  },
+  "thanks": {
+    "headline": "Děkujeme",
+    "lead": "Vaše odpověď dorazila. Tuto kartu můžete zavřít.",
+    "home": "Přejít na úvodní stránku"
+  }
+}

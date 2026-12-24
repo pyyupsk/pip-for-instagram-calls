@@ -1,0 +1,95 @@
+{
+  "name": "Instagram 通話子母畫面 (PiP)",
+  "nav": {
+    "changelog": "最新消息",
+    "privacy": "隱私權",
+    "source": "原始碼",
+    "language": "語言"
+  },
+  "legal": "與 Instagram 或 Meta 沒有關聯，也未獲其認可或贊助。Instagram 是 Meta Platforms, Inc. 的商標。",
+  "home": {
+    "title": "Instagram 視訊通話子母畫面",
+    "description": "在 Chrome 中為 Instagram 視訊通話加入子母畫面。通話會留在小視窗中，保持在所有分頁和應用程式的最上層。免費、不需帳號、沒有追蹤。",
+    "headline": "切換分頁，\n通話還在。",
+    "lead": "Instagram 通話子母畫面 (PiP) 為 Instagram 視訊通話加入子母畫面。無論你在做什麼，通話都會留在最上層的小視窗中。",
+    "install": "加到 Chrome",
+    "price": "免費，適用於電腦版 Chrome"
+  },
+  "demo": {
+    "title": "在這裡試試看",
+    "call": "視訊通話",
+    "other": "另一個分頁",
+    "popOut": "彈出",
+    "putBack": "放回",
+    "sayCall": "按一下通話中的「彈出」。",
+    "sayCallOut": "視窗浮起來了。現在開啟另一個分頁。",
+    "sayOther": "通話仍在進行，但你看不到。請返回並將它彈出。",
+    "sayOtherOut": "你切換了分頁，通話仍然在這裡。"
+  },
+  "steps": {
+    "title": "如何彈出通話",
+    "list": [
+      {
+        "title": "開始視訊通話",
+        "text": "在 Chrome 中開啟 instagram.com。通話開始前不會顯示按鈕。"
+      },
+      {
+        "title": "按一下角落的按鈕",
+        "text": "它在通話畫面的右上角，設定旁邊。"
+      },
+      {
+        "title": "前往任何分頁或應用程式",
+        "text": "影片會浮在最上層。你可以移動它或調整大小。再按一下即可放回。"
+      }
+    ],
+    "caption": "通話畫面的右上角。第一個按鈕就是這個擴充功能加入的。在真正的通話中，它看起來和其他按鈕一樣。"
+  },
+  "questions": {
+    "title": "問題",
+    "list": [
+      {
+        "question": "為什麼 Instagram 通話無法使用子母畫面？",
+        "answer": "Instagram 對通話影片關閉了子母畫面，也關閉了右鍵選單。Chrome 仍然可以在小視窗中顯示該影片，但頁面上沒有對應的按鈕。這個擴充功能會加入這個按鈕。"
+      },
+      {
+        "question": "我安裝了，但什麼都沒變",
+        "answer": "這是正常的。按鈕只會在通話期間出現，位於通話頁面的右上角。"
+      },
+      {
+        "question": "語音通話可以用嗎？",
+        "answer": "不行。視窗顯示的是影片，所以對方必須開啟攝影機。"
+      },
+      {
+        "question": "你們看得到我的通話嗎？",
+        "answer": "看不到。一切都在你的瀏覽器中進行。這個擴充功能沒有帳號、沒有追蹤，也不會將任何內容傳送到任何地方。"
+      }
+    ]
+  },
+  "welcome": {
+    "title": "歡迎使用 Instagram 通話子母畫面 (PiP)",
+    "headline": "Pip 準備好浮起來了",
+    "lead": "Instagram 通話子母畫面 (PiP) 已安裝。在 Instagram 上開始視訊通話，然後看右上角。先前已開啟的分頁也能使用，不需要重新載入。",
+    "open": "開啟 Instagram"
+  },
+  "goodbye": {
+    "title": "Instagram 通話子母畫面 (PiP) 向你道別",
+    "headline": "Pip 已離開通話",
+    "lead": "Instagram 通話子母畫面 (PiP) 已從 Chrome 移除。",
+    "restore": "不小心移除了嗎？重新加入",
+    "question": "你為什麼移除它？",
+    "reasons": {
+      "button": "我找不到按鈕",
+      "broken": "在我的通話中無法使用",
+      "unneeded": "我現在不需要它",
+      "other": "其他原因"
+    },
+    "detail": "發生了什麼事？可以留空。",
+    "send": "送出回答",
+    "stored": "只會儲存原因、你填寫的文字和日期。請不要填寫姓名或其他個人資料。"
+  },
+  "thanks": {
+    "headline": "謝謝",
+    "lead": "已收到你的回答。你可以關閉這個分頁。",
+    "home": "前往首頁"
+  }
+}

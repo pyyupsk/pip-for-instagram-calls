@@ -1,0 +1,95 @@
+{
+  "name": "PiP pentru apeluri Instagram",
+  "nav": {
+    "changelog": "Noutăți",
+    "privacy": "Confidențialitate",
+    "source": "Cod sursă",
+    "language": "Limbă"
+  },
+  "legal": "Nu are legătură cu Instagram sau Meta și nu este aprobată ori sponsorizată de acestea. Instagram este o marcă a Meta Platforms, Inc.",
+  "home": {
+    "title": "Picture-in-picture pentru apelurile video Instagram",
+    "description": "Adaugă picture-in-picture la apelurile video Instagram în Chrome. Apelul rămâne într-o fereastră mică deasupra tuturor filelor și aplicațiilor. Gratuit, fără cont și fără urmărire.",
+    "headline": "Schimbă fila.\nApelul rămâne.",
+    "lead": "PiP pentru apeluri Instagram adaugă picture-in-picture la apelurile video Instagram. Apelul rămâne într-o fereastră mică deasupra a tot ce faci.",
+    "install": "Adaugă în Chrome",
+    "price": "Gratuit, pentru Chrome pe computer"
+  },
+  "demo": {
+    "title": "Încearcă aici",
+    "call": "Apel video",
+    "other": "Altă filă",
+    "popOut": "Desprinde",
+    "putBack": "Pune la loc",
+    "sayCall": "Dă clic pe „Desprinde” în apel.",
+    "sayCallOut": "Acum plutește. Deschide cealaltă filă.",
+    "sayOther": "Apelul continuă, dar nu îl vezi. Întoarce-te și desprinde-l.",
+    "sayOtherOut": "Ai schimbat fila, iar apelul e încă aici."
+  },
+  "steps": {
+    "title": "Cum desprinzi apelul",
+    "list": [
+      {
+        "title": "Începe un apel video",
+        "text": "Pe instagram.com, în Chrome. Butonul nu apare înainte de începerea apelului."
+      },
+      {
+        "title": "Dă clic pe butonul din colț",
+        "text": "Este în dreapta sus a apelului, lângă setări."
+      },
+      {
+        "title": "Mergi în orice filă sau aplicație",
+        "text": "Videoclipul plutește deasupra. Mută-l sau redimensionează-l. Dă clic din nou ca să îl pui la loc."
+      }
+    ],
+    "caption": "Colțul din dreapta sus al unui apel. Primul buton este cel adăugat de această extensie. Într-un apel real arată ca celelalte."
+  },
+  "questions": {
+    "title": "Întrebări",
+    "list": [
+      {
+        "question": "De ce nu funcționează picture-in-picture în apelurile Instagram?",
+        "answer": "Instagram îl dezactivează pentru videoclipul apelului, împreună cu meniul de clic dreapta. Chrome poate afișa în continuare videoclipul într-o fereastră mică, dar pagina nu are un buton pentru asta. Această extensie adaugă butonul."
+      },
+      {
+        "question": "Am instalat-o și nu s-a schimbat nimic",
+        "answer": "E normal. Butonul apare doar în timpul unui apel, în dreapta sus a paginii."
+      },
+      {
+        "question": "Funcționează cu un apel vocal?",
+        "answer": "Nu. Fereastra afișează video, deci camera celeilalte persoane trebuie să fie pornită."
+      },
+      {
+        "question": "Îmi puteți vedea apelurile?",
+        "answer": "Nu. Totul se întâmplă în browserul tău. Extensia nu are cont și nici urmărire și nu trimite nimic nicăieri."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Bun venit la PiP pentru apeluri Instagram",
+    "headline": "Pip e gata să plutească",
+    "lead": "PiP pentru apeluri Instagram este instalat. Începe un apel video pe Instagram și uită-te în dreapta sus. Funcționează și în filele deja deschise, deci nu trebuie să reîncarci nimic.",
+    "open": "Deschide Instagram"
+  },
+  "goodbye": {
+    "title": "La revedere de la PiP pentru apeluri Instagram",
+    "headline": "Pip a părăsit apelul",
+    "lead": "PiP pentru apeluri Instagram a fost eliminat din Chrome.",
+    "restore": "L-ai eliminat din greșeală? Adaugă-l din nou",
+    "question": "De ce l-ai eliminat?",
+    "reasons": {
+      "button": "Nu am găsit butonul",
+      "broken": "Nu a funcționat în apelul meu",
+      "unneeded": "Nu am nevoie de el acum",
+      "other": "Altceva"
+    },
+    "detail": "Ce s-a întâmplat? Poți lăsa câmpul gol.",
+    "send": "Trimite răspunsul",
+    "stored": "Se salvează doar motivul, textul tău și data. Te rugăm să nu scrii nume sau alte date personale."
+  },
+  "thanks": {
+    "headline": "Mulțumim",
+    "lead": "Răspunsul tău a ajuns. Poți închide această filă.",
+    "home": "Mergi la pagina principală"
+  }
+}

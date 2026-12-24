@@ -1,0 +1,95 @@
+{
+  "name": "PiP para sa mga Tawag sa Instagram",
+  "nav": {
+    "changelog": "Ano ang bago",
+    "privacy": "Privacy",
+    "source": "Source code",
+    "language": "Wika"
+  },
+  "legal": "Hindi konektado, ineendorso, o isinusponsor ng Instagram o Meta. Trademark ng Meta Platforms, Inc. ang Instagram.",
+  "home": {
+    "title": "Picture-in-Picture para sa mga Video Call sa Instagram",
+    "description": "Magdagdag ng picture-in-picture sa mga video call sa Instagram sa Chrome. Nananatili ang tawag sa maliit na window sa ibabaw ng lahat ng tab at app. Libre, walang account o tracking.",
+    "headline": "Lumipat ng tab.\nNandiyan pa rin.",
+    "lead": "Nagdaragdag ang PiP para sa mga Tawag sa Instagram ng picture-in-picture sa mga video call sa Instagram. Nananatili ang tawag sa maliit na window sa ibabaw ng anumang ginagawa mo.",
+    "install": "Idagdag sa Chrome",
+    "price": "Libre, para sa Chrome sa computer"
+  },
+  "demo": {
+    "title": "Subukan dito",
+    "call": "Video call",
+    "other": "Ibang tab",
+    "popOut": "Ilabas",
+    "putBack": "Ibalik",
+    "sayCall": "I-click ang “Ilabas” sa tawag.",
+    "sayCallOut": "Lumulutang na ito. Buksan ngayon ang isa pang tab.",
+    "sayOther": "Tuloy pa ang tawag, pero hindi mo ito nakikita. Bumalik at ilabas ito.",
+    "sayOtherOut": "Lumipat ka ng tab, at nandito pa rin ang tawag."
+  },
+  "steps": {
+    "title": "Paano ilabas ang tawag",
+    "list": [
+      {
+        "title": "Magsimula ng video call",
+        "text": "Sa instagram.com, sa Chrome. Wala pa ang button bago magsimula ang tawag."
+      },
+      {
+        "title": "I-click ang button sa sulok",
+        "text": "Nasa kanang itaas ito ng tawag, katabi ng mga setting."
+      },
+      {
+        "title": "Pumunta sa kahit anong tab o app",
+        "text": "Lumulutang sa ibabaw ang video. Ilipat ito o baguhin ang laki. I-click ulit para ibalik."
+      }
+    ],
+    "caption": "Ang kanang sulok sa itaas ng tawag. Ang unang button ang idinaragdag ng extension na ito. Sa totoong tawag, kapareho ito ng iba."
+  },
+  "questions": {
+    "title": "Mga tanong",
+    "list": [
+      {
+        "question": "Bakit hindi gumagana ang picture-in-picture sa mga tawag sa Instagram?",
+        "answer": "Ino-off ito ng Instagram para sa video ng tawag, kasama ang right-click menu. Kaya pa rin ng Chrome na ipakita ang video sa maliit na window, pero walang button para dito ang page. Idinaragdag ng extension na ito ang button."
+      },
+      {
+        "question": "Na-install ko na pero walang nagbago",
+        "answer": "Normal iyan. Lumalabas lang ang button habang may tawag, sa kanang itaas ng page ng tawag."
+      },
+      {
+        "question": "Gumagana ba ito sa voice call?",
+        "answer": "Hindi. Video ang ipinapakita ng window, kaya dapat naka-on ang camera ng kausap mo."
+      },
+      {
+        "question": "Nakikita ba ninyo ang mga tawag ko?",
+        "answer": "Hindi. Sa browser mo nangyayari ang lahat. Walang account at walang tracking ang extension, at wala itong ipinapadala kahit saan."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Welcome sa PiP para sa mga Tawag sa Instagram",
+    "headline": "Handa nang lumutang si Pip",
+    "lead": "Naka-install na ang PiP para sa mga Tawag sa Instagram. Magsimula ng video call sa Instagram at tumingin sa kanang sulok sa itaas. Gumagana rin ito sa mga tab na bukas na dati, kaya hindi kailangang mag-reload.",
+    "open": "Buksan ang Instagram"
+  },
+  "goodbye": {
+    "title": "Paalam mula sa PiP para sa mga Tawag sa Instagram",
+    "headline": "Umalis na si Pip sa tawag",
+    "lead": "Inalis na sa Chrome ang PiP para sa mga Tawag sa Instagram.",
+    "restore": "Naalis nang hindi sinasadya? Idagdag ulit",
+    "question": "Bakit mo ito inalis?",
+    "reasons": {
+      "button": "Hindi ko mahanap ang button",
+      "broken": "Hindi ito gumana sa tawag ko",
+      "unneeded": "Hindi ko ito kailangan ngayon",
+      "other": "Ibang dahilan"
+    },
+    "detail": "Ano ang nangyari? Puwede mo itong iwang blangko.",
+    "send": "Ipadala ang sagot",
+    "stored": "Ang dahilan, ang isinulat mo, at ang petsa lang ang sine-save. Huwag maglagay ng mga pangalan o iba pang personal na detalye."
+  },
+  "thanks": {
+    "headline": "Salamat",
+    "lead": "Dumating na ang sagot mo. Puwede mo nang isara ang tab na ito.",
+    "home": "Pumunta sa home page"
+  }
+}

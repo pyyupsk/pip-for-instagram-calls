@@ -1,0 +1,95 @@
+{
+  "name": "PiP para chamadas do Instagram",
+  "nav": {
+    "changelog": "Novidades",
+    "privacy": "Privacidade",
+    "source": "Código-fonte",
+    "language": "Idioma"
+  },
+  "legal": "Sem vínculo com o Instagram ou a Meta, que não endossam nem patrocinam esta extensão. Instagram é uma marca da Meta Platforms, Inc.",
+  "home": {
+    "title": "Picture-in-picture para chamadas de vídeo do Instagram",
+    "description": "Adicione picture-in-picture às chamadas de vídeo do Instagram no Chrome. A chamada fica em uma janela pequena sobre todas as guias e apps. Grátis, sem conta e sem rastreamento.",
+    "headline": "Troque de guia.\nA chamada fica.",
+    "lead": "PiP para chamadas do Instagram adiciona picture-in-picture às chamadas de vídeo do Instagram. A chamada fica em uma janela pequena por cima de tudo o que você fizer.",
+    "install": "Usar no Chrome",
+    "price": "Grátis, para o Chrome no computador"
+  },
+  "demo": {
+    "title": "Teste aqui",
+    "call": "Chamada de vídeo",
+    "other": "Outra guia",
+    "popOut": "Destacar",
+    "putBack": "Devolver",
+    "sayCall": "Clique em “Destacar” na chamada.",
+    "sayCallOut": "Já está flutuando. Agora abra a outra guia.",
+    "sayOther": "A chamada continua, mas você não a vê. Volte e destaque a janela.",
+    "sayOtherOut": "Você trocou de guia, e a chamada continua ali."
+  },
+  "steps": {
+    "title": "Como destacar a chamada",
+    "list": [
+      {
+        "title": "Comece uma chamada de vídeo",
+        "text": "No instagram.com, pelo Chrome. O botão não aparece antes de a chamada começar."
+      },
+      {
+        "title": "Clique no botão do canto",
+        "text": "Ele fica no canto superior direito da chamada, ao lado das configurações."
+      },
+      {
+        "title": "Vá para qualquer guia ou app",
+        "text": "O vídeo flutua por cima. Mova ou redimensione. Clique de novo para devolver."
+      }
+    ],
+    "caption": "O canto superior direito de uma chamada. O primeiro botão é o que esta extensão adiciona. Em uma chamada real, ele é igual aos outros."
+  },
+  "questions": {
+    "title": "Perguntas",
+    "list": [
+      {
+        "question": "Por que o picture-in-picture não funciona nas chamadas do Instagram?",
+        "answer": "O Instagram desativa o recurso no vídeo da chamada, junto com o menu do botão direito. O Chrome ainda consegue mostrar esse vídeo em uma janela pequena, mas a página não tem um botão para isso. Esta extensão adiciona o botão."
+      },
+      {
+        "question": "Instalei e nada mudou",
+        "answer": "É normal. O botão só aparece durante uma chamada, no canto superior direito da página."
+      },
+      {
+        "question": "Funciona em chamada de voz?",
+        "answer": "Não. A janela mostra vídeo, então a câmera da outra pessoa precisa estar ligada."
+      },
+      {
+        "question": "Vocês conseguem ver minhas chamadas?",
+        "answer": "Não. Tudo acontece no seu navegador. A extensão não tem conta nem rastreamento e não envia nada para lugar nenhum."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Boas-vindas ao PiP para chamadas do Instagram",
+    "headline": "O Pip está pronto para flutuar",
+    "lead": "PiP para chamadas do Instagram foi instalado. Comece uma chamada de vídeo no Instagram e olhe no canto superior direito. Também funciona nas guias que já estavam abertas, então não é preciso recarregar nada.",
+    "open": "Abrir o Instagram"
+  },
+  "goodbye": {
+    "title": "Tchau do PiP para chamadas do Instagram",
+    "headline": "O Pip saiu da chamada",
+    "lead": "PiP para chamadas do Instagram foi removido do Chrome.",
+    "restore": "Removeu sem querer? Adicione de novo",
+    "question": "Por que você removeu?",
+    "reasons": {
+      "button": "Não encontrei o botão",
+      "broken": "Não funcionou na minha chamada",
+      "unneeded": "Não preciso dele agora",
+      "other": "Outro motivo"
+    },
+    "detail": "O que aconteceu? Você pode deixar em branco.",
+    "send": "Enviar resposta",
+    "stored": "Só o motivo, seu texto e a data são armazenados. Não inclua nomes nem outros dados pessoais."
+  },
+  "thanks": {
+    "headline": "Agradecemos",
+    "lead": "Sua resposta chegou. Você pode fechar esta guia.",
+    "home": "Ir para a página inicial"
+  }
+}

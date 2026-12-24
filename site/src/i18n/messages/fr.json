@@ -1,0 +1,95 @@
+{
+  "name": "PiP pour les appels Instagram",
+  "nav": {
+    "changelog": "Nouveautés",
+    "privacy": "Confidentialité",
+    "source": "Code source",
+    "language": "Langue"
+  },
+  "legal": "Sans lien avec Instagram ou Meta, qui n’approuvent ni ne sponsorisent cette extension. Instagram est une marque de Meta Platforms, Inc.",
+  "home": {
+    "title": "Image dans l’image pour les appels vidéo Instagram",
+    "description": "Ajoutez l’image dans l’image aux appels vidéo Instagram dans Chrome. L’appel reste dans une petite fenêtre au-dessus de tout. Gratuit, sans compte ni suivi.",
+    "headline": "Changez d’onglet.\nL’appel reste.",
+    "lead": "PiP pour les appels Instagram ajoute l’image dans l’image aux appels vidéo Instagram. L’appel reste dans une petite fenêtre au-dessus de tout ce que vous faites.",
+    "install": "Ajouter à Chrome",
+    "price": "Gratuit, pour Chrome sur ordinateur"
+  },
+  "demo": {
+    "title": "Essayez ici",
+    "call": "Appel vidéo",
+    "other": "Autre onglet",
+    "popOut": "Détacher",
+    "putBack": "Remettre",
+    "sayCall": "Cliquez sur « Détacher » dans l’appel.",
+    "sayCallOut": "La fenêtre flotte. Ouvrez maintenant l’autre onglet.",
+    "sayOther": "L’appel continue, mais vous ne le voyez pas. Revenez et détachez-le.",
+    "sayOtherOut": "Vous avez changé d’onglet, et l’appel est toujours là."
+  },
+  "steps": {
+    "title": "Comment détacher l’appel",
+    "list": [
+      {
+        "title": "Lancez un appel vidéo",
+        "text": "Sur instagram.com, dans Chrome. Le bouton n’apparaît pas avant le début de l’appel."
+      },
+      {
+        "title": "Cliquez sur le bouton dans le coin",
+        "text": "Il se trouve en haut à droite de l’appel, à côté des paramètres."
+      },
+      {
+        "title": "Allez dans n’importe quel onglet ou application",
+        "text": "La vidéo flotte par-dessus. Déplacez-la ou redimensionnez-la. Cliquez à nouveau pour la remettre en place."
+      }
+    ],
+    "caption": "Le coin supérieur droit d’un appel. Le premier bouton est celui que cette extension ajoute. Dans un vrai appel, il ressemble aux autres."
+  },
+  "questions": {
+    "title": "Questions",
+    "list": [
+      {
+        "question": "Pourquoi l’image dans l’image ne marche-t-elle pas dans les appels Instagram ?",
+        "answer": "Instagram la désactive pour la vidéo de l’appel, ainsi que le menu du clic droit. Chrome peut toujours afficher cette vidéo dans une petite fenêtre, mais la page n’a pas de bouton pour cela. Cette extension ajoute le bouton."
+      },
+      {
+        "question": "Je l’ai installée et rien n’a changé",
+        "answer": "C’est normal. Le bouton n’apparaît que pendant un appel, en haut à droite de la page d’appel."
+      },
+      {
+        "question": "Est-ce que ça marche avec un appel audio ?",
+        "answer": "Non. La fenêtre montre de la vidéo, donc la caméra de l’autre personne doit être allumée."
+      },
+      {
+        "question": "Pouvez-vous voir mes appels ?",
+        "answer": "Non. Tout se passe dans votre navigateur. L’extension n’a ni compte ni suivi, et elle n’envoie rien nulle part."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Bienvenue dans PiP pour les appels Instagram",
+    "headline": "Pip est prêt à flotter",
+    "lead": "PiP pour les appels Instagram est installé. Lancez un appel vidéo sur Instagram et regardez en haut à droite. Cela marche aussi dans les onglets déjà ouverts, donc rien à recharger.",
+    "open": "Ouvrir Instagram"
+  },
+  "goodbye": {
+    "title": "Au revoir de la part de PiP pour les appels Instagram",
+    "headline": "Pip a quitté l’appel",
+    "lead": "PiP pour les appels Instagram a été supprimé de Chrome.",
+    "restore": "Supprimé par erreur ? Ajoutez-le à nouveau",
+    "question": "Pourquoi l’avez-vous supprimé ?",
+    "reasons": {
+      "button": "Je n’ai pas trouvé le bouton",
+      "broken": "Ça n’a pas marché dans mon appel",
+      "unneeded": "Je n’en ai pas besoin pour le moment",
+      "other": "Autre chose"
+    },
+    "detail": "Que s’est-il passé ? Vous pouvez laisser ce champ vide.",
+    "send": "Envoyer la réponse",
+    "stored": "Seuls le motif, votre texte et la date sont enregistrés. Merci de ne pas indiquer de noms ni d’autres données personnelles."
+  },
+  "thanks": {
+    "headline": "Merci",
+    "lead": "Votre réponse est bien arrivée. Vous pouvez fermer cet onglet.",
+    "home": "Aller à la page d’accueil"
+  }
+}

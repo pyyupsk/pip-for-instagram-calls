@@ -1,10 +1,14 @@
 ---
-import { LOCALES, textFor } from '@/i18n/locales';
+import { LOCALES } from '@/i18n/locales';
+import { textFor } from '@/i18n/messages';
 
 const { lang = '' } = Astro.params;
 const t = textFor(lang);
 const nameOf = (locale: string) =>
   new Intl.DisplayNames(locale, { type: 'language' }).of(locale) ?? locale;
+const languages = LOCALES.map((locale) => ({ locale, label: nameOf(locale) })).toSorted((a, b) =>
+  a.label.localeCompare(b.label, 'en'),
+);
 ---
 
 <div>
@@ -25,24 +29,26 @@ const nameOf = (locale: string) =>
     </svg>
     <span class="max-sm:hidden">{nameOf(lang)}</span>
   </button>
-  <ul
+  <div
     id="languages"
     popover
     data-lenis-prevent
-    class="drop text-ink ring-line max-h-96 rounded-2xl bg-white p-2 opacity-0 shadow-lg ring-1 transition-opacity duration-150 open:opacity-100 starting:open:opacity-0"
+    class="drop text-ink ring-line max-h-96 rounded-2xl bg-white p-2 opacity-0 shadow-lg ring-1 transition-opacity duration-150 open:opacity-100 md:max-h-160 md:w-2xl starting:open:opacity-0"
   >
-    {LOCALES.map((locale) => (
-      <li>
-        <a
-          href={Astro.url.pathname.replace(`/${lang}/`, `/${locale}/`)}
-          hreflang={locale}
-          lang={locale}
-          aria-current={locale === lang ? 'page' : undefined}
-          class="hover:bg-fog aria-[current=page]:bg-fog block rounded-xl px-4 py-2.5 text-start text-base aria-[current=page]:font-bold"
-        >
-          {nameOf(locale)}
-        </a>
-      </li>
-    ))}
-  </ul>
+    <ul class="gap-2 md:columns-4">
+      {languages.map(({ locale, label }) => (
+        <li class="break-inside-avoid">
+          <a
+            href={Astro.url.pathname.replace(`/${lang}/`, `/${locale}/`)}
+            hreflang={locale}
+            lang={locale}
+            aria-current={locale === lang ? 'page' : undefined}
+            class="hover:bg-fog aria-[current=page]:bg-fog block rounded-xl px-4 py-2.5 text-start text-base aria-[current=page]:font-bold"
+          >
+            {label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
 </div>

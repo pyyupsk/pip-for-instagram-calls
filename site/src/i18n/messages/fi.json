@@ -1,0 +1,95 @@
+{
+  "name": "PiP Instagram-puheluille",
+  "nav": {
+    "changelog": "Uutta",
+    "privacy": "Tietosuoja",
+    "source": "Lähdekoodi",
+    "language": "Kieli"
+  },
+  "legal": "Ei yhteydessä Instagramiin tai Metaan, eivätkä ne tue tai sponsoroi tätä laajennusta. Instagram on Meta Platforms, Inc:n tavaramerkki.",
+  "home": {
+    "title": "Kuva kuvassa Instagram-videopuheluille",
+    "description": "Lisää kuva kuvassa Instagram-videopuheluihin Chromessa. Puhelu pysyy pienessä ikkunassa kaikkien välilehtien ja sovellusten päällä. Ilmainen, ei tiliä eikä seurantaa.",
+    "headline": "Vaihda välilehteä.\nPuhelu pysyy.",
+    "lead": "PiP Instagram-puheluille lisää kuva kuvassa -tilan Instagramin videopuheluihin. Puhelu pysyy pienessä ikkunassa kaiken muun päällä.",
+    "install": "Lisää Chromeen",
+    "price": "Ilmainen, tietokoneen Chromeen"
+  },
+  "demo": {
+    "title": "Kokeile tässä",
+    "call": "Videopuhelu",
+    "other": "Toinen välilehti",
+    "popOut": "Irrota",
+    "putBack": "Palauta",
+    "sayCall": "Napsauta puhelussa ”Irrota”.",
+    "sayCallOut": "Nyt se kelluu. Avaa toinen välilehti.",
+    "sayOther": "Puhelu jatkuu, mutta et näe sitä. Palaa takaisin ja irrota se.",
+    "sayOtherOut": "Vaihdoit välilehteä, ja puhelu on yhä näkyvissä."
+  },
+  "steps": {
+    "title": "Näin irrotat puhelun",
+    "list": [
+      {
+        "title": "Aloita videopuhelu",
+        "text": "Osoitteessa instagram.com, Chromessa. Painiketta ei näy ennen puhelun alkua."
+      },
+      {
+        "title": "Napsauta kulmassa olevaa painiketta",
+        "text": "Se on puhelun oikeassa yläkulmassa asetusten vieressä."
+      },
+      {
+        "title": "Siirry mihin tahansa välilehteen tai sovellukseen",
+        "text": "Video kelluu päällimmäisenä. Siirrä sitä tai muuta sen kokoa. Palauta se napsauttamalla uudelleen."
+      }
+    ],
+    "caption": "Puhelun oikea yläkulma. Ensimmäinen painike on se, jonka tämä laajennus lisää. Oikeassa puhelussa se näyttää samalta kuin muut."
+  },
+  "questions": {
+    "title": "Kysymyksiä",
+    "list": [
+      {
+        "question": "Miksi kuva kuvassa ei toimi Instagram-puheluissa?",
+        "answer": "Instagram poistaa sen käytöstä puhelun videosta, samoin hiiren oikean painikkeen valikon. Chrome voi silti näyttää videon pienessä ikkunassa, mutta sivulla ei ole siihen painiketta. Tämä laajennus lisää painikkeen."
+      },
+      {
+        "question": "Asensin sen, eikä mikään muuttunut",
+        "answer": "Se on normaalia. Painike näkyy vain puhelun aikana, puhelusivun oikeassa yläkulmassa."
+      },
+      {
+        "question": "Toimiiko se äänipuhelussa?",
+        "answer": "Ei. Ikkuna näyttää videota, joten toisen henkilön kameran on oltava päällä."
+      },
+      {
+        "question": "Näettekö puheluni?",
+        "answer": "Emme. Kaikki tapahtuu selaimessasi. Laajennuksessa ei ole tiliä eikä seurantaa, eikä se lähetä mitään minnekään."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Tervetuloa: PiP Instagram-puheluille",
+    "headline": "Pip on valmis kellumaan",
+    "lead": "PiP Instagram-puheluille on asennettu. Aloita videopuhelu Instagramissa ja katso oikeaan yläkulmaan. Se toimii myös jo avoinna olleissa välilehdissä, joten mitään ei tarvitse ladata uudelleen.",
+    "open": "Avaa Instagram"
+  },
+  "goodbye": {
+    "title": "Näkemiin: PiP Instagram-puheluille",
+    "headline": "Pip poistui puhelusta",
+    "lead": "PiP Instagram-puheluille on poistettu Chromesta.",
+    "restore": "Poistitko vahingossa? Lisää se uudelleen",
+    "question": "Miksi poistit sen?",
+    "reasons": {
+      "button": "En löytänyt painiketta",
+      "broken": "Se ei toiminut puhelussani",
+      "unneeded": "En tarvitse sitä nyt",
+      "other": "Jokin muu"
+    },
+    "detail": "Mitä tapahtui? Voit jättää tämän tyhjäksi.",
+    "send": "Lähetä vastaus",
+    "stored": "Vain syy, tekstisi ja päivämäärä tallennetaan. Älä kirjoita nimiä tai muita henkilötietoja."
+  },
+  "thanks": {
+    "headline": "Kiitos",
+    "lead": "Vastauksesi saapui. Voit sulkea tämän välilehden.",
+    "home": "Siirry etusivulle"
+  }
+}

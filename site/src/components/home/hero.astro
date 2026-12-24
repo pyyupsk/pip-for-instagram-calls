@@ -3,14 +3,14 @@ import Letters from '@/components/brand/letters.astro';
 import Window from '@/components/brand/window.astro';
 import Button from '@/components/ui/button.astro';
 import Languages from '@/components/ui/languages.astro';
-import { textFor } from '@/i18n/locales';
+import { textFor } from '@/i18n/messages';
 import { CHANGELOG_URL, PRIVACY_URL, SOURCE_URL, STORE_URL } from '@/links';
 
 const t = textFor(Astro.params.lang);
 ---
 
 <header class="wrap flex min-h-svh flex-col gap-6 pt-3.5 pb-11">
-  <nav aria-label="Site" class="flex items-center justify-end gap-6 font-medium">
+  <nav aria-label="Site" class="flex items-center justify-end gap-6 font-medium max-sm:gap-4">
     <a href={CHANGELOG_URL} class="py-2.5 hover:underline">{t.nav.changelog}</a>
     <a href={PRIVACY_URL} class="py-2.5 hover:underline">{t.nav.privacy}</a>
     <a href={SOURCE_URL} class="py-2.5 hover:underline max-sm:hidden">GitHub</a>

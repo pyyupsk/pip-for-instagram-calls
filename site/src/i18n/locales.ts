@@ -1,35 +1,32 @@
-import ar from './messages/ar';
-import en, { type Messages } from './messages/en';
-import fa from './messages/fa';
-import he from './messages/he';
-import th from './messages/th';
+import { match } from '@formatjs/intl-localematcher';
 
-const MESSAGES: Record<string, Messages> = { ar, en, fa, he, th };
-
-export const LOCALES = Object.keys(MESSAGES);
+// The same languages as the extension, in public/_locales.
+export const LOCALES =
+  'ar bg bn cs da de el en es es-419 fa fi fil fr gu he hi hr hu id it ja kn ko ml mr ms nl no pl pt-br pt-pt ro ru sk sr sv ta te th tr uk vi zh-cn zh-tw'.split(
+    ' ',
+  );
 export const FALLBACK = 'en';
 export const RIGHT_TO_LEFT = ['ar', 'fa', 'he'];
 
-export function textFor(locale = FALLBACK): Messages {
-  return MESSAGES[locale] ?? en;
+function isLanguageTag(tag: string): boolean {
+  try {
+    return Intl.getCanonicalLocales(tag).length > 0;
+  } catch {
+    return false;
+  }
 }
 
 // Reads an Accept-Language header such as "th-TH,th;q=0.9,en;q=0.8".
 export function pickLocale(header: string | null): string {
   const wanted = (header ?? '')
-    .toLowerCase()
     .split(',')
     .map((part) => {
       const [tag = '', quality = 'q=1'] = part.split(';').map((piece) => piece.trim());
       return { tag, quality: Number(quality.replace('q=', '')) };
     })
-    .filter(({ quality }) => quality > 0)
-    .toSorted((a, b) => b.quality - a.quality);
+    .filter(({ tag, quality }) => quality > 0 && isLanguageTag(tag))
+    .toSorted((a, b) => b.quality - a.quality)
+    .map(({ tag }) => tag);
 
-  for (const { tag } of wanted) {
-    const match = [tag, tag.split('-')[0]].find((code) => code && LOCALES.includes(code));
-    if (match) return match;
-  }
-
-  return FALLBACK;
+  return match(wanted, LOCALES, FALLBACK);
 }

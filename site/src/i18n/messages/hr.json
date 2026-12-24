@@ -1,0 +1,95 @@
+{
+  "name": "PiP za Instagram pozive",
+  "nav": {
+    "changelog": "Novosti",
+    "privacy": "Privatnost",
+    "source": "Izvorni kod",
+    "language": "Jezik"
+  },
+  "legal": "Nije povezano s Instagramom ni tvrtkom Meta, niti ga oni podržavaju ili sponzoriraju. Instagram je zaštitni znak tvrtke Meta Platforms, Inc.",
+  "home": {
+    "title": "Slika u slici za videopozive na Instagramu",
+    "description": "Dodajte sliku u slici videopozivima na Instagramu u Chromeu. Poziv ostaje u malom prozoru iznad svih kartica i aplikacija. Besplatno, bez računa i bez praćenja.",
+    "headline": "Promijenite karticu.\nPoziv ostaje.",
+    "lead": "PiP za Instagram pozive dodaje sliku u slici videopozivima na Instagramu. Poziv ostaje u malom prozoru iznad svega što radite.",
+    "install": "Dodaj u Chrome",
+    "price": "Besplatno, za Chrome na računalu"
+  },
+  "demo": {
+    "title": "Isprobajte ovdje",
+    "call": "Videopoziv",
+    "other": "Druga kartica",
+    "popOut": "Izdvoji",
+    "putBack": "Vrati",
+    "sayCall": "Kliknite „Izdvoji” u pozivu.",
+    "sayCallOut": "Prozor sada pluta. Otvorite drugu karticu.",
+    "sayOther": "Poziv još traje, ali ga ne vidite. Vratite se i izdvojite ga.",
+    "sayOtherOut": "Promijenili ste karticu, a poziv je i dalje tu."
+  },
+  "steps": {
+    "title": "Kako izdvojiti poziv",
+    "list": [
+      {
+        "title": "Započnite videopoziv",
+        "text": "Na instagram.com, u Chromeu. Gumba nema prije početka poziva."
+      },
+      {
+        "title": "Kliknite gumb u kutu",
+        "text": "Nalazi se gore desno u pozivu, pokraj postavki."
+      },
+      {
+        "title": "Idite na bilo koju karticu ili aplikaciju",
+        "text": "Video pluta na vrhu. Pomaknite ga ili mu promijenite veličinu. Kliknite ponovno da ga vratite."
+      }
+    ],
+    "caption": "Gornji desni kut poziva. Prvi gumb dodaje ovo proširenje. U stvarnom pozivu izgleda kao i ostali."
+  },
+  "questions": {
+    "title": "Pitanja",
+    "list": [
+      {
+        "question": "Zašto slika u slici ne radi u pozivima na Instagramu?",
+        "answer": "Instagram je isključuje za video u pozivu, zajedno s izbornikom desnog klika. Chrome i dalje može prikazati taj video u malom prozoru, ali stranica nema gumb za to. Ovo proširenje dodaje gumb."
+      },
+      {
+        "question": "Instalirano je, a ništa se nije promijenilo",
+        "answer": "To je normalno. Gumb se pojavljuje samo tijekom poziva, gore desno na stranici poziva."
+      },
+      {
+        "question": "Radi li s glasovnim pozivom?",
+        "answer": "Ne. Prozor prikazuje video, pa druga osoba mora imati uključenu kameru."
+      },
+      {
+        "question": "Možete li vidjeti moje pozive?",
+        "answer": "Ne. Sve se događa u vašem pregledniku. Proširenje nema račun ni praćenje i nikamo ništa ne šalje."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Dobro došli u PiP za Instagram pozive",
+    "headline": "Pip je spreman za plutanje",
+    "lead": "Proširenje PiP za Instagram pozive je instalirano. Započnite videopoziv na Instagramu i pogledajte gore desno. Radi i u karticama koje su već bile otvorene, pa ništa ne treba ponovno učitavati.",
+    "open": "Otvori Instagram"
+  },
+  "goodbye": {
+    "title": "Doviđenja od PiP za Instagram pozive",
+    "headline": "Pip je napustio poziv",
+    "lead": "Proširenje PiP za Instagram pozive uklonjeno je iz Chromea.",
+    "restore": "Uklonjeno slučajno? Dodajte ga ponovno",
+    "question": "Zašto ste ga uklonili?",
+    "reasons": {
+      "button": "Nije bilo moguće pronaći gumb",
+      "broken": "Nije radilo u mojem pozivu",
+      "unneeded": "Sada mi ne treba",
+      "other": "Nešto drugo"
+    },
+    "detail": "Što se dogodilo? Možete ostaviti prazno.",
+    "send": "Pošalji odgovor",
+    "stored": "Spremaju se samo razlog, vaš tekst i datum. Nemojte upisivati imena ni druge osobne podatke."
+  },
+  "thanks": {
+    "headline": "Hvala",
+    "lead": "Vaš je odgovor stigao. Možete zatvoriti ovu karticu.",
+    "home": "Idi na početnu stranicu"
+  }
+}

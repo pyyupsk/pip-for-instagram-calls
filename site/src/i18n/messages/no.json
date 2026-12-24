@@ -1,0 +1,95 @@
+{
+  "name": "PiP for Instagram-anrop",
+  "nav": {
+    "changelog": "Nyheter",
+    "privacy": "Personvern",
+    "source": "Kildekode",
+    "language": "Språk"
+  },
+  "legal": "Ikke tilknyttet, godkjent eller sponset av Instagram eller Meta. Instagram er et varemerke for Meta Platforms, Inc.",
+  "home": {
+    "title": "Bilde-i-bilde for Instagram-videoanrop",
+    "description": "Legg til bilde-i-bilde i Instagram-videoanrop i Chrome. Anropet blir i et lite vindu over alle faner og apper. Gratis, uten konto og uten sporing.",
+    "headline": "Bytt fane.\nAnropet blir.",
+    "lead": "PiP for Instagram-anrop legger til bilde-i-bilde i videoanrop på Instagram. Anropet blir i et lite vindu over alt annet du gjør.",
+    "install": "Legg til i Chrome",
+    "price": "Gratis, for Chrome på datamaskin"
+  },
+  "demo": {
+    "title": "Prøv det her",
+    "call": "Videoanrop",
+    "other": "En annen fane",
+    "popOut": "Løsne",
+    "putBack": "Sett tilbake",
+    "sayCall": "Klikk på «Løsne» i anropet.",
+    "sayCallOut": "Nå flyter det. Åpne den andre fanen.",
+    "sayOther": "Anropet pågår fortsatt, men du ser det ikke. Gå tilbake og løsne det.",
+    "sayOtherOut": "Du byttet fane, og anropet er der fortsatt."
+  },
+  "steps": {
+    "title": "Slik løsner du anropet",
+    "list": [
+      {
+        "title": "Start et videoanrop",
+        "text": "På instagram.com i Chrome. Knappen er ikke der før anropet starter."
+      },
+      {
+        "title": "Klikk på knappen i hjørnet",
+        "text": "Den er øverst til høyre i anropet, ved siden av innstillingene."
+      },
+      {
+        "title": "Gå til hvilken som helst fane eller app",
+        "text": "Videoen flyter øverst. Flytt den eller endre størrelsen. Klikk igjen for å sette den tilbake."
+      }
+    ],
+    "caption": "Øvre høyre hjørne av et anrop. Den første knappen er den utvidelsen legger til. I et ekte anrop ser den ut som de andre."
+  },
+  "questions": {
+    "title": "Spørsmål",
+    "list": [
+      {
+        "question": "Hvorfor virker ikke bilde-i-bilde i Instagram-anrop?",
+        "answer": "Instagram slår det av for videoen i anropet, sammen med høyreklikkmenyen. Chrome kan fortsatt vise videoen i et lite vindu, men siden har ingen knapp for det. Denne utvidelsen legger til knappen."
+      },
+      {
+        "question": "Jeg installerte den, og ingenting endret seg",
+        "answer": "Det er normalt. Knappen vises bare under et anrop, øverst til høyre på anropssiden."
+      },
+      {
+        "question": "Virker det med taleanrop?",
+        "answer": "Nei. Vinduet viser video, så kameraet til den andre må være på."
+      },
+      {
+        "question": "Kan dere se anropene mine?",
+        "answer": "Nei. Alt skjer i nettleseren din. Utvidelsen har ingen konto og ingen sporing, og den sender ikke noe noe sted."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Velkommen til PiP for Instagram-anrop",
+    "headline": "Pip er klar til å flyte",
+    "lead": "PiP for Instagram-anrop er installert. Start et videoanrop på Instagram og se øverst til høyre. Det virker også i faner du allerede hadde åpne, så du trenger ikke å laste inn noe på nytt.",
+    "open": "Åpne Instagram"
+  },
+  "goodbye": {
+    "title": "Ha det fra PiP for Instagram-anrop",
+    "headline": "Pip har forlatt anropet",
+    "lead": "PiP for Instagram-anrop er fjernet fra Chrome.",
+    "restore": "Fjernet ved en feil? Legg den til igjen",
+    "question": "Hvorfor fjernet du den?",
+    "reasons": {
+      "button": "Jeg fant ikke knappen",
+      "broken": "Den virket ikke i anropet mitt",
+      "unneeded": "Jeg trenger den ikke nå",
+      "other": "Noe annet"
+    },
+    "detail": "Hva skjedde? Du kan la feltet stå tomt.",
+    "send": "Send svar",
+    "stored": "Bare årsaken, teksten din og datoen lagres. Ikke skriv navn eller andre personopplysninger."
+  },
+  "thanks": {
+    "headline": "Takk",
+    "lead": "Svaret ditt er mottatt. Du kan lukke denne fanen.",
+    "home": "Gå til forsiden"
+  }
+}

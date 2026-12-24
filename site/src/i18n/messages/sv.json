@@ -1,0 +1,95 @@
+{
+  "name": "PiP för Instagram-samtal",
+  "nav": {
+    "changelog": "Nyheter",
+    "privacy": "Integritet",
+    "source": "Källkod",
+    "language": "Språk"
+  },
+  "legal": "Inte ansluten till, godkänd av eller sponsrad av Instagram eller Meta. Instagram är ett varumärke som tillhör Meta Platforms, Inc.",
+  "home": {
+    "title": "Bild-i-bild för Instagram-videosamtal",
+    "description": "Lägg till bild-i-bild i Instagram-videosamtal i Chrome. Samtalet stannar i ett litet fönster ovanpå alla flikar och appar. Gratis, utan konto och utan spårning.",
+    "headline": "Byt flik.\nSamtalet stannar.",
+    "lead": "PiP för Instagram-samtal lägger till bild-i-bild i videosamtal på Instagram. Samtalet stannar i ett litet fönster ovanpå allt annat du gör.",
+    "install": "Lägg till i Chrome",
+    "price": "Gratis, för Chrome på datorn"
+  },
+  "demo": {
+    "title": "Prova här",
+    "call": "Videosamtal",
+    "other": "En annan flik",
+    "popOut": "Lossa",
+    "putBack": "Sätt tillbaka",
+    "sayCall": "Klicka på ”Lossa” i samtalet.",
+    "sayCallOut": "Nu flyter det. Öppna den andra fliken.",
+    "sayOther": "Samtalet pågår fortfarande, men du ser det inte. Gå tillbaka och lossa det.",
+    "sayOtherOut": "Du bytte flik och samtalet är kvar."
+  },
+  "steps": {
+    "title": "Så lossar du samtalet",
+    "list": [
+      {
+        "title": "Starta ett videosamtal",
+        "text": "På instagram.com i Chrome. Knappen finns inte innan samtalet börjar."
+      },
+      {
+        "title": "Klicka på knappen i hörnet",
+        "text": "Den finns högst upp till höger i samtalet, bredvid inställningarna."
+      },
+      {
+        "title": "Gå till valfri flik eller app",
+        "text": "Videon flyter ovanpå. Flytta den eller ändra storleken. Klicka igen för att sätta tillbaka den."
+      }
+    ],
+    "caption": "Övre högra hörnet av ett samtal. Den första knappen är den som tillägget lägger till. I ett riktigt samtal ser den ut som de andra."
+  },
+  "questions": {
+    "title": "Frågor",
+    "list": [
+      {
+        "question": "Varför fungerar inte bild-i-bild i Instagram-samtal?",
+        "answer": "Instagram stänger av det för videon i samtalet, tillsammans med högerklicksmenyn. Chrome kan fortfarande visa videon i ett litet fönster, men sidan har ingen knapp för det. Tillägget lägger till knappen."
+      },
+      {
+        "question": "Jag installerade det och inget ändrades",
+        "answer": "Det är normalt. Knappen visas bara under ett samtal, högst upp till höger på samtalssidan."
+      },
+      {
+        "question": "Fungerar det med röstsamtal?",
+        "answer": "Nej. Fönstret visar video, så den andra personens kamera måste vara på."
+      },
+      {
+        "question": "Kan ni se mina samtal?",
+        "answer": "Nej. Allt sker i din webbläsare. Tillägget har inget konto och ingen spårning, och det skickar ingenting någonstans."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Välkommen till PiP för Instagram-samtal",
+    "headline": "Pip är redo att flyta",
+    "lead": "PiP för Instagram-samtal är installerat. Starta ett videosamtal på Instagram och titta högst upp till höger. Det fungerar även i flikar du redan hade öppna, så du behöver inte ladda om något.",
+    "open": "Öppna Instagram"
+  },
+  "goodbye": {
+    "title": "Hej då från PiP för Instagram-samtal",
+    "headline": "Pip har lämnat samtalet",
+    "lead": "PiP för Instagram-samtal har tagits bort från Chrome.",
+    "restore": "Tog du bort det av misstag? Lägg till det igen",
+    "question": "Varför tog du bort det?",
+    "reasons": {
+      "button": "Jag hittade inte knappen",
+      "broken": "Det fungerade inte i mitt samtal",
+      "unneeded": "Jag behöver det inte just nu",
+      "other": "Något annat"
+    },
+    "detail": "Vad hände? Du kan lämna fältet tomt.",
+    "send": "Skicka svar",
+    "stored": "Bara orsaken, din text och datumet sparas. Skriv inte namn eller andra personuppgifter."
+  },
+  "thanks": {
+    "headline": "Tack",
+    "lead": "Ditt svar har kommit fram. Du kan stänga den här fliken.",
+    "home": "Gå till startsidan"
+  }
+}

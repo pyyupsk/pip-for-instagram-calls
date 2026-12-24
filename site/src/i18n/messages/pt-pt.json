@@ -1,0 +1,95 @@
+{
+  "name": "PiP para chamadas do Instagram",
+  "nav": {
+    "changelog": "Novidades",
+    "privacy": "Privacidade",
+    "source": "Código-fonte",
+    "language": "Idioma"
+  },
+  "legal": "Sem ligação ao Instagram ou à Meta, que não apoiam nem patrocinam esta extensão. Instagram é uma marca da Meta Platforms, Inc.",
+  "home": {
+    "title": "Ecrã no ecrã para videochamadas do Instagram",
+    "description": "Adicione ecrã no ecrã às videochamadas do Instagram no Chrome. A chamada fica numa janela pequena sobre todos os separadores e aplicações. Grátis, sem conta e sem rastreio.",
+    "headline": "Mude de separador.\nA chamada fica.",
+    "lead": "PiP para chamadas do Instagram adiciona ecrã no ecrã às videochamadas do Instagram. A chamada fica numa janela pequena por cima de tudo o que fizer.",
+    "install": "Adicionar ao Chrome",
+    "price": "Grátis, para o Chrome no computador"
+  },
+  "demo": {
+    "title": "Experimente aqui",
+    "call": "Videochamada",
+    "other": "Outro separador",
+    "popOut": "Destacar",
+    "putBack": "Repor",
+    "sayCall": "Clique em “Destacar” na chamada.",
+    "sayCallOut": "Já está a flutuar. Agora abra o outro separador.",
+    "sayOther": "A chamada continua, mas não a vê. Volte e destaque a janela.",
+    "sayOtherOut": "Mudou de separador e a chamada continua ali."
+  },
+  "steps": {
+    "title": "Como destacar a chamada",
+    "list": [
+      {
+        "title": "Inicie uma videochamada",
+        "text": "Em instagram.com, no Chrome. O botão não aparece antes de a chamada começar."
+      },
+      {
+        "title": "Clique no botão do canto",
+        "text": "Está no canto superior direito da chamada, ao lado das definições."
+      },
+      {
+        "title": "Vá para qualquer separador ou aplicação",
+        "text": "O vídeo flutua por cima. Mova-o ou redimensione-o. Clique novamente para o repor."
+      }
+    ],
+    "caption": "O canto superior direito de uma chamada. O primeiro botão é o que esta extensão adiciona. Numa chamada real, é igual aos outros."
+  },
+  "questions": {
+    "title": "Perguntas",
+    "list": [
+      {
+        "question": "Porque é que o ecrã no ecrã não funciona nas chamadas do Instagram?",
+        "answer": "O Instagram desativa-o no vídeo da chamada, juntamente com o menu do botão direito. O Chrome ainda consegue mostrar esse vídeo numa janela pequena, mas a página não tem um botão para isso. Esta extensão adiciona o botão."
+      },
+      {
+        "question": "Instalei e nada mudou",
+        "answer": "É normal. O botão só aparece durante uma chamada, no canto superior direito da página."
+      },
+      {
+        "question": "Funciona em chamadas de voz?",
+        "answer": "Não. A janela mostra vídeo, por isso a câmara da outra pessoa tem de estar ligada."
+      },
+      {
+        "question": "Conseguem ver as minhas chamadas?",
+        "answer": "Não. Tudo acontece no seu navegador. A extensão não tem conta nem rastreio e não envia nada para lado nenhum."
+      }
+    ]
+  },
+  "welcome": {
+    "title": "Boas-vindas ao PiP para chamadas do Instagram",
+    "headline": "O Pip está pronto a flutuar",
+    "lead": "PiP para chamadas do Instagram está instalado. Inicie uma videochamada no Instagram e olhe para o canto superior direito. Também funciona nos separadores que já estavam abertos, por isso não é preciso recarregar nada.",
+    "open": "Abrir o Instagram"
+  },
+  "goodbye": {
+    "title": "Adeus do PiP para chamadas do Instagram",
+    "headline": "O Pip saiu da chamada",
+    "lead": "PiP para chamadas do Instagram foi removido do Chrome.",
+    "restore": "Removeu por engano? Adicione novamente",
+    "question": "Porque o removeu?",
+    "reasons": {
+      "button": "Não encontrei o botão",
+      "broken": "Não funcionou na minha chamada",
+      "unneeded": "Não preciso dele agora",
+      "other": "Outro motivo"
+    },
+    "detail": "O que aconteceu? Pode deixar em branco.",
+    "send": "Enviar resposta",
+    "stored": "Só o motivo, o seu texto e a data são guardados. Não inclua nomes nem outros dados pessoais."
+  },
+  "thanks": {
+    "headline": "Agradecemos",
+    "lead": "A sua resposta chegou. Pode fechar este separador.",
+    "home": "Ir para a página inicial"
+  }
+}
