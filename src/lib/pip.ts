@@ -1,22 +1,15 @@
-export type PipFailure = 'no-video' | 'denied' | 'failed';
-export type PipResult = Readonly<{ ok: true }> | Readonly<{ ok: false; error: PipFailure }>;
-
-export type Pip = Readonly<{
-  toggle: () => Promise<PipResult>;
-  dispose: () => void;
-}>;
-
-export function createPip(options: {
-  document: Document;
+export function createPip({
+  select,
+  onChange,
+}: Readonly<{
   select: () => HTMLVideoElement | undefined;
   onChange: (active: boolean) => void;
-}): Pip {
-  const { document: doc, select, onChange } = options;
-
+}>) {
   let target: HTMLVideoElement | null = null;
   let wasDisabled = false;
   let busy = false;
-  let disposed = false;
+  const listeners = new AbortController();
+  const { signal } = listeners;
 
   function releaseTarget() {
     if (target !== null) target.disablePictureInPicture = wasDisabled;
@@ -24,53 +17,50 @@ export function createPip(options: {
   }
 
   function sync() {
-    const active = Boolean(doc.pictureInPictureElement);
+    const active = Boolean(document.pictureInPictureElement);
     onChange(active);
     if (!active) releaseTarget();
   }
 
-  async function toggle(): Promise<PipResult> {
-    if (busy || disposed) return { ok: true };
+  async function toggle(): Promise<
+    { ok: true } | { ok: false; error: 'noVideo' | 'denied' | 'failed' }
+  > {
+    if (busy || signal.aborted) return { ok: true };
     busy = true;
     try {
-      if (doc.pictureInPictureElement) {
-        await doc.exitPictureInPicture();
+      if (document.pictureInPictureElement) {
+        await document.exitPictureInPicture();
         return { ok: true };
       }
 
       const video = select();
-      if (!video) return { ok: false, error: 'no-video' };
+      if (!video) return { ok: false, error: 'noVideo' };
 
       releaseTarget();
       target = video;
       wasDisabled = video.disablePictureInPicture;
       video.disablePictureInPicture = false;
-      try {
-        await video.requestPictureInPicture();
-      } catch (error) {
-        if ((error as Error | null)?.name === 'NotAllowedError')
-          return { ok: false, error: 'denied' };
-        return { ok: false, error: 'failed' };
-      }
+      await video.requestPictureInPicture();
 
-      if (disposed && doc.pictureInPictureElement === video) await doc.exitPictureInPicture();
+      if (signal.aborted && document.pictureInPictureElement === video)
+        await document.exitPictureInPicture();
       return { ok: true };
-    } catch {
-      return { ok: false, error: 'failed' };
+    } catch (error) {
+      const denied = (error as Error | null)?.name === 'NotAllowedError';
+
+      return { ok: false, error: denied ? 'denied' : 'failed' };
     } finally {
       busy = false;
-      if (!disposed) sync();
+      if (!signal.aborted) sync();
     }
   }
 
-  doc.addEventListener('enterpictureinpicture', sync, true);
-  doc.addEventListener('leavepictureinpicture', sync, true);
+  document.addEventListener('enterpictureinpicture', sync, { capture: true, signal });
+  document.addEventListener('leavepictureinpicture', sync, { capture: true, signal });
 
   function dispose() {
-    disposed = true;
-    doc.removeEventListener('enterpictureinpicture', sync, true);
-    doc.removeEventListener('leavepictureinpicture', sync, true);
-    // no exit here: the window keeps playing, and the element goes away with the call
+    listeners.abort();
+    // The open window keeps playing. Its video goes away with the call.
     releaseTarget();
   }
 

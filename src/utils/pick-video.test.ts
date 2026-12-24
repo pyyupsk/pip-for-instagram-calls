@@ -1,57 +1,51 @@
-import { beforeAll, describe, expect, test } from 'bun:test';
+import { expect, test } from 'bun:test';
 
 import { pickVideo } from './pick-video';
 
-type Fake = Readonly<{
-  area: number;
-  readyState?: number;
-  paused?: boolean;
-  visibility?: string;
-  live?: boolean;
-}>;
-
-function video(fake: Fake): HTMLVideoElement {
-  const track = { readyState: fake.live === false ? 'ended' : 'live', enabled: true };
-  return {
-    readyState: fake.readyState ?? 4,
-    paused: fake.paused ?? false,
+function video(width: number, state: Readonly<Record<string, unknown>> = {}) {
+  const track = { readyState: 'live', enabled: true };
+  const element = document.createElement('video');
+  const playing = {
+    readyState: 4,
+    paused: false,
     videoWidth: 480,
-    visibility: fake.visibility ?? 'visible',
     srcObject: { getVideoTracks: () => [track] },
-    getBoundingClientRect: () => ({ width: fake.area, height: 1 }),
-  } as unknown as HTMLVideoElement;
+    getBoundingClientRect: () => ({ width, height: 1 }),
+  };
+  for (const [name, value] of Object.entries({ ...playing, ...state })) {
+    Object.defineProperty(element, name, { value });
+  }
+  document.body.append(element);
+
+  return element;
 }
 
-beforeAll(() => {
-  globalThis.getComputedStyle = ((element: { visibility?: string }) =>
-    ({
-      visibility: element.visibility ?? 'visible',
-    }) as CSSStyleDeclaration) as typeof getComputedStyle;
+function hidden(width: number) {
+  const element = video(width);
+  element.style.visibility = 'hidden';
+
+  return element;
+}
+
+const ended = { getVideoTracks: () => [{ readyState: 'ended', enabled: true }] };
+
+test('returns nothing when the call has no video', () => {
+  expect(pickVideo([])).toBeUndefined();
 });
 
-describe('pickVideo', () => {
-  test('returns nothing when the call has no video', () => {
-    expect(pickVideo([])).toBeUndefined();
-  });
+test('returns the largest video', () => {
+  const large = video(900);
 
-  test('skips a buffer that has no picture yet', () => {
-    const blank = video({ area: 900, readyState: 0 });
-    const playing = video({ area: 400 });
-    expect(pickVideo([blank, playing])).toBe(playing);
-  });
+  expect(pickVideo([video(100), large, video(400)])).toBe(large);
+});
 
-  test('skips paused, hidden and ended videos', () => {
-    const paused = video({ area: 800, paused: true });
-    const hidden = video({ area: 700, visibility: 'hidden' });
-    const ended = video({ area: 600, live: false });
-    const playing = video({ area: 100 });
-    expect(pickVideo([paused, hidden, ended, playing])).toBe(playing);
-  });
+test.each([
+  ['has no picture yet', () => video(900, { readyState: 0 })],
+  ['is paused', () => video(900, { paused: true })],
+  ['is hidden', () => hidden(900)],
+  ['has ended', () => video(900, { srcObject: ended })],
+])('skips a video that %s', (_name, larger) => {
+  const playing = video(100);
 
-  test('returns the largest candidate', () => {
-    const small = video({ area: 100 });
-    const large = video({ area: 900 });
-    const medium = video({ area: 400 });
-    expect(pickVideo([small, large, medium])).toBe(large);
-  });
+  expect(pickVideo([larger(), playing])).toBe(playing);
 });

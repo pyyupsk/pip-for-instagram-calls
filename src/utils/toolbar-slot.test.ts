@@ -1,152 +1,44 @@
-import { describe, expect, test } from 'bun:test';
+import { expect, test } from 'bun:test';
 
-import { findToolbarByIcon, findToolbarSlot } from './toolbar-slot';
+import { findToolbar } from './toolbar-slot';
 
-type Fake = {
-  label?: string;
-  button?: boolean;
-  icon?: string;
-  parentElement: Fake | null;
-  children: Fake[];
-  append: (...children: Fake[]) => void;
-  getAttribute: (name: string) => string | null;
-  contains: (child: Fake | undefined) => boolean;
-  querySelector: (selector: string) => Fake | null;
-  querySelectorAll: (selector: string) => Fake[];
-};
+const icon = (path: string) =>
+  `<button aria-label="แปลแล้ว"><svg><path d="${path}"/></svg></button>`;
+const GEAR = icon('M19.842 7.526A1.5 1.5 0 0 0 18.419 6.5h-1');
+const ENTER_FULLSCREEN = icon('M20.928 10.121a1 1 0 0 1 1 1');
+const EXIT_FULLSCREEN = icon('M27.069 13.875a1 1 0 0 1 1 1');
+const SETTINGS = '<button aria-label="Settings"></button>';
+const OTHERS = '<button></button><button></button><button></button>';
 
-function node(label?: string): Fake {
-  const self: Fake = {
-    label,
-    parentElement: null,
-    children: [],
-    append(...children) {
-      for (const child of children) {
-        child.parentElement = self;
-        self.children.push(child);
-      }
-    },
-    getAttribute: (name) => (name === 'aria-label' ? (self.label ?? null) : null),
-    contains(child) {
-      for (let current: Fake | null | undefined = child; current; current = current.parentElement) {
-        if (current === self) return true;
-      }
-      return false;
-    },
-    querySelector: (selector) => (self.icon && selector.includes(self.icon) ? node() : null),
-    querySelectorAll(selector) {
-      if (selector !== 'button,[role="button"]') throw new Error(`unexpected ${selector}`);
-      const found: Fake[] = [];
-      const walk = (element: Fake) => {
-        for (const child of element.children) {
-          if (child.button) found.push(child);
-          walk(child);
-        }
-      };
-      walk(self);
-      return found;
-    },
-  };
-  return self;
-}
+const call = (settings: string, fullscreen: string) =>
+  `<div><div id="toolbar"><div id="slot">${settings}</div>${fullscreen}</div><div>${OTHERS}</div></div>`;
 
-const CONTROLS = 'button,[role="button"]';
+test.each([
+  ['English', call(SETTINGS, '<button aria-label="Enter full screen"></button>')],
+  ['English in full screen', call(SETTINGS, '<button aria-label="Exit full screen"></button>')],
+  ['translated', call(GEAR, ENTER_FULLSCREEN)],
+  [
+    'translated, with another button beside the settings',
+    call(`${GEAR}<button></button>`, ENTER_FULLSCREEN),
+  ],
+  ['translated in full screen', call(GEAR, EXIT_FULLSCREEN)],
+  ['inside a larger control', `<div role="button">${call(GEAR, ENTER_FULLSCREEN)}</div>`],
+])('finds the place beside the settings: %s', (_name, html) => {
+  document.body.innerHTML = html;
 
-function button(label?: string): Fake {
-  const element = node(label);
-  element.button = true;
-  return element;
-}
+  const found = findToolbar();
 
-function icon(path: string): Fake {
-  const element = button('แปลแล้ว');
-  element.icon = path;
-  return element;
-}
-
-const GEAR = 'M19.842 7.526';
-const ENTER_FULLSCREEN = 'M20.928 10.121';
-const EXIT_FULLSCREEN = 'M27.069 13.875';
-
-function translatedCall(fullscreen: Fake) {
-  const page = node();
-  const top = node();
-  const settingsSlot = node();
-  const bottom = node();
-  const settings = icon(GEAR);
-  settingsSlot.append(settings);
-  top.append(settingsSlot, fullscreen);
-  bottom.append(button('a'), button('b'), button('c'), button('d'));
-  page.append(top, bottom);
-
-  return {
-    controls: page.querySelectorAll(CONTROLS) as unknown as Element[],
-    top,
-    settingsSlot,
-    settings,
-  };
-}
-
-describe('findToolbarSlot', () => {
-  test('returns the toolbar that holds both labelled controls', () => {
-    const toolbar = node();
-    const settingsSlot = node();
-    const settings = node('Settings');
-    const fullscreen = node('Enter full screen');
-    settingsSlot.append(settings);
-    toolbar.append(settingsSlot, fullscreen);
-
-    const slot = findToolbarSlot([settings, fullscreen] as unknown as Element[]);
-    expect(slot?.toolbar).toBe(toolbar as unknown as Element);
-    expect(slot?.slot).toBe(settingsSlot as unknown as Element);
-  });
-
-  test('accepts the exit full screen label', () => {
-    const toolbar = node();
-    const settings = node('Settings');
-    const fullscreen = node('Exit full screen');
-    toolbar.append(settings, fullscreen);
-
-    const slot = findToolbarSlot([settings, fullscreen] as unknown as Element[]);
-    expect(slot?.slot).toBe(settings as unknown as Element);
-  });
-
-  test('returns null when the full screen control is missing', () => {
-    expect(findToolbarSlot([node('Settings')] as unknown as Element[])).toBeNull();
-  });
-
-  test('returns null when the settings control is missing', () => {
-    expect(findToolbarSlot([node('Enter full screen')] as unknown as Element[])).toBeNull();
-  });
+  expect(found?.toolbar.id).toBe('toolbar');
+  expect(found?.slot.id).toBe('slot');
+  expect(found?.settings).toBe(document.querySelector('#slot button') as Element);
 });
 
-describe('findToolbarByIcon', () => {
-  test('finds the top row of a translated call', () => {
-    const { controls, top, settingsSlot, settings } = translatedCall(icon(ENTER_FULLSCREEN));
+test.each([
+  ['the English lobby, which has no full screen button', OTHERS + SETTINGS],
+  ['the translated lobby, which has no full screen button', OTHERS + GEAR],
+  ['a page without settings', OTHERS + ENTER_FULLSCREEN],
+])('finds nothing in %s', (_name, html) => {
+  document.body.innerHTML = `<div>${html}</div>`;
 
-    const found = findToolbarByIcon(controls);
-
-    expect(found?.toolbar).toBe(top as unknown as Element);
-    expect(found?.slot).toBe(settingsSlot as unknown as Element);
-    expect(found?.settings).toBe(settings as unknown as Element);
-  });
-
-  test('keeps the row while the call is full screen', () => {
-    const { controls, top } = translatedCall(icon(EXIT_FULLSCREEN));
-
-    expect(findToolbarByIcon(controls)?.toolbar).toBe(top as unknown as Element);
-  });
-
-  test('skips the lobby, which has settings but no full screen control', () => {
-    const lobby = node();
-    lobby.append(button('a'), button('b'), button('c'), icon(GEAR));
-
-    const controls = lobby.querySelectorAll(CONTROLS) as unknown as Element[];
-
-    expect(findToolbarByIcon(controls)).toBeNull();
-  });
-
-  test('returns null without the settings icon', () => {
-    expect(findToolbarByIcon([icon(ENTER_FULLSCREEN)] as unknown as Element[])).toBeNull();
-  });
+  expect(findToolbar()).toBeNull();
 });

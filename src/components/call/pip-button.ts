@@ -1,4 +1,4 @@
-export const PIP_BUTTON_ID = 'instagram-pip';
+const PIP_BUTTON_ID = 'instagram-pip';
 
 const TOOLTIP_DELAY = 300;
 
@@ -31,27 +31,17 @@ const MARKUP = `
 <div id="notice" role="status" aria-live="polite"></div>
 `;
 
-export type PipButton = Readonly<{
-  host: HTMLElement;
-  button: HTMLButtonElement;
-  setActive: (active: boolean) => void;
-  setDisabled: (disabled: boolean) => void;
-  showNotice: (text: string) => void;
-  hideTooltip: () => void;
-  dispose: () => void;
-}>;
-
 function need<T extends Element>(root: ParentNode, selector: string): T {
   const element = root.querySelector<T>(selector);
   if (!element) throw new Error(`missing ${selector}`);
   return element;
 }
 
-export function createPipButton(labels: Readonly<{ enter: string; exit: string }>): PipButton {
+export function createPipButton(labels: Readonly<{ enter: string; exit: string }>) {
   const host = document.createElement('div');
   host.id = PIP_BUTTON_ID;
   host.style.cssText =
-    'display:none;position:relative;align-self:flex-start;vertical-align:top;margin-top:8px;padding:4px;width:40px;height:40px;box-sizing:content-box;pointer-events:auto;';
+    'display:inline-block;position:relative;align-self:flex-start;vertical-align:top;margin-top:8px;padding:4px;width:40px;height:40px;box-sizing:content-box;pointer-events:auto;';
 
   const root = host.attachShadow({ mode: 'open' });
   root.innerHTML = MARKUP;
@@ -61,11 +51,13 @@ export function createPipButton(labels: Readonly<{ enter: string; exit: string }
   const tooltipText = need<HTMLElement>(root, '#tooltip span');
   const notice = need<HTMLElement>(root, '#notice');
 
-  let timer: ReturnType<typeof setTimeout> | undefined;
-  let disposed = false;
+  const listeners = new AbortController();
+  const { signal } = listeners;
+  let tooltipTimer: ReturnType<typeof setTimeout> | undefined;
+  let noticeTimer: ReturnType<typeof setTimeout> | undefined;
 
   function hideTooltip() {
-    clearTimeout(timer);
+    clearTimeout(tooltipTimer);
     if (tooltip.isConnected) tooltip.hidePopover?.();
     tooltip.hidden = true;
     button.removeAttribute('aria-describedby');
@@ -73,11 +65,12 @@ export function createPipButton(labels: Readonly<{ enter: string; exit: string }
 
   function queueTooltip() {
     hideTooltip();
-    if (disposed || button.disabled) return;
-    timer = setTimeout(() => {
-      if (disposed || !host.isConnected || button.disabled) return;
+    if (button.disabled) return;
+
+    tooltipTimer = setTimeout(() => {
+      if (!host.isConnected || button.disabled) return;
+
       const rect = button.getBoundingClientRect();
-      tooltipText.textContent = button.getAttribute('aria-label');
       tooltip.hidden = false;
       tooltip.showPopover?.();
       tooltip.style.top = `${rect.bottom + 7.5}px`;
@@ -86,7 +79,7 @@ export function createPipButton(labels: Readonly<{ enter: string; exit: string }
     }, TOOLTIP_DELAY);
   }
 
-  function onKeyDown(event: KeyboardEvent) {
+  function handleKeyDown(event: KeyboardEvent) {
     if (event.key === 'Escape' || event.key === 'Enter' || event.key === ' ') hideTooltip();
   }
 
@@ -95,9 +88,9 @@ export function createPipButton(labels: Readonly<{ enter: string; exit: string }
   button.addEventListener('pointerleave', hideTooltip);
   button.addEventListener('pointerdown', hideTooltip);
   button.addEventListener('blur', hideTooltip);
-  button.addEventListener('keydown', onKeyDown);
-  addEventListener('resize', hideTooltip);
-  document.addEventListener('scroll', hideTooltip, true);
+  button.addEventListener('keydown', handleKeyDown);
+  addEventListener('resize', hideTooltip, { signal });
+  document.addEventListener('scroll', hideTooltip, { capture: true, signal });
 
   function setActive(active: boolean) {
     button.setAttribute('aria-pressed', String(active));
@@ -105,29 +98,20 @@ export function createPipButton(labels: Readonly<{ enter: string; exit: string }
     tooltipText.textContent = button.getAttribute('aria-label');
   }
 
-  function setDisabled(disabled: boolean) {
-    button.disabled = disabled;
-  }
-
-  function showNotice(text: string) {
+  function showNotice(text: string, duration?: number) {
+    clearTimeout(noticeTimer);
     notice.textContent = text;
+    if (duration) noticeTimer = setTimeout(showNotice, duration, '');
   }
 
   function dispose() {
-    disposed = true;
+    listeners.abort();
     hideTooltip();
-    button.removeEventListener('pointerenter', queueTooltip);
-    button.removeEventListener('focus', queueTooltip);
-    button.removeEventListener('pointerleave', hideTooltip);
-    button.removeEventListener('pointerdown', hideTooltip);
-    button.removeEventListener('blur', hideTooltip);
-    button.removeEventListener('keydown', onKeyDown);
-    removeEventListener('resize', hideTooltip);
-    document.removeEventListener('scroll', hideTooltip, true);
+    showNotice('');
     host.remove();
   }
 
   setActive(false);
 
-  return { host, button, setActive, setDisabled, showNotice, hideTooltip, dispose };
+  return { host, button, setActive, showNotice, hideTooltip, dispose };
 }
