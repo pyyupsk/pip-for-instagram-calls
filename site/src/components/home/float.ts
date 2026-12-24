@@ -1,39 +1,86 @@
 export {};
 
+type Box = Readonly<{ left: number; top: number; width: number }>;
+
+const RATIO = 124 / 168;
+
 const dot = document.querySelector<HTMLElement>('[data-dot]');
-const pip = document.querySelector<HTMLElement>('[data-window]');
+const perch = document.querySelector<HTMLElement>('[data-perch]');
 const demo = document.querySelector<HTMLElement>('[data-demo]');
 const seat = document.querySelector<HTMLElement>('[data-seat]');
+const pip = document.querySelector<HTMLElement>('[data-window]');
+const narrow = matchMedia('(width < 40rem)');
+const still = matchMedia('(prefers-reduced-motion: reduce)');
 
-function ease(t: number): number {
+function between(from: number, to: number): number {
+  const t = Math.min(1, Math.max(0, (scrollY - from) / (to - from)));
+  if (still.matches) return Math.round(t);
+
   return t < 0.5 ? 4 * t ** 3 : 1 - (2 - 2 * t) ** 3 / 2;
 }
 
-if (dot && pip && demo && seat && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  let used = false;
+function mix(a: Box, b: Box, p: number): Box {
+  return {
+    left: a.left + (b.left - a.left) * p,
+    top: a.top + (b.top - a.top) * p,
+    width: a.width + (b.width - a.width) * p,
+  };
+}
 
-  // The window leaves the "i" as the reader scrolls and lands in the demo's call.
+function corner(): Box {
+  const width = narrow.matches ? 120 : 208;
+  const gap = narrow.matches ? 14 : 28;
+
+  return {
+    left: document.documentElement.clientWidth - width - gap,
+    top: innerHeight - width * RATIO - gap,
+    width,
+  };
+}
+
+if (dot && perch && demo && seat && pip) {
+  let early = Number.POSITIVE_INFINITY;
+
+  // The window travels with the scroll: the "i", the button, the demo's call, the corner.
   const draw = () => {
-    const from = dot.getBoundingClientRect();
-    const to = seat.getBoundingClientRect();
-    const trip = demo.getBoundingClientRect().top + scrollY - innerHeight * 0.45;
-    const p = used ? 1 : ease(Math.min(1, Math.max(0, scrollY / trip)));
-    const scale = 1 + (to.width / from.width - 1) * p;
+    const home = dot.getBoundingClientRect();
+    const stage = demo.getBoundingClientRect();
+    const leave = innerHeight * 0.4;
+    if (scrollY < leave) early = Number.POSITIVE_INFINITY;
 
-    pip.style.transform = `translate(${(to.left - from.left) * p}px, ${(to.top - from.top) * p}px) scale(${scale})`;
-    pip.hidden = p === 1;
-    demo.toggleAttribute('data-empty', p < 1);
+    const land = Math.max(leave + 1, Math.min(early, stage.top + scrollY - innerHeight * 0.45));
+    const exit = stage.bottom + scrollY - innerHeight * 0.6;
+    const out = between(exit, exit + innerHeight * 0.35);
+    const inDemo = scrollY >= land && out === 0;
+    const unseen = demo.dataset.tab === 'other' && !('out' in demo.dataset);
+
+    demo.toggleAttribute('data-empty', !inDemo);
+    pip.hidden = inDemo;
+    pip.style.width = `${home.width}px`;
+    pip.style.opacity = unseen && out > 0 ? String(out) : '1';
+
+    // Up to the demo it moves inside the page, so it never trails behind the text. After that it is fixed.
+    const fixed = out > 0;
+    const seated = seat.getBoundingClientRect();
+    const box = fixed
+      ? mix(seated, corner(), out)
+      : mix(
+          mix(home, perch.getBoundingClientRect(), between(innerHeight * 0.05, innerHeight * 0.28)),
+          seated,
+          between(leave, land),
+        );
+    const origin = fixed ? { left: 0, top: 0 } : home;
+
+    pip.style.position = fixed ? 'fixed' : 'absolute';
+    pip.style.transform = `translate(${box.left - origin.left}px, ${box.top - origin.top}px) scale(${box.width / home.width})`;
+    pip.classList.toggle('drop-shadow-window', fixed);
   };
 
   addEventListener('scroll', () => requestAnimationFrame(draw), { passive: true });
   new ResizeObserver(draw).observe(document.documentElement);
-  demo.addEventListener(
-    'click',
-    () => {
-      used = true;
-      draw();
-    },
-    { once: true },
-  );
+  demo.addEventListener('click', () => {
+    early = Math.min(early, scrollY);
+    draw();
+  });
   draw();
 }

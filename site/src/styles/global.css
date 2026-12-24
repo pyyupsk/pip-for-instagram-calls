@@ -22,7 +22,6 @@
   --text-lead--line-height: 1.5;
 
   --container-page: 70rem;
-  --ease-move: cubic-bezier(0.65, 0, 0.35, 1);
   --drop-shadow-window: 0 0.75rem 1.5rem rgb(0 0 0 / 0.2);
 }
 
@@ -43,6 +42,16 @@
   left: 39.19%;
   width: 21.62%;
   aspect-ratio: 96 / 68;
+}
+
+/* Only the position moves. Hiding is instant, or the window lingers on a tab that must not show it. */
+@utility glide {
+  transition: 0.5s cubic-bezier(0.65, 0, 0.35, 1);
+  transition-property: top, left, width, max-width, margin, translate;
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
 }
 
 @layer base {

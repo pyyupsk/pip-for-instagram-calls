@@ -29,7 +29,11 @@ import { CHANGELOG_URL, PRIVACY_URL, SOURCE_URL, STORE_URL } from '@/links';
         Pip keeps your Instagram video call in a small window on top of everything else you do.
       </p>
     </div>
-    <div class="grid gap-2.5 max-sm:w-full">
+    <div class="relative grid gap-2.5 max-sm:w-full">
+      <div
+        data-perch
+        class="pointer-events-none absolute right-0 bottom-full mb-2 aspect-42/31 w-32 max-sm:top-17 max-sm:bottom-auto max-sm:mb-0 max-sm:w-16"
+      ></div>
       <Button href={STORE_URL}>Add to Chrome</Button>
       <p class="text-mute text-base">Free, for Chrome on a computer</p>
     </div>
