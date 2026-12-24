@@ -96,6 +96,9 @@
 
 /* Opens under the button that owns it. Without anchor support it opens in the middle of the screen. */
 @utility drop {
+  /* Never taller than the screen, because the page behind it cannot scroll. */
+  max-height: calc(100dvh - 6rem);
+
   @supports (position-area: block-end) {
     inset: auto;
     margin: 0.5rem 0;
@@ -197,6 +200,15 @@
 }
 
 @layer base {
+  /* The page keeps still under the open language menu, and does not shift when the scrollbar goes. */
+  :root {
+    scrollbar-gutter: stable;
+
+    &:has(#languages:popover-open) {
+      overflow: hidden;
+    }
+  }
+
   /* These scripts are taller than Latin letters, and Arabic letters must stay joined. */
   :root:is(
     :lang(ar),
