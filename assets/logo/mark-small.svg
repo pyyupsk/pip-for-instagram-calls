@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+<title>pip</title>
+<rect width="256" height="256" rx="56" fill="#141414"/>
+<path d="M84 32H172A36 36 0 0 1 208 68V108A36 36 0 0 1 172 144H84A36 36 0 0 1 48 108V68A36 36 0 0 1 84 32Z" fill="#1FC39B"/>
+<path d="M64 216V216A56 56 0 0 1 120 160H136A56 56 0 0 1 192 216V216A8 8 0 0 1 184 224H72A8 8 0 0 1 64 216Z" fill="#fff"/>
+</svg>

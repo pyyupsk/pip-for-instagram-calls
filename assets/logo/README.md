@@ -1,26 +1,30 @@
 # Logo
 
-Flat, two values, no gradient. The form is the plain picture-in-picture signal: an open frame with a smaller landscape window inside it. Generic iconography, no platform asset anywhere.
+A person whose head is a video window. The extension keeps the other person on your screen, and the mark says that without the stacked windows that every picture-in-picture tool uses. In the wordmark the same window floats above the "i".
 
 ## Files
 
-| File               | Use                                                           |
-| ------------------ | ------------------------------------------------------------- |
-| `mark.svg`         | Ink tile, white glyph. Extension icon, store listing, favicon |
-| `mark-inverse.svg` | White tile, ink glyph. Dark backgrounds, print                |
-| `mark-mono.svg`    | `currentColor` line art, no tile. Docs, one-colour printing   |
+| File                           | Use                                                                    |
+| ------------------------------ | ---------------------------------------------------------------------- |
+| `mark.svg`                     | Ink tile. Extension icon at 48px and up, store listing                 |
+| `mark-small.svg`               | Drawn on the 16px pixel grid. Extension icon at 16px and 32px, favicon |
+| `mark-inverse.svg`             | White tile. Colored backgrounds                                        |
+| `mark-mono.svg`                | `currentColor`, no tile. One-color printing                            |
+| `wordmark.svg`                 | Site header and docs on a light background                             |
+| `wordmark-inverse.svg`         | The same on a dark background                                          |
+| `pip-happy.svg`, `pip-sad.svg` | The mark with a face. Welcome and goodbye pages only                   |
 
-`public/icon/*.png` is generated from `mark.svg` and is what the manifest loads.
+`public/icon/*.png` is generated from `mark.svg` and `mark-small.svg`, and is what the manifest loads.
 
-## Colour
+## Color
 
-Ink `#111111` on white. Nothing else.
+Ink `#141414` and white carry the mark. Green is only for the window: `#0B8F72` on light backgrounds, `#1FC39B` on ink. Do not color anything else green in the mark.
+
+Stay away from purple, pink and orange, which belong to Instagram.
 
 ## Geometry
 
-Canvas 512. Frame path 112–400, corner radius 72, stroke 34. Window 136×88 at (208, 256), radius 26. Window gap to the frame's inner edge: 26 on the right and bottom.
-
-`mark-mono.svg` uses stroke 30 because it has no tile to hold the weight.
+Canvas 256. The window is 168×124 at (44, 30), radius 40. The body is 136×60 at (60, 166), 12 below the window. In `mark-small.svg` every edge sits on a multiple of 16, so it is sharp at 16px.
 
 ## Platform limits
 
@@ -39,5 +43,4 @@ Consequences:
 
 ## Not done
 
-- No wordmark.
 - No trademark search.
