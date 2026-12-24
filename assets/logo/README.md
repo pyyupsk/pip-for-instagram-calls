@@ -12,7 +12,7 @@ A person whose head is a video window. The extension keeps the other person on y
 | `mark-mono.svg`                | `currentColor`, no tile. One-color printing                            |
 | `wordmark.svg`                 | Site header and docs on a light background                             |
 | `wordmark-inverse.svg`         | The same on a dark background                                          |
-| `pip-happy.svg`, `pip-sad.svg` | The mark with a face. Welcome and goodbye pages only                   |
+| `pip-happy.svg`, `pip-sad.svg` | The mark with a face. For pip as a character, see Face                 |
 
 `public/icon/*.png` is generated from `mark.svg` and `mark-small.svg`, and is what the manifest loads.
 
@@ -21,6 +21,12 @@ A person whose head is a video window. The extension keeps the other person on y
 Ink `#141414` and white carry the mark. Green is only for the window: `#0B8F72` on light backgrounds, `#1FC39B` on ink. Do not color anything else green in the mark.
 
 Stay away from purple, pink and orange, which belong to Instagram.
+
+## Face
+
+Pip has a face where it is a character: large, and part of what the page says. Examples are the home page, the 404 page, the welcome and goodbye pages, and the link preview image. It smiles, and it is sad only when something is missing or ends.
+
+The logo has no face where it only names the product: the extension icon, the favicon, the store listing and the header of a page. At those sizes the eyes are about 2px wide.
 
 ## Geometry
 

@@ -1,7 +1,7 @@
 ---
-type Props = Readonly<{ class?: string; sad?: boolean }>;
+type Props = Readonly<{ class?: string; face?: 'happy' | 'sad' | 'none' }>;
 
-const { class: className, sad = false } = Astro.props;
+const { class: className, face = 'happy' } = Astro.props;
 
 const SMILE =
   'M112.4 106A6.24 6.24 0 0 0 103.82 115.36A37.44 37.44 0 0 0 152.18 115.36A6.24 6.24 0 0 0 143.6 106A24.96 24.96 0 0 1 112.4 106Z';
@@ -11,15 +11,17 @@ const FROWN =
 
 <svg viewBox="44 30 168 124" class:list={['shared-window', className]} aria-hidden="true">
   <rect class="fill-leaf" x="44" y="30" width="168" height="124" rx="40"></rect>
-  <g class="fill-white">
-    <g class="animate-blink origin-center transform-fill motion-reduce:animate-none">
-      <rect x="97" y="60" width="20" height="34" rx="10"></rect>
-      <rect x="139" y="60" width="20" height="34" rx="10"></rect>
+  {face !== 'none' && (
+    <g class="fill-white">
+      <g class="animate-blink origin-center transform-fill motion-reduce:animate-none">
+        <rect x="97" y="60" width="20" height="34" rx="10"></rect>
+        <rect x="139" y="60" width="20" height="34" rx="10"></rect>
+      </g>
+      <path class="mouth group-data-out:opacity-0" d={face === 'sad' ? FROWN : SMILE}></path>
+      <path
+        class="mouth scale-75 opacity-0 group-data-out:scale-100 group-data-out:opacity-100"
+        d="M106 103H150A5 5 0 0 1 155 108A27 24 0 0 1 101 108A5 5 0 0 1 106 103Z"
+      ></path>
     </g>
-    <path class="mouth group-data-out:opacity-0" d={sad ? FROWN : SMILE}></path>
-    <path
-      class="mouth scale-75 opacity-0 group-data-out:scale-100 group-data-out:opacity-100"
-      d="M106 103H150A5 5 0 0 1 155 108A27 24 0 0 1 101 108A5 5 0 0 1 106 103Z"
-    ></path>
-  </g>
+  )}
 </svg>
