@@ -112,17 +112,16 @@ export default defineContentScript({
       });
     }
 
-    const observer = new MutationObserver(schedule);
-
     function onPageHide() {
-      observer.disconnect();
       session?.dispose();
       session = null;
     }
 
-    observer.observe(document.body, { childList: true, subtree: true });
+    new MutationObserver(schedule).observe(document.body, { childList: true, subtree: true });
     addEventListener('popstate', schedule);
-    addEventListener('pagehide', onPageHide, { once: true });
+    addEventListener('pagehide', onPageHide);
+    // The Back button can bring this page back as it was, without running the script again.
+    addEventListener('pageshow', schedule);
 
     sync();
   },
