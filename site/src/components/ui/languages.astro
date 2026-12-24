@@ -33,7 +33,7 @@ const languages = LOCALES.map((locale) => ({ locale, label: nameOf(locale) })).t
     id="languages"
     popover
     data-lenis-prevent
-    class="drop text-ink ring-line w-full max-w-88 overscroll-contain rounded-2xl bg-white p-2 opacity-0 shadow-lg ring-1 transition-opacity duration-150 open:opacity-100 md:max-w-2xl starting:open:opacity-0"
+    class="drop text-ink ring-line w-full max-w-88 overscroll-contain rounded-2xl bg-white p-2 opacity-0 shadow-lg ring-1 transition-opacity duration-150 open:opacity-100 md:max-w-2xl starting:open:opacity-0 forced-colors:border"
   >
     <ul class="columns-2 gap-2 md:columns-4">
       {languages.map(({ locale, label }) => (
@@ -56,13 +56,15 @@ const languages = LOCALES.map((locale) => ({ locale, label: nameOf(locale) })).t
 <script>
   import { lenis } from '@/motion';
 
-  const menu = document.querySelector('#languages');
+  const menu = document.querySelector<HTMLElement>('#languages');
 
   menu?.addEventListener('click', (event) => {
     const link = (event.target as Element).closest('a');
     if (!link) return;
     // biome-ignore lint/suspicious/noDocumentCookie: cookieStore is async, and the page is leaving
     document.cookie = `lang=${link.hreflang}; path=/; max-age=31536000; samesite=lax; secure`;
+    // The Back button brings this page back as it was left, so leave it closed.
+    menu.hidePopover();
   });
 
   menu?.addEventListener('toggle', (event) => {
