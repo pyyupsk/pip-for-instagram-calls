@@ -56,7 +56,16 @@ const languages = LOCALES.map((locale) => ({ locale, label: nameOf(locale) })).t
 <script>
   import { lenis } from '@/motion';
 
-  document.querySelector('#languages')?.addEventListener('toggle', (event) => {
+  const menu = document.querySelector('#languages');
+
+  menu?.addEventListener('click', (event) => {
+    const link = (event.target as Element).closest('a');
+    if (!link) return;
+    // biome-ignore lint/suspicious/noDocumentCookie: cookieStore is async, and the page is leaving
+    document.cookie = `lang=${link.hreflang}; path=/; max-age=31536000; samesite=lax; secure`;
+  });
+
+  menu?.addEventListener('toggle', (event) => {
     if ((event as ToggleEvent).newState === 'open') lenis?.stop();
     else lenis?.start();
   });
