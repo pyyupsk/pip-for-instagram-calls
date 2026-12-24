@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP til Instagram-opkald"
+  },
+  "description": {
+    "message": "Billede i billede (PiP) til Instagram-videoopkald. Behold videoen i et flydende vindue, mens du bruger andre faner."
+  },
+  "enter": {
+    "message": "Åbn billede i billede"
+  },
+  "exit": {
+    "message": "Afslut billede i billede"
+  },
+  "noVideo": {
+    "message": "Der er ingen video i dette opkald endnu"
+  },
+  "denied": {
+    "message": "Vinduet kunne ikke åbnes, klik på knappen igen"
+  },
+  "failed": {
+    "message": "Det flydende vindue kunne ikke åbnes eller lukkes, prøv igen"
+  },
+  "unsupported": {
+    "message": "Denne browser understøtter ikke video som billede i billede"
+  }
+}

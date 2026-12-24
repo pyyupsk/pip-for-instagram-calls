@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP for Instagram-anrop"
+  },
+  "description": {
+    "message": "Bilde-i-bilde (PiP) for videoanrop på Instagram. Behold videoen i et flytende vindu mens du bruker andre faner."
+  },
+  "enter": {
+    "message": "Åpne bilde-i-bilde"
+  },
+  "exit": {
+    "message": "Avslutt bilde-i-bilde"
+  },
+  "noVideo": {
+    "message": "Det er ingen video i dette anropet ennå"
+  },
+  "denied": {
+    "message": "Kunne ikke åpne vinduet, klikk på knappen igjen"
+  },
+  "failed": {
+    "message": "Kunne ikke åpne eller lukke det flytende vinduet, prøv igjen"
+  },
+  "unsupported": {
+    "message": "Denne nettleseren støtter ikke bilde-i-bilde for video"
+  }
+}

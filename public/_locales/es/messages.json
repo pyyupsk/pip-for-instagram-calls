@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP para llamadas de Instagram"
+  },
+  "description": {
+    "message": "Imagen en imagen (PiP) para videollamadas de Instagram. Mantén el vídeo en una ventana flotante mientras usas otras pestañas."
+  },
+  "enter": {
+    "message": "Activar imagen en imagen"
+  },
+  "exit": {
+    "message": "Salir de imagen en imagen"
+  },
+  "noVideo": {
+    "message": "Todavía no hay vídeo en esta llamada"
+  },
+  "denied": {
+    "message": "No se ha podido abrir, vuelve a hacer clic en el botón"
+  },
+  "failed": {
+    "message": "No se ha podido abrir o cerrar la ventana flotante, inténtalo de nuevo"
+  },
+  "unsupported": {
+    "message": "Este navegador no admite vídeo en modo imagen en imagen"
+  }
+}

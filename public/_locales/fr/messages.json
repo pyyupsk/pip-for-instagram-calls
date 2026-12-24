@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP pour les appels Instagram"
+  },
+  "description": {
+    "message": "Image dans l'image (PiP) pour les appels vidéo Instagram. Gardez la vidéo dans une fenêtre flottante sur vos autres onglets."
+  },
+  "enter": {
+    "message": "Activer l'image dans l'image"
+  },
+  "exit": {
+    "message": "Quitter l'image dans l'image"
+  },
+  "noVideo": {
+    "message": "Pas encore de vidéo dans cet appel"
+  },
+  "denied": {
+    "message": "Ouverture impossible, cliquez à nouveau sur le bouton"
+  },
+  "failed": {
+    "message": "Impossible d'ouvrir ou de fermer la fenêtre flottante, réessayez"
+  },
+  "unsupported": {
+    "message": "Ce navigateur ne prend pas en charge l'image dans l'image pour les vidéos"
+  }
+}

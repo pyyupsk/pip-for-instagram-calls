@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP pre hovory na Instagrame"
+  },
+  "description": {
+    "message": "Obraz v obraze (PiP) pre videohovory na Instagrame. Video zostane v plávajúcom okne, aj keď používate iné karty."
+  },
+  "enter": {
+    "message": "Zapnúť obraz v obraze"
+  },
+  "exit": {
+    "message": "Ukončiť obraz v obraze"
+  },
+  "noVideo": {
+    "message": "V tomto hovore zatiaľ nie je video"
+  },
+  "denied": {
+    "message": "Okno sa nepodarilo otvoriť, kliknite na tlačidlo znova"
+  },
+  "failed": {
+    "message": "Plávajúce okno sa nepodarilo otvoriť alebo zavrieť, skúste to znova"
+  },
+  "unsupported": {
+    "message": "Tento prehliadač nepodporuje video v režime obraz v obraze"
+  }
+}

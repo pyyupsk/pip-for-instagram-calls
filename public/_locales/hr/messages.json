@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP za Instagram pozive"
+  },
+  "description": {
+    "message": "Slika u slici (PiP) za videopozive na Instagramu. Zadržite video u plutajućem prozoru dok koristite druge kartice."
+  },
+  "enter": {
+    "message": "Otvori sliku u slici"
+  },
+  "exit": {
+    "message": "Zatvori sliku u slici"
+  },
+  "noVideo": {
+    "message": "U ovom pozivu još nema videa"
+  },
+  "denied": {
+    "message": "Otvaranje nije uspjelo, ponovno kliknite gumb"
+  },
+  "failed": {
+    "message": "Plutajući prozor nije se otvorio ili zatvorio, pokušajte ponovno"
+  },
+  "unsupported": {
+    "message": "Ovaj preglednik ne podržava video u načinu slika u slici"
+  }
+}

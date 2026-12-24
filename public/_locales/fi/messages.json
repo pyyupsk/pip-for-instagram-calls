@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP Instagram-puheluille"
+  },
+  "description": {
+    "message": "Kuva kuvassa (PiP) Instagram-videopuheluille. Pidä video kelluvassa ikkunassa, kun käytät muita välilehtiä."
+  },
+  "enter": {
+    "message": "Avaa kuva kuvassa"
+  },
+  "exit": {
+    "message": "Poistu kuva kuvassa -tilasta"
+  },
+  "noVideo": {
+    "message": "Tässä puhelussa ei ole vielä videota"
+  },
+  "denied": {
+    "message": "Avaaminen ei onnistunut, napsauta painiketta uudelleen"
+  },
+  "failed": {
+    "message": "Kelluvaa ikkunaa ei voitu avata tai sulkea, yritä uudelleen"
+  },
+  "unsupported": {
+    "message": "Tämä selain ei tue videon kuva kuvassa -tilaa"
+  }
+}

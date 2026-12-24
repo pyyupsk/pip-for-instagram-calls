@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP para chamadas do Instagram"
+  },
+  "description": {
+    "message": "Ecrã no ecrã (PiP) para videochamadas do Instagram. Mantenha o vídeo numa janela flutuante enquanto usa outros separadores."
+  },
+  "enter": {
+    "message": "Abrir ecrã no ecrã"
+  },
+  "exit": {
+    "message": "Sair do ecrã no ecrã"
+  },
+  "noVideo": {
+    "message": "Ainda não há vídeo nesta chamada"
+  },
+  "denied": {
+    "message": "Não foi possível abrir, clique novamente no botão"
+  },
+  "failed": {
+    "message": "Não foi possível abrir ou fechar a janela flutuante, tente novamente"
+  },
+  "unsupported": {
+    "message": "Este navegador não suporta vídeo em ecrã no ecrã"
+  }
+}

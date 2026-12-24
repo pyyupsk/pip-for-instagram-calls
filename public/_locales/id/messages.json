@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP untuk Panggilan Instagram"
+  },
+  "description": {
+    "message": "Picture-in-Picture (PiP) untuk panggilan video Instagram. Video tetap di jendela mengambang saat Anda memakai tab lain."
+  },
+  "enter": {
+    "message": "Buka picture-in-picture"
+  },
+  "exit": {
+    "message": "Keluar dari picture-in-picture"
+  },
+  "noVideo": {
+    "message": "Belum ada video dalam panggilan ini"
+  },
+  "denied": {
+    "message": "Tidak bisa dibuka, klik tombolnya lagi"
+  },
+  "failed": {
+    "message": "Jendela mengambang tidak bisa dibuka atau ditutup, coba lagi"
+  },
+  "unsupported": {
+    "message": "Browser ini tidak mendukung Picture-in-Picture untuk video"
+  }
+}

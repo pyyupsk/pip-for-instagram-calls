@@ -3,16 +3,23 @@ import { createPip, type PipFailure } from '@/lib/pip';
 import { pickVideo } from '@/utils/pick-video';
 import { findToolbarByIcon, findToolbarSlot } from '@/utils/toolbar-slot';
 
-const MESSAGES: Record<PipFailure, string> = {
-  'no-video': 'No video in this call yet',
-  denied: 'Could not open it, click the button again',
-  failed: 'Could not open or close the floating window, try again',
-};
+type Messages = Readonly<
+  Record<PipFailure, string> & { enter: string; exit: string; unsupported: string }
+>;
 
-const UNSUPPORTED = 'This browser does not support video Picture-in-Picture';
+function readMessages(): Messages {
+  return {
+    enter: browser.i18n.getMessage('enter'),
+    exit: browser.i18n.getMessage('exit'),
+    'no-video': browser.i18n.getMessage('noVideo'),
+    denied: browser.i18n.getMessage('denied'),
+    failed: browser.i18n.getMessage('failed'),
+    unsupported: browser.i18n.getMessage('unsupported'),
+  };
+}
 
-function startSession() {
-  const ui = createPipButton();
+function startSession(messages: Messages) {
+  const ui = createPipButton(messages);
   const pip = createPip({
     document,
     select: () => pickVideo(document.querySelectorAll('video')),
@@ -49,14 +56,14 @@ function startSession() {
     ui.setDisabled(true);
     const result = await pip.toggle();
     ui.setDisabled(false);
-    if (!result.ok) ui.showNotice(MESSAGES[result.error]);
+    if (!result.ok) ui.showNotice(messages[result.error]);
   }
 
   if (supported) {
     ui.button.addEventListener('click', onToggle);
   } else {
     ui.setDisabled(true);
-    ui.showNotice(UNSUPPORTED);
+    ui.showNotice(messages.unsupported);
   }
 
   document.body.append(ui.host);
@@ -80,13 +87,15 @@ export default defineContentScript({
     if (root.dataset.instagramPip || document.getElementById(PIP_BUTTON_ID)) return;
     root.dataset.instagramPip = 'on';
 
+    // Open tabs lose browser.i18n when the extension updates, so read the text up front.
+    const messages = readMessages();
     let session: ReturnType<typeof startSession> | null = null;
     let scheduled = false;
 
     function sync() {
       if (location.pathname.startsWith('/call/')) {
         if (session) session.place();
-        else session = startSession();
+        else session = startSession(messages);
       } else if (session) {
         session.dispose();
         session = null;

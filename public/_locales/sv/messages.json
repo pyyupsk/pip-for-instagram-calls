@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP för Instagram-samtal"
+  },
+  "description": {
+    "message": "Bild-i-bild (PiP) för videosamtal på Instagram. Behåll videon i ett flytande fönster medan du använder andra flikar."
+  },
+  "enter": {
+    "message": "Öppna bild-i-bild"
+  },
+  "exit": {
+    "message": "Avsluta bild-i-bild"
+  },
+  "noVideo": {
+    "message": "Det finns ingen video i samtalet ännu"
+  },
+  "denied": {
+    "message": "Det gick inte att öppna, klicka på knappen igen"
+  },
+  "failed": {
+    "message": "Det gick inte att öppna eller stänga det flytande fönstret, försök igen"
+  },
+  "unsupported": {
+    "message": "Webbläsaren stöder inte bild-i-bild för video"
+  }
+}

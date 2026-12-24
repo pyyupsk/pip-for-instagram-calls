@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "Instagram 通话画中画 (PiP)"
+  },
+  "description": {
+    "message": "Instagram 视频通话画中画 (PiP)。使用其他标签页时，视频会保留在浮动窗口中。"
+  },
+  "enter": {
+    "message": "进入画中画"
+  },
+  "exit": {
+    "message": "退出画中画"
+  },
+  "noVideo": {
+    "message": "此通话还没有视频"
+  },
+  "denied": {
+    "message": "无法打开，请再次点击按钮"
+  },
+  "failed": {
+    "message": "无法打开或关闭浮动窗口，请重试"
+  },
+  "unsupported": {
+    "message": "此浏览器不支持视频画中画"
+  }
+}

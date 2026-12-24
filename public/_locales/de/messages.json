@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP für Instagram-Anrufe"
+  },
+  "description": {
+    "message": "Bild-in-Bild (PiP) für Instagram-Videoanrufe. Das Video bleibt in einem schwebenden Fenster, während du andere Tabs nutzt."
+  },
+  "enter": {
+    "message": "Bild-in-Bild starten"
+  },
+  "exit": {
+    "message": "Bild-in-Bild beenden"
+  },
+  "noVideo": {
+    "message": "In diesem Anruf gibt es noch kein Video"
+  },
+  "denied": {
+    "message": "Öffnen fehlgeschlagen, klicke noch einmal auf die Schaltfläche"
+  },
+  "failed": {
+    "message": "Das schwebende Fenster ließ sich nicht öffnen oder schließen, versuche es noch einmal"
+  },
+  "unsupported": {
+    "message": "Dieser Browser unterstützt kein Bild-in-Bild für Videos"
+  }
+}

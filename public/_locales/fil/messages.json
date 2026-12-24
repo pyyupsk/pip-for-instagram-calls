@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP para sa mga Tawag sa Instagram"
+  },
+  "description": {
+    "message": "Picture-in-picture (PiP) para sa mga video call sa Instagram. Panatilihin ang video sa lumulutang na window habang nasa ibang tab."
+  },
+  "enter": {
+    "message": "Buksan ang picture-in-picture"
+  },
+  "exit": {
+    "message": "Lumabas sa picture-in-picture"
+  },
+  "noVideo": {
+    "message": "Wala pang video sa tawag na ito"
+  },
+  "denied": {
+    "message": "Hindi ito nabuksan, i-click ulit ang button"
+  },
+  "failed": {
+    "message": "Hindi nabuksan o naisara ang lumulutang na window, subukan ulit"
+  },
+  "unsupported": {
+    "message": "Hindi sinusuportahan ng browser na ito ang picture-in-picture ng video"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP per le chiamate Instagram"
+  },
+  "description": {
+    "message": "Picture in Picture (PiP) per le videochiamate Instagram. Tieni il video in una finestra mobile mentre usi altre schede."
+  },
+  "enter": {
+    "message": "Attiva Picture in Picture"
+  },
+  "exit": {
+    "message": "Esci da Picture in Picture"
+  },
+  "noVideo": {
+    "message": "Non c'è ancora un video in questa chiamata"
+  },
+  "denied": {
+    "message": "Apertura non riuscita, fai di nuovo clic sul pulsante"
+  },
+  "failed": {
+    "message": "Impossibile aprire o chiudere la finestra mobile, riprova"
+  },
+  "unsupported": {
+    "message": "Questo browser non supporta Picture in Picture per i video"
+  }
+}

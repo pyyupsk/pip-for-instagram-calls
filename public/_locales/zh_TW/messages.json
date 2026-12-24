@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "Instagram 通話子母畫面 (PiP)"
+  },
+  "description": {
+    "message": "Instagram 視訊通話子母畫面 (PiP)。使用其他分頁時，影片會保留在浮動視窗中。"
+  },
+  "enter": {
+    "message": "開啟子母畫面"
+  },
+  "exit": {
+    "message": "結束子母畫面"
+  },
+  "noVideo": {
+    "message": "這場通話還沒有影片"
+  },
+  "denied": {
+    "message": "無法開啟，請再按一次按鈕"
+  },
+  "failed": {
+    "message": "無法開啟或關閉浮動視窗，請再試一次"
+  },
+  "unsupported": {
+    "message": "這個瀏覽器不支援影片子母畫面"
+  }
+}

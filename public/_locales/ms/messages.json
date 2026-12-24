@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP untuk Panggilan Instagram"
+  },
+  "description": {
+    "message": "Gambar dalam gambar (PiP) untuk panggilan video Instagram. Kekalkan video dalam tetingkap terapung semasa anda guna tab lain."
+  },
+  "enter": {
+    "message": "Buka gambar dalam gambar"
+  },
+  "exit": {
+    "message": "Keluar daripada gambar dalam gambar"
+  },
+  "noVideo": {
+    "message": "Belum ada video dalam panggilan ini"
+  },
+  "denied": {
+    "message": "Tidak dapat dibuka, klik butang sekali lagi"
+  },
+  "failed": {
+    "message": "Tetingkap terapung tidak dapat dibuka atau ditutup, cuba lagi"
+  },
+  "unsupported": {
+    "message": "Pelayar ini tidak menyokong video gambar dalam gambar"
+  }
+}

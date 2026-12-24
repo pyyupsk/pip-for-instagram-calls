@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP pentru apeluri Instagram"
+  },
+  "description": {
+    "message": "Picture-in-picture (PiP) pentru apelurile video Instagram. Păstrează videoclipul într-o fereastră flotantă când folosești alte file."
+  },
+  "enter": {
+    "message": "Deschide picture-in-picture"
+  },
+  "exit": {
+    "message": "Ieși din picture-in-picture"
+  },
+  "noVideo": {
+    "message": "Încă nu există video în acest apel"
+  },
+  "denied": {
+    "message": "Nu s-a putut deschide, dă clic din nou pe buton"
+  },
+  "failed": {
+    "message": "Fereastra flotantă nu s-a putut deschide sau închide, încearcă din nou"
+  },
+  "unsupported": {
+    "message": "Acest browser nu acceptă picture-in-picture pentru video"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP for Instagram Calls"
+  },
+  "description": {
+    "message": "Picture in Picture (PiP) for Instagram video calls. Keep the video in a floating window while you use other tabs."
+  },
+  "enter": {
+    "message": "Enter picture-in-picture"
+  },
+  "exit": {
+    "message": "Exit picture-in-picture"
+  },
+  "noVideo": {
+    "message": "No video in this call yet"
+  },
+  "denied": {
+    "message": "Could not open it, click the button again"
+  },
+  "failed": {
+    "message": "Could not open or close the floating window, try again"
+  },
+  "unsupported": {
+    "message": "This browser does not support video Picture-in-Picture"
+  }
+}

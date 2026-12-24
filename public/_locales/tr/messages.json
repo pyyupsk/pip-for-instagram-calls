@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "Instagram Aramaları için PiP"
+  },
+  "description": {
+    "message": "Instagram görüntülü aramaları için pencere içinde pencere (PiP). Diğer sekmeleri kullanırken videoyu kayan pencerede tutun."
+  },
+  "enter": {
+    "message": "Pencere içinde pencereyi aç"
+  },
+  "exit": {
+    "message": "Pencere içinde pencereden çık"
+  },
+  "noVideo": {
+    "message": "Bu aramada henüz video yok"
+  },
+  "denied": {
+    "message": "Açılamadı, düğmeyi tekrar tıklayın"
+  },
+  "failed": {
+    "message": "Kayan pencere açılamadı veya kapatılamadı, tekrar deneyin"
+  },
+  "unsupported": {
+    "message": "Bu tarayıcı, videolar için pencere içinde pencereyi desteklemiyor"
+  }
+}

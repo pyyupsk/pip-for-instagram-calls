@@ -4,9 +4,9 @@ import { defineConfig } from 'wxt';
 export default defineConfig({
   srcDir: 'src',
   manifest: {
-    name: 'PiP for Instagram Calls',
-    description:
-      'Picture in Picture (PiP) for Instagram video calls. Keep the video in a floating window while you use other tabs.',
+    name: '__MSG_name__',
+    description: '__MSG_description__',
+    default_locale: 'en',
     permissions: ['scripting'],
     host_permissions: ['https://www.instagram.com/*'],
   },

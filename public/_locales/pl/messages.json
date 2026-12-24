@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP do rozmów na Instagramie"
+  },
+  "description": {
+    "message": "Obraz w obrazie (PiP) do rozmów wideo na Instagramie. Wideo zostaje w pływającym oknie, gdy korzystasz z innych kart."
+  },
+  "enter": {
+    "message": "Włącz obraz w obrazie"
+  },
+  "exit": {
+    "message": "Wyłącz obraz w obrazie"
+  },
+  "noVideo": {
+    "message": "W tej rozmowie nie ma jeszcze wideo"
+  },
+  "denied": {
+    "message": "Nie udało się otworzyć okna, kliknij przycisk ponownie"
+  },
+  "failed": {
+    "message": "Nie udało się otworzyć lub zamknąć pływającego okna, spróbuj ponownie"
+  },
+  "unsupported": {
+    "message": "Ta przeglądarka nie obsługuje trybu obraz w obrazie dla wideo"
+  }
+}

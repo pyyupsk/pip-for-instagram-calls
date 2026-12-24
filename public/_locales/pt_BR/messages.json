@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP para chamadas do Instagram"
+  },
+  "description": {
+    "message": "Picture-in-picture (PiP) para chamadas de vídeo do Instagram. Mantenha o vídeo em uma janela flutuante ao usar outras guias."
+  },
+  "enter": {
+    "message": "Abrir picture-in-picture"
+  },
+  "exit": {
+    "message": "Sair do picture-in-picture"
+  },
+  "noVideo": {
+    "message": "Ainda não há vídeo nesta chamada"
+  },
+  "denied": {
+    "message": "Não foi possível abrir, clique no botão novamente"
+  },
+  "failed": {
+    "message": "Não foi possível abrir ou fechar a janela flutuante, tente novamente"
+  },
+  "unsupported": {
+    "message": "Este navegador não oferece suporte a vídeo em picture-in-picture"
+  }
+}

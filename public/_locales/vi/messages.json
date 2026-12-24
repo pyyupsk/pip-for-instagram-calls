@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP cho cuộc gọi Instagram"
+  },
+  "description": {
+    "message": "Hình trong hình (PiP) cho cuộc gọi video Instagram. Giữ video trong cửa sổ nổi khi bạn dùng các thẻ khác."
+  },
+  "enter": {
+    "message": "Mở hình trong hình"
+  },
+  "exit": {
+    "message": "Thoát hình trong hình"
+  },
+  "noVideo": {
+    "message": "Cuộc gọi này chưa có video"
+  },
+  "denied": {
+    "message": "Không mở được, hãy nhấp lại vào nút"
+  },
+  "failed": {
+    "message": "Không mở hoặc đóng được cửa sổ nổi, hãy thử lại"
+  },
+  "unsupported": {
+    "message": "Trình duyệt này không hỗ trợ video hình trong hình"
+  }
+}

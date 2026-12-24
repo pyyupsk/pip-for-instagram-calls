@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP Instagram-hívásokhoz"
+  },
+  "description": {
+    "message": "Kép a képben (PiP) Instagram-videohívásokhoz. A videó lebegő ablakban marad, amíg más lapokat használsz."
+  },
+  "enter": {
+    "message": "Kép a képben megnyitása"
+  },
+  "exit": {
+    "message": "Kilépés a kép a képben módból"
+  },
+  "noVideo": {
+    "message": "Ebben a hívásban még nincs videó"
+  },
+  "denied": {
+    "message": "Nem sikerült megnyitni, kattints újra a gombra"
+  },
+  "failed": {
+    "message": "Nem sikerült megnyitni vagy bezárni a lebegő ablakot, próbáld újra"
+  },
+  "unsupported": {
+    "message": "Ez a böngésző nem támogatja a videók kép a képben módját"
+  }
+}

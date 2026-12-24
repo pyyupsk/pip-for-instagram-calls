@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP voor Instagram-gesprekken"
+  },
+  "description": {
+    "message": "Scherm-in-scherm (PiP) voor Instagram-videogesprekken. Houd de video in een zwevend venster terwijl je andere tabbladen gebruikt."
+  },
+  "enter": {
+    "message": "Scherm-in-scherm openen"
+  },
+  "exit": {
+    "message": "Scherm-in-scherm sluiten"
+  },
+  "noVideo": {
+    "message": "Er is nog geen video in dit gesprek"
+  },
+  "denied": {
+    "message": "Openen is niet gelukt, klik nog een keer op de knop"
+  },
+  "failed": {
+    "message": "Het zwevende venster kon niet worden geopend of gesloten, probeer het opnieuw"
+  },
+  "unsupported": {
+    "message": "Deze browser ondersteunt geen scherm-in-scherm voor video"
+  }
+}

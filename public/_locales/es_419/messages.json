@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "PiP para llamadas de Instagram"
+  },
+  "description": {
+    "message": "Pantalla en pantalla (PiP) para videollamadas de Instagram. Mantén el video en una ventana flotante mientras usas otras pestañas."
+  },
+  "enter": {
+    "message": "Activar pantalla en pantalla"
+  },
+  "exit": {
+    "message": "Salir de pantalla en pantalla"
+  },
+  "noVideo": {
+    "message": "Todavía no hay video en esta llamada"
+  },
+  "denied": {
+    "message": "No se pudo abrir, vuelve a hacer clic en el botón"
+  },
+  "failed": {
+    "message": "No se pudo abrir o cerrar la ventana flotante, inténtalo de nuevo"
+  },
+  "unsupported": {
+    "message": "Este navegador no admite video en modo pantalla en pantalla"
+  }
+}

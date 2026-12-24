@@ -1,0 +1,26 @@
+{
+  "name": {
+    "message": "Instagram 통화용 PiP"
+  },
+  "description": {
+    "message": "Instagram 영상통화를 위한 PIP 모드(PiP). 다른 탭을 사용하는 동안에도 영상을 플로팅 창으로 볼 수 있습니다."
+  },
+  "enter": {
+    "message": "PIP 모드 시작"
+  },
+  "exit": {
+    "message": "PIP 모드 종료"
+  },
+  "noVideo": {
+    "message": "이 통화에는 아직 영상이 없습니다"
+  },
+  "denied": {
+    "message": "열 수 없습니다. 버튼을 다시 클릭하세요"
+  },
+  "failed": {
+    "message": "플로팅 창을 열거나 닫을 수 없습니다. 다시 시도하세요"
+  },
+  "unsupported": {
+    "message": "이 브라우저는 동영상 PIP 모드를 지원하지 않습니다"
+  }
+}

@@ -26,7 +26,7 @@ const ICON = `<svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-
 
 const MARKUP = `
 <style>${STYLES}</style>
-<button type="button" aria-label="Enter picture-in-picture" aria-pressed="false">${ICON}</button>
+<button type="button">${ICON}</button>
 <div id="tooltip" role="tooltip" popover="manual" hidden><span></span></div>
 <div id="notice" role="status" aria-live="polite"></div>
 `;
@@ -47,7 +47,7 @@ function need<T extends Element>(root: ParentNode, selector: string): T {
   return element;
 }
 
-export function createPipButton(): PipButton {
+export function createPipButton(labels: Readonly<{ enter: string; exit: string }>): PipButton {
   const host = document.createElement('div');
   host.id = PIP_BUTTON_ID;
   host.style.cssText =
@@ -101,10 +101,7 @@ export function createPipButton(): PipButton {
 
   function setActive(active: boolean) {
     button.setAttribute('aria-pressed', String(active));
-    button.setAttribute(
-      'aria-label',
-      active ? 'Exit picture-in-picture' : 'Enter picture-in-picture',
-    );
+    button.setAttribute('aria-label', active ? labels.exit : labels.enter);
     tooltipText.textContent = button.getAttribute('aria-label');
   }
 
@@ -129,6 +126,8 @@ export function createPipButton(): PipButton {
     document.removeEventListener('scroll', hideTooltip, true);
     host.remove();
   }
+
+  setActive(false);
 
   return { host, button, setActive, setDisabled, showNotice, hideTooltip, dispose };
 }
