@@ -1,4 +1,4 @@
-export {};
+import Lenis from 'lenis';
 
 type Box = Readonly<{ left: number; top: number; width: number }>;
 
@@ -16,7 +16,7 @@ function between(from: number, to: number): number {
   const t = Math.min(1, Math.max(0, (scrollY - from) / (to - from)));
   if (still.matches) return Math.round(t);
 
-  return t < 0.5 ? 4 * t ** 3 : 1 - (2 - 2 * t) ** 3 / 2;
+  return (1 - Math.cos(Math.PI * t)) / 2;
 }
 
 function mix(a: Box, b: Box, p: number): Box {
@@ -45,12 +45,12 @@ if (dot && perch && demo && seat && pip) {
   const draw = () => {
     const home = dot.getBoundingClientRect();
     const stage = demo.getBoundingClientRect();
-    const leave = innerHeight * 0.4;
+    const leave = innerHeight * 0.44;
     if (scrollY < leave) early = Number.POSITIVE_INFINITY;
 
     const land = Math.max(leave + 1, Math.min(early, stage.top + scrollY - innerHeight * 0.45));
     const exit = stage.bottom + scrollY - innerHeight * 0.6;
-    const out = between(exit, exit + innerHeight * 0.35);
+    const out = between(exit, exit + innerHeight * 0.5);
     const inDemo = scrollY >= land && out === 0;
     const unseen = demo.dataset.tab === 'other' && !('out' in demo.dataset);
 
@@ -65,7 +65,7 @@ if (dot && perch && demo && seat && pip) {
     const box = fixed
       ? mix(seated, corner(), out)
       : mix(
-          mix(home, perch.getBoundingClientRect(), between(innerHeight * 0.05, innerHeight * 0.28)),
+          mix(home, perch.getBoundingClientRect(), between(0, innerHeight * 0.4)),
           seated,
           between(leave, land),
         );
@@ -76,7 +76,12 @@ if (dot && perch && demo && seat && pip) {
     pip.classList.toggle('drop-shadow-window', fixed);
   };
 
-  addEventListener('scroll', () => requestAnimationFrame(draw), { passive: true });
+  if (!still.matches) {
+    // Eases the mouse wheel only. Touch keeps the phone's own scrolling.
+    new Lenis({ autoRaf: true, lerp: 0.12 }).on('scroll', draw);
+  }
+
+  addEventListener('scroll', draw, { passive: true });
   new ResizeObserver(draw).observe(document.documentElement);
   demo.addEventListener('click', () => {
     early = Math.min(early, scrollY);
