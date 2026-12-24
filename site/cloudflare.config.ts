@@ -1,10 +1,12 @@
-import { bindings, defineConfig } from 'cf/config';
+import { bindings, defineConfig, triggers } from 'cf/config';
 
 export default defineConfig({
   worker: {
     name: 'pip-site',
     compatibilityDate: '2026-12-24',
+    entrypoint: './src/worker.ts',
     domains: ['pip.fasu.dev'],
+    triggers: [triggers.scheduled({ schedule: '0 3 * * *' })],
     assets: {
       notFoundHandling: '404-page',
       // Without this, a browser gets a 404 or 405 from the static files at these addresses.
