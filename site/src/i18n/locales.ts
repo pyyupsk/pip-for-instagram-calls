@@ -1,10 +1,14 @@
+import ar from './messages/ar';
 import en, { type Messages } from './messages/en';
+import fa from './messages/fa';
+import he from './messages/he';
 import th from './messages/th';
 
-const MESSAGES: Record<string, Messages> = { en, th };
+const MESSAGES: Record<string, Messages> = { ar, en, fa, he, th };
 
 export const LOCALES = Object.keys(MESSAGES);
 export const FALLBACK = 'en';
+export const RIGHT_TO_LEFT = ['ar', 'fa', 'he'];
 
 export function textFor(locale = FALLBACK): Messages {
   return MESSAGES[locale] ?? en;

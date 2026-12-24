@@ -30,7 +30,7 @@ export function corner(): Box {
   const gap = narrow.matches ? 14 : 28;
 
   return {
-    left: document.documentElement.clientWidth - width - gap,
+    left: document.dir === 'rtl' ? gap : document.documentElement.clientWidth - width - gap,
     top: innerHeight - width * RATIO - gap,
     width,
   };
