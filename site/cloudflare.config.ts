@@ -11,7 +11,7 @@ export default defineConfig({
       runWorkerFirst: ['/goodbye/send'],
     },
     env: {
-      DB: bindings.d1({ name: 'pip-site' }),
+      DB: bindings.d1({ name: 'pip-site', id: 'b58562ca-926c-489d-a599-5711d1b423f5' }),
       // One limit for everybody, so no visitor has to be told apart by IP address.
       ANSWERS: bindings.rateLimit({ namespace: '1', simple: { limit: 30, period: 60 } }),
     },
