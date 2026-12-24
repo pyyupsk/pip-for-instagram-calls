@@ -30,6 +30,10 @@ jobs:
       - run: bun run lint
       - run: bun run format:check
       - run: bun test
+      - run: bun install --frozen-lockfile
+        working-directory: site
+      - run: bun test
+        working-directory: site
       - name: Tag matches package.json version
         if: github.ref_type == 'tag'
         run: |
