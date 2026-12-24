@@ -4,7 +4,7 @@ import Wordmark from '@/components/brand/wordmark.astro';
 import Languages from '@/components/site/languages.astro';
 import Button from '@/components/ui/button.astro';
 import { textFor } from '@/i18n/messages';
-import { CHANGELOG_URL, PRIVACY_URL, SOURCE_URL, STORE_URL } from '@/utils/site';
+import { CHANGELOG_URL, installUrl, PRIVACY_URL, SOURCE_URL } from '@/utils/site';
 
 const t = textFor(Astro.params.lang);
 ---
@@ -31,7 +31,7 @@ const t = textFor(Astro.params.lang);
         data-perch
         class="pointer-events-none absolute end-0 bottom-full mb-2 aspect-42/31 w-32 max-sm:top-17 max-sm:bottom-auto max-sm:mb-0 max-sm:w-16"
       ></div>
-      <Button href={STORE_URL}>{t.home.install}</Button>
+      <Button href={installUrl('home')}>{t.home.install}</Button>
       <p class="text-mute text-base">{t.home.price}</p>
     </div>
   </div>

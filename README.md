@@ -1,10 +1,10 @@
 # PiP for Instagram Calls
 
-[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/ppcpjpglgfphilkaaeklgibdjijllijk?color=a1b858&label=)](https://chromewebstore.google.com/detail/ppcpjpglgfphilkaaeklgibdjijllijk)
+[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/ppcpjpglgfphilkaaeklgibdjijllijk?color=a1b858&label=)](https://chromewebstore.google.com/detail/ppcpjpglgfphilkaaeklgibdjijllijk?utm_source=github&utm_medium=readme)
 
 Picture in Picture (PiP) for [Instagram](https://www.instagram.com) video calls. Keep the video in a floating window while you use other tabs.
 
-[👉 Install from the Chrome Web Store](https://chromewebstore.google.com/detail/ppcpjpglgfphilkaaeklgibdjijllijk)
+[👉 Install from the Chrome Web Store](https://chromewebstore.google.com/detail/ppcpjpglgfphilkaaeklgibdjijllijk?utm_source=github&utm_medium=readme)
 
 ## Features
 

@@ -7,7 +7,7 @@ import { languagePaths } from '@/i18n/locales';
 import { textFor } from '@/i18n/messages';
 import Page from '@/layouts/page.astro';
 import { DETAIL_LENGTH, REASONS } from '@/lib/answers';
-import { ANSWER_URL, STORE_URL } from '@/utils/site';
+import { ANSWER_URL, installUrl } from '@/utils/site';
 
 export const getStaticPaths = languagePaths;
 
@@ -22,7 +22,9 @@ const t = textFor(Astro.params.lang).goodbye;
       <h1 class="text-title font-extrabold text-balance whitespace-pre-line">{t.headline}</h1>
       <p class="text-lead text-mute text-pretty">
         {t.lead}{' '}
-        <a href={STORE_URL} class="text-ink underline underline-offset-4">{t.restore}</a>
+        <a href={installUrl('goodbye')} class="text-ink underline underline-offset-4"
+          >{t.restore}</a
+        >
       </p>
     </div>
     <form method="post" action={ANSWER_URL} class="grid gap-7">

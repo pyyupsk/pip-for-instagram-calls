@@ -1,7 +1,7 @@
 ---
 import Button from '@/components/ui/button.astro';
 import { textFor } from '@/i18n/messages';
-import { STORE_URL } from '@/utils/site';
+import { installUrl } from '@/utils/site';
 
 const t = textFor(Astro.params.lang);
 ---
@@ -10,7 +10,7 @@ const t = textFor(Astro.params.lang);
   <div class="wrap grid gap-x-16 gap-y-10 md:grid-cols-5">
     <div class="md:col-span-2">
       <h2 class="text-section mb-7 font-extrabold">{t.questions.title}</h2>
-      <Button href={STORE_URL}>{t.home.install}</Button>
+      <Button href={installUrl('home')}>{t.home.install}</Button>
     </div>
     <div class="border-line border-b md:col-span-3">
       {t.questions.list.map(({ question, answer }, index) => (
