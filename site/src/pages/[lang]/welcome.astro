@@ -3,6 +3,7 @@ import Window from '@/components/brand/window.astro';
 import Footer from '@/components/home/footer.astro';
 import Steps from '@/components/home/steps.astro';
 import Button from '@/components/ui/button.astro';
+import Languages from '@/components/ui/languages.astro';
 import { LOCALES, textFor } from '@/i18n/locales';
 import Page from '@/layouts/page.astro';
 
@@ -12,6 +13,9 @@ const t = textFor(Astro.params.lang);
 ---
 
 <Page title={`${t.welcome.title} | pip`} description={t.welcome.lead} hidden>
+  <header class="wrap absolute inset-x-0 top-3.5 z-20 flex justify-end">
+    <Languages />
+  </header>
   <main>
     <div
       class="wrap grid min-h-svh place-content-center justify-items-center gap-6 py-16 text-center"

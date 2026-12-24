@@ -1,5 +1,6 @@
 ---
 import Window from '@/components/brand/window.astro';
+import Languages from '@/components/ui/languages.astro';
 import { LOCALES, textFor } from '@/i18n/locales';
 import Page from '@/layouts/page.astro';
 
@@ -10,6 +11,9 @@ const t = textFor(lang).thanks;
 ---
 
 <Page title={`${t.headline} | pip`} description={t.lead} hidden>
+  <header class="wrap absolute inset-x-0 top-3.5 z-20 flex justify-end">
+    <Languages />
+  </header>
   <main class="wrap grid min-h-svh place-content-center justify-items-center gap-6 text-center">
     <Window class="w-52" />
     <h1 class="text-title font-extrabold text-balance">{t.headline}</h1>

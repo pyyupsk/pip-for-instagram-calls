@@ -94,6 +94,15 @@
   transform-box: fill-box;
 }
 
+/* Opens under the button that owns it. Without anchor support it opens in the middle of the screen. */
+@utility drop {
+  @supports (position-area: block-end) {
+    inset: auto;
+    margin: 0.5rem 0;
+    position-area: block-end span-inline-start;
+  }
+}
+
 @utility press {
   transition: 0.15s ease-out;
   transition-property: scale, background-color;

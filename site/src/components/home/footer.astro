@@ -1,5 +1,4 @@
 ---
-import Languages from '@/components/ui/languages.astro';
 import { textFor } from '@/i18n/locales';
 import { CHANGELOG_URL, PRIVACY_URL, SOURCE_URL } from '@/links';
 
@@ -16,5 +15,4 @@ const t = textFor(Astro.params.lang);
     >
   </nav>
   <p class="mt-5 max-w-2xl">{t.legal}</p>
-  {Astro.params.lang && <Languages />}
 </footer>

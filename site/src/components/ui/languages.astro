@@ -1,21 +1,36 @@
 ---
-import Chevron from '@/components/ui/chevron.astro';
 import { LOCALES, textFor } from '@/i18n/locales';
 
-const { lang } = Astro.params;
+const { lang = '' } = Astro.params;
 const t = textFor(lang);
 const nameOf = (locale: string) =>
   new Intl.DisplayNames(locale, { type: 'language' }).of(locale) ?? locale;
 ---
 
-<details class="group unfold mt-5">
-  <summary
-    class="inline-flex cursor-pointer list-none items-center gap-2 py-2.5 font-medium [&::-webkit-details-marker]:hidden"
+<div>
+  <button
+    type="button"
+    popovertarget="languages"
+    aria-label={`${t.nav.language}: ${nameOf(lang)}`}
+    class="press hover:bg-fog -me-3 flex min-h-11 min-w-11 cursor-pointer items-center justify-center gap-2 rounded-xl px-3 font-medium"
   >
-    {t.nav.language}: {nameOf(lang ?? 'en')}
-    <Chevron />
-  </summary>
-  <ul class="flex flex-wrap gap-x-6">
+    <svg
+      viewBox="0 0 24 24"
+      class="size-5 fill-none stroke-current stroke-2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+    >
+      <path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"></path>
+    </svg>
+    <span class="max-sm:hidden">{nameOf(lang)}</span>
+  </button>
+  <ul
+    id="languages"
+    popover
+    data-lenis-prevent
+    class="drop text-ink ring-line max-h-96 rounded-2xl bg-white p-2 opacity-0 shadow-lg ring-1 transition-opacity duration-150 open:opacity-100 starting:open:opacity-0"
+  >
     {LOCALES.map((locale) => (
       <li>
         <a
@@ -23,11 +38,11 @@ const nameOf = (locale: string) =>
           hreflang={locale}
           lang={locale}
           aria-current={locale === lang ? 'page' : undefined}
-          class="aria-[current=page]:text-ink inline-block py-2.5 underline underline-offset-4 aria-[current=page]:no-underline"
+          class="hover:bg-fog aria-[current=page]:bg-fog block rounded-xl px-4 py-2.5 text-start text-base aria-[current=page]:font-bold"
         >
           {nameOf(locale)}
         </a>
       </li>
     ))}
   </ul>
-</details>
+</div>
