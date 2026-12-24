@@ -1,8 +1,10 @@
 import { Database } from 'bun:sqlite';
 import { beforeEach, expect, mock, test } from 'bun:test';
 
+import { deleteOldAnswers } from './answers';
+
 const migration = await Bun.file(
-  `${import.meta.dir}/../migrations/0001_create_goodbyes.sql`,
+  `${import.meta.dir}/../../migrations/0001_create_goodbyes.sql`,
 ).text();
 
 let db: Database;
@@ -20,10 +22,8 @@ const env = {
 };
 
 mock.module('cloudflare:workers', () => ({ env }));
-mock.module('@astrojs/cloudflare/handler', () => ({ handle: () => new Response() }));
 
-const { POST } = await import('./pages/goodbye/send');
-const { default: worker } = await import('./worker');
+const { POST } = await import('@/pages/goodbye/send');
 
 function send(fields: Record<string, string | Blob>) {
   const body = new FormData();
@@ -81,12 +81,15 @@ test('sends an unknown language to English', async () => {
 });
 
 test('deletes only the answers older than one year', async () => {
-  for (const age of ["'-1 year', '-1 day'", "'-1 year'", "'-0 days'"]) {
-    db.run(`INSERT INTO goodbyes (reason, detail, answered_on)
-      VALUES ('other', ${JSON.stringify(age).replaceAll("'", "''").replaceAll('"', "'")}, date('now', ${age}))`);
-  }
+  db.run(`INSERT INTO goodbyes (reason, detail, answered_on) VALUES
+    ('other', 'old', date('now', '-1 year', '-1 day')),
+    ('other', 'one year today', date('now', '-1 year')),
+    ('other', 'new', date('now'))`);
 
-  await worker.scheduled({} as never, env as never);
+  await deleteOldAnswers(env.DB as never);
 
-  expect(rows()).toHaveLength(2);
+  expect(db.query('SELECT detail FROM goodbyes').values().flat()).toEqual([
+    'one year today',
+    'new',
+  ]);
 });

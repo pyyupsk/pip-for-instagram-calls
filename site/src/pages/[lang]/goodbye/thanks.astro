@@ -1,24 +1,17 @@
 ---
-import Window from '@/components/brand/window.astro';
-import Languages from '@/components/ui/languages.astro';
-import { LOCALES } from '@/i18n/locales';
+import Notice from '@/components/site/notice.astro';
+import TopBar from '@/components/site/top-bar.astro';
+import { languagePaths } from '@/i18n/locales';
 import { textFor } from '@/i18n/messages';
 import Page from '@/layouts/page.astro';
 
-export const getStaticPaths = () => LOCALES.map((lang) => ({ params: { lang } }));
+export const getStaticPaths = languagePaths;
 
 const { lang } = Astro.params;
 const t = textFor(lang).thanks;
 ---
 
-<Page title={`${t.headline} | pip`} description={t.lead} hidden>
-  <header class="wrap absolute inset-x-0 top-3.5 z-20 flex justify-end">
-    <Languages />
-  </header>
-  <main class="wrap grid min-h-svh place-content-center justify-items-center gap-6 text-center">
-    <Window class="w-52" />
-    <h1 class="text-title font-extrabold text-balance">{t.headline}</h1>
-    <p class="text-lead text-mute">{t.lead}</p>
-    <a href={`/${lang}/`} class="py-2.5 font-bold underline underline-offset-4">{t.home}</a>
-  </main>
+<Page title={t.headline} description={t.lead} hidden>
+  <TopBar />
+  <Notice title={t.headline} text={t.lead} href={`/${lang}/`} link={t.home} />
 </Page>

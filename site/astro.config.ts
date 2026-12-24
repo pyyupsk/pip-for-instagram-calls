@@ -3,9 +3,10 @@ import sitemap from '@astrojs/sitemap';
 import { fonts } from '@pyyupsk/vite-fonts/astro';
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'astro/config';
+import { SITE_HOST } from './src/utils/site.ts';
 
 export default defineConfig({
-  site: 'https://pip.fasu.dev',
+  site: `https://${SITE_HOST}`,
   adapter: cloudflare({ imageService: 'passthrough' }),
   session: false,
   integrations: [

@@ -42,7 +42,6 @@
   margin-inline: auto;
 }
 
-/* As wide as the page allows, and short enough to leave room for the headline and the button. */
 @utility fit-wordmark {
   width: min(100%, (100svh - 25rem) * 1.609, 47.5rem);
 }
@@ -53,7 +52,6 @@
   top: 0;
   left: 39.19%;
   width: 21.62%;
-  aspect-ratio: 96 / 68;
 }
 
 /* Only the position moves. Hiding is instant, or the window lingers on a tab that must not show it. */
@@ -115,7 +113,9 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
-    scale: none;
+    &:active {
+      scale: none;
+    }
   }
 }
 
@@ -175,11 +175,11 @@
   }
 }
 
-/* An element with the same name on two pages moves from one place to the other. */
 @utility shared-letters {
   view-transition-name: letters;
 }
 
+/* Only one may be rendered at a time, or the browser skips the page transition. */
 @utility shared-window {
   view-transition-name: window;
 }
@@ -200,11 +200,11 @@
 }
 
 @layer base {
-  /* The page keeps still under the open language menu, and does not shift when the scrollbar goes. */
+  /* The page keeps still under an open menu, and does not shift when the scrollbar goes. */
   :root {
     scrollbar-gutter: stable;
 
-    &:has(#languages:popover-open) {
+    &:has([popover]:popover-open) {
       overflow: hidden;
     }
   }

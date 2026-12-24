@@ -1,10 +1,10 @@
 ---
-import Letters from '@/components/brand/letters.astro';
-import Window from '@/components/brand/window.astro';
+import MovingWindow from '@/components/brand/moving-window.astro';
+import Wordmark from '@/components/brand/wordmark.astro';
+import Languages from '@/components/site/languages.astro';
 import Button from '@/components/ui/button.astro';
-import Languages from '@/components/ui/languages.astro';
 import { textFor } from '@/i18n/messages';
-import { CHANGELOG_URL, PRIVACY_URL, SOURCE_URL, STORE_URL } from '@/links';
+import { CHANGELOG_URL, PRIVACY_URL, SOURCE_URL, STORE_URL } from '@/utils/site';
 
 const t = textFor(Astro.params.lang);
 ---
@@ -16,17 +16,7 @@ const t = textFor(Astro.params.lang);
     <a href={SOURCE_URL} class="py-2.5 hover:underline max-sm:hidden">GitHub</a>
     <Languages />
   </nav>
-  <div class="fit-wordmark relative mx-auto my-auto">
-    <Letters class="w-full" />
-    <div data-dot class="on-the-dot">
-      <div
-        data-window
-        class="group pointer-events-none absolute top-0 left-0 z-10 w-full origin-top-left"
-      >
-        <Window class="w-full" />
-      </div>
-    </div>
-  </div>
+  <Wordmark class="fit-wordmark mx-auto my-auto"><MovingWindow /></Wordmark>
   <div class="flex flex-wrap items-end justify-between gap-x-14 gap-y-7">
     <div class="max-w-3xl">
       <h1 class="text-title mb-4 font-extrabold text-balance whitespace-pre-line">

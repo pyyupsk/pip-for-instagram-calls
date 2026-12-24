@@ -1,4 +1,5 @@
 ---
+import PipIcon from '@/components/brand/pip-icon.astro';
 import Window from '@/components/brand/window.astro';
 import { textFor } from '@/i18n/messages';
 
@@ -38,16 +39,7 @@ const t = textFor(Astro.params.lang).demo;
           data-pop
           class="press absolute end-5 top-5 z-20 flex h-12 cursor-pointer items-center gap-2 rounded-full bg-white ps-3.5 pe-5 text-base font-bold group-data-[tab=other]:hidden"
         >
-          <svg
-            viewBox="0 0 24 24"
-            class="size-6 fill-none stroke-current stroke-2"
-            aria-hidden="true"
-          >
-            <path
-              stroke-linejoin="round"
-              d="M21 9V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10c0 1.1.9 2 2 2h4M14 13h6a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-6a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"
-            ></path>
-          </svg>
+          <PipIcon class="size-6" />
           <span class="grid *:col-start-1 *:row-start-1">
             <span class="label-swap group-not-data-out:label-shown">{t.popOut}</span>
             <span class="label-swap group-data-out:label-shown">{t.putBack}</span>

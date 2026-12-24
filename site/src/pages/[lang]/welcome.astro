@@ -1,34 +1,25 @@
 ---
-import Window from '@/components/brand/window.astro';
-import Footer from '@/components/home/footer.astro';
-import Steps from '@/components/home/steps.astro';
+import MovingWindow from '@/components/brand/moving-window.astro';
+import Footer from '@/components/site/footer.astro';
+import Steps from '@/components/site/steps.astro';
+import TopBar from '@/components/site/top-bar.astro';
 import Button from '@/components/ui/button.astro';
-import Languages from '@/components/ui/languages.astro';
-import { LOCALES } from '@/i18n/locales';
+import { languagePaths } from '@/i18n/locales';
 import { textFor } from '@/i18n/messages';
 import Page from '@/layouts/page.astro';
 
-export const getStaticPaths = () => LOCALES.map((lang) => ({ params: { lang } }));
+export const getStaticPaths = languagePaths;
 
 const t = textFor(Astro.params.lang);
 ---
 
-<Page title={`${t.welcome.title} | pip`} description={t.welcome.lead} hidden>
-  <header class="wrap absolute inset-x-0 top-3.5 z-20 flex justify-end">
-    <Languages />
-  </header>
+<Page title={t.welcome.title} description={t.welcome.lead} hidden>
+  <TopBar />
   <main>
     <div
       class="wrap grid min-h-svh place-content-center justify-items-center gap-6 py-16 text-center"
     >
-      <div data-place class="relative aspect-42/31 w-52 lg:w-64">
-        <div
-          data-window
-          class="pointer-events-none absolute top-0 left-0 z-10 w-full origin-top-left"
-        >
-          <Window class="w-full" />
-        </div>
-      </div>
+      <div class="relative aspect-42/31 w-52 lg:w-64"><MovingWindow /></div>
       <h1 class="text-title font-extrabold text-balance">{t.welcome.headline}</h1>
       <p class="text-lead text-mute max-w-xl text-pretty">
         {t.welcome.lead}
@@ -40,4 +31,6 @@ const t = textFor(Astro.params.lang);
   <Footer />
 </Page>
 
-<script src="../../components/welcome/float.ts"></script>
+<script>
+  import '@/components/welcome/float';
+</script>

@@ -1,8 +1,7 @@
 ---
 import Button from '@/components/ui/button.astro';
-import Chevron from '@/components/ui/chevron.astro';
 import { textFor } from '@/i18n/messages';
-import { STORE_URL } from '@/links';
+import { STORE_URL } from '@/utils/site';
 
 const t = textFor(Astro.params.lang);
 ---
@@ -18,7 +17,13 @@ const t = textFor(Astro.params.lang);
         <details class="group unfold border-line border-t" open={index === 0}>
           <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-xl font-bold [&::-webkit-details-marker]:hidden">
             {question}
-            <Chevron />
+            <svg
+              viewBox="0 0 24 24"
+              class="ease-settle size-6 shrink-0 fill-none stroke-current stroke-2 transition-transform duration-250 group-open:rotate-180 motion-reduce:transition-none"
+              aria-hidden="true"
+            >
+              <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"></path>
+            </svg>
           </summary>
           <p class="text-mute max-w-2xl pb-5 text-pretty">{answer}</p>
         </details>

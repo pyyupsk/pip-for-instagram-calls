@@ -1,4 +1,5 @@
 ---
+import PipIcon from '@/components/brand/pip-icon.astro';
 import { textFor } from '@/i18n/messages';
 
 const t = textFor(Astro.params.lang).steps;
@@ -25,16 +26,7 @@ const t = textFor(Astro.params.lang).steps;
     <figure class="bg-ink-soft flex h-80 flex-col items-end rounded-3xl p-6 lg:h-110 lg:p-10">
       <div class="flex gap-3 lg:gap-4">
         <span class="text-ink grid size-16 place-items-center rounded-full bg-white lg:size-20">
-          <svg
-            viewBox="0 0 24 24"
-            class="size-8 fill-none stroke-current stroke-2 lg:size-10"
-            aria-hidden="true"
-          >
-            <path
-              stroke-linejoin="round"
-              d="M21 9V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10c0 1.1.9 2 2 2h4M14 13h6a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-6a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2z"
-            ></path>
-          </svg>
+          <PipIcon class="size-8 lg:size-10" />
         </span>
         <span class="grid size-16 place-items-center rounded-full bg-white/18 lg:size-20">
           <svg

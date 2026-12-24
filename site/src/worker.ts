@@ -1,10 +1,11 @@
 import { handle } from '@astrojs/cloudflare/handler';
+import { languageRedirect } from '@/i18n/redirect';
+import { deleteOldAnswers } from '@/lib/answers';
 
 export default {
-  fetch: handle,
+  fetch: (request, env, context) => languageRedirect(request) ?? handle(request, env, context),
 
-  // The privacy policy promises that answers are deleted after one year.
   async scheduled(_controller, env) {
-    await env.DB.prepare("DELETE FROM goodbyes WHERE answered_on < date('now', '-1 year')").run();
+    await deleteOldAnswers(env.DB);
   },
 } satisfies ExportedHandler<Env>;

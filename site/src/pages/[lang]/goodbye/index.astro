@@ -1,23 +1,21 @@
 ---
 import Window from '@/components/brand/window.astro';
-import Footer from '@/components/home/footer.astro';
+import Footer from '@/components/site/footer.astro';
+import TopBar from '@/components/site/top-bar.astro';
 import Button from '@/components/ui/button.astro';
-import Languages from '@/components/ui/languages.astro';
-import { DETAIL_LENGTH, REASONS } from '@/goodbye';
-import { LOCALES } from '@/i18n/locales';
+import { languagePaths } from '@/i18n/locales';
 import { textFor } from '@/i18n/messages';
 import Page from '@/layouts/page.astro';
-import { STORE_URL } from '@/links';
+import { DETAIL_LENGTH, REASONS } from '@/lib/answers';
+import { ANSWER_URL, STORE_URL } from '@/utils/site';
 
-export const getStaticPaths = () => LOCALES.map((lang) => ({ params: { lang } }));
+export const getStaticPaths = languagePaths;
 
 const t = textFor(Astro.params.lang).goodbye;
 ---
 
-<Page title={`${t.title} | pip`} description={t.question} hidden>
-  <header class="wrap absolute inset-x-0 top-3.5 z-20 flex justify-end">
-    <Languages />
-  </header>
+<Page title={t.title} description={t.question} hidden>
+  <TopBar />
   <main class="wrap grid items-center gap-x-20 gap-y-12 py-16 md:grid-cols-2 lg:py-24">
     <div class="grid justify-items-start gap-6">
       <Window face="sad" class="w-40 lg:w-64" />
@@ -27,7 +25,7 @@ const t = textFor(Astro.params.lang).goodbye;
         <a href={STORE_URL} class="text-ink underline underline-offset-4">{t.restore}</a>
       </p>
     </div>
-    <form method="post" action="/goodbye/send/" class="grid gap-7">
+    <form method="post" action={ANSWER_URL} class="grid gap-7">
       <input type="hidden" name="lang" value={Astro.params.lang}>
       <fieldset>
         <legend class="mb-3 text-2xl font-extrabold tracking-tight">{t.question}</legend>

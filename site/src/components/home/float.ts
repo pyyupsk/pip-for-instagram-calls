@@ -1,16 +1,16 @@
-import { between, corner, lenis, mix, still } from '@/motion';
+import { corner, mix, moveWindow } from '@/components/brand/moving-window';
+import { onScroll, progress, still } from '@/lib/scroll';
 
-const dot = document.querySelector<HTMLElement>('[data-dot]');
+const pip = document.querySelector<HTMLElement>('[data-window]');
+const dot = pip?.parentElement;
 const perch = document.querySelector<HTMLElement>('[data-perch]');
 const demo = document.querySelector<HTMLElement>('[data-demo]');
 const seat = document.querySelector<HTMLElement>('[data-seat]');
-const pip = document.querySelector<HTMLElement>('[data-window]');
 
-if (dot && perch && demo && seat && pip) {
+if (pip && dot && perch && demo && seat) {
   let early = Number.POSITIVE_INFINITY;
   let perched = 1;
 
-  // The window travels with the scroll: the "i", the button, the demo's call, the corner.
   const draw = () => {
     const home = dot.getBoundingClientRect();
     const stage = demo.getBoundingClientRect();
@@ -19,17 +19,17 @@ if (dot && perch && demo && seat && pip) {
 
     const land = Math.max(leave + 1, Math.min(early, stage.top + scrollY - innerHeight * 0.45));
     const exit = stage.bottom + scrollY - innerHeight * 0.6;
-    const out = between(exit, exit + innerHeight * 0.5);
+    const out = progress(exit, exit + innerHeight * 0.5);
     const inDemo = scrollY >= land && out === 0;
-    const unseen = demo.dataset.tab === 'other' && !('out' in demo.dataset);
+    const poppedOut = 'out' in demo.dataset;
+    const unseen = demo.dataset.tab === 'other' && !poppedOut;
 
     demo.toggleAttribute('data-empty', !inDemo);
+    pip.toggleAttribute('data-out', poppedOut);
     pip.hidden = inDemo;
-    pip.style.width = `${home.width}px`;
     pip.style.opacity = unseen && out > 0 ? String(out) : '1';
 
-    // It gives a little when it sits down on the button, and only on the way down.
-    const sitting = between(0, innerHeight * 0.4);
+    const sitting = progress(0, innerHeight * 0.4);
     if (sitting === 1 && perched < 1 && scrollY < land && !still.matches) {
       pip.firstElementChild?.animate(
         { scale: ['1 1', '1.06 0.9', '0.98 1.03', '1 1'], transformOrigin: 'bottom' },
@@ -38,28 +38,19 @@ if (dot && perch && demo && seat && pip) {
     }
     perched = sitting;
 
-    // Up to the demo it moves inside the page, so it never trails behind the text. After that it is fixed.
-    const fixed = out > 0;
+    const lifted = out > 0;
     const seated = seat.getBoundingClientRect();
-    const box = fixed
+    const box = lifted
       ? mix(seated, corner(), out)
-      : mix(mix(home, perch.getBoundingClientRect(), sitting), seated, between(leave, land));
-    const origin = fixed ? { left: 0, top: 0 } : home;
+      : mix(mix(home, perch.getBoundingClientRect(), sitting), seated, progress(leave, land));
 
-    pip.style.position = fixed ? 'fixed' : 'absolute';
-    pip.style.transform = `translate(${box.left - origin.left}px, ${box.top - origin.top}px) scale(${box.width / home.width})`;
     // Popped out in the demo, it already has its full shadow when it leaves.
-    pip.style.setProperty('--lift', String(fixed && 'out' in demo.dataset ? 1 : out));
-    pip.style.setProperty('--zoom', String(box.width / home.width));
-    pip.toggleAttribute('data-out', 'out' in demo.dataset);
+    moveWindow(pip, home, box, lifted, lifted && poppedOut ? 1 : out);
   };
 
-  lenis?.on('scroll', draw);
-  addEventListener('scroll', draw, { passive: true });
-  new ResizeObserver(draw).observe(document.documentElement);
+  onScroll(draw);
   demo.addEventListener('click', () => {
     early = Math.min(early, scrollY);
     draw();
   });
-  draw();
 }

@@ -1,0 +1,20 @@
+---
+import Window from '@/components/brand/window.astro';
+
+type Props = Readonly<{
+  face?: 'happy' | 'sad';
+  title: string;
+  text: string;
+  href: string;
+  link: string;
+}>;
+
+const { face, title, text, href, link } = Astro.props;
+---
+
+<main class="wrap grid min-h-svh place-content-center justify-items-center gap-6 text-center">
+  <Window {face} class="w-52" />
+  <h1 class="text-title font-extrabold text-balance">{title}</h1>
+  <p class="text-lead text-mute">{text}</p>
+  <a {href} class="py-2.5 font-bold underline underline-offset-4">{link}</a>
+</main>

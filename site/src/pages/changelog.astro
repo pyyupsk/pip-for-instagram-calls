@@ -1,9 +1,9 @@
 ---
-import Footer from '@/components/home/footer.astro';
-import Header from '@/components/ui/header.astro';
+import Footer from '@/components/site/footer.astro';
+import Header from '@/components/site/header.astro';
 import Section from '@/components/ui/section.astro';
 import Page from '@/layouts/page.astro';
-import { SOURCE_URL } from '@/links';
+import { SOURCE_URL } from '@/utils/site';
 
 const VERSIONS = [
   {
@@ -38,7 +38,7 @@ const VERSIONS = [
 ---
 
 <Page
-  title="Changelog for PiP for Instagram Calls | pip"
+  title="Changelog for PiP for Instagram Calls"
   description="See what changed in each version of PiP for Instagram Calls, the Chrome extension that keeps Instagram video calls in a small window on top of your tabs."
 >
   <Header />

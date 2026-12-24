@@ -1,7 +1,7 @@
 import { FALLBACK } from './locales';
 import en from './messages/en.json';
 
-export type Messages = typeof en;
+type Messages = typeof en;
 
 const FILES = import.meta.glob<Messages>('./messages/*.json', { eager: true, import: 'default' });
 

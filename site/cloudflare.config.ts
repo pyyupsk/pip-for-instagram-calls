@@ -1,5 +1,6 @@
 import { bindings, defineConfig, triggers } from 'cf/config';
 
+// Import nothing from src here: the dev server refuses to serve any file that this one imports.
 export default defineConfig({
   worker: {
     name: 'pip-site',

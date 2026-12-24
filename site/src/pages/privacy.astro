@@ -1,12 +1,13 @@
 ---
-import Footer from '@/components/home/footer.astro';
-import Header from '@/components/ui/header.astro';
+import Footer from '@/components/site/footer.astro';
+import Header from '@/components/site/header.astro';
 import Section from '@/components/ui/section.astro';
 import Page from '@/layouts/page.astro';
+import { CONTACT_EMAIL } from '@/utils/site';
 ---
 
 <Page
-  title="Privacy Policy for PiP for Instagram Calls | pip"
+  title="Privacy Policy for PiP for Instagram Calls"
   description="PiP for Instagram Calls collects no data. Read what the extension looks at on Instagram, why it needs each permission, and what this site does."
 >
   <Header />
@@ -91,8 +92,8 @@ import Page from '@/layouts/page.astro';
       <p>If this policy changes, the new version appears on this page with a new date.</p>
       <p>
         Send questions to{' '}
-        <a href="mailto:contact@fasu.dev" class="text-ink underline underline-offset-4"
-          >contact@fasu.dev</a
+        <a href={`mailto:${CONTACT_EMAIL}`} class="text-ink underline underline-offset-4"
+          >{CONTACT_EMAIL}</a
         >.
       </p>
     </Section>

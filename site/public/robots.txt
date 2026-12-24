@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://pip.fasu.dev/sitemap-index.xml

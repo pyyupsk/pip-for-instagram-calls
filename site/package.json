@@ -27,6 +27,7 @@
     "@biomejs/biome": "^2.6.12",
     "@pyyupsk/vite-fonts": "^0.4.2",
     "@tailwindcss/vite": "^4.3.5",
+    "@types/bun": "^1.5.0",
     "astro": "^7.5.3",
     "cf": "^1.4.0",
     "tailwindcss": "^4.3.5",

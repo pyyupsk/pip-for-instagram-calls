@@ -1,27 +1,25 @@
 ---
 import Demo from '@/components/home/demo.astro';
-import Footer from '@/components/home/footer.astro';
 import Hero from '@/components/home/hero.astro';
 import Questions from '@/components/home/questions.astro';
-import Steps from '@/components/home/steps.astro';
-import { LOCALES } from '@/i18n/locales';
+import Footer from '@/components/site/footer.astro';
+import Steps from '@/components/site/steps.astro';
+import { languagePaths } from '@/i18n/locales';
 import { textFor } from '@/i18n/messages';
 import Page from '@/layouts/page.astro';
-import { SOURCE_URL, STORE_URL } from '@/links';
+import { SITE_NAME, SOURCE_URL, STORE_URL } from '@/utils/site';
 
-export const getStaticPaths = () => LOCALES.map((lang) => ({ params: { lang } }));
+export const getStaticPaths = languagePaths;
 
 const t = textFor(Astro.params.lang);
-
-const NAME = 'PiP for Instagram Calls';
 
 const GRAPH = {
   '@context': 'https://schema.org',
   '@graph': [
-    { '@type': 'WebSite', name: NAME, alternateName: 'pip', url: Astro.site },
+    { '@type': 'WebSite', name: SITE_NAME, alternateName: 'pip', url: Astro.site },
     {
       '@type': 'SoftwareApplication',
-      name: NAME,
+      name: SITE_NAME,
       description: t.home.lead,
       applicationCategory: 'BrowserApplication',
       operatingSystem: 'Chrome',
@@ -34,7 +32,7 @@ const GRAPH = {
 };
 ---
 
-<Page title={`${t.home.title} | pip`} description={t.home.description}>
+<Page title={t.home.title} description={t.home.description}>
   <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(GRAPH)} />
   <Hero />
   <main>

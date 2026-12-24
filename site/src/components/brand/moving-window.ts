@@ -1,21 +1,8 @@
-import Lenis from 'lenis';
-
 type Box = Readonly<{ left: number; top: number; width: number }>;
 
 const RATIO = 124 / 168;
 
 const narrow = matchMedia('(width < 40rem)');
-export const still = matchMedia('(prefers-reduced-motion: reduce)');
-
-// Eases the mouse wheel only. Touch keeps the phone's own scrolling.
-export const lenis = still.matches ? null : new Lenis({ autoRaf: true, lerp: 0.12 });
-
-export function between(from: number, to: number): number {
-  const t = Math.min(1, Math.max(0, (scrollY - from) / (to - from)));
-  if (still.matches) return Math.round(t);
-
-  return (1 - Math.cos(Math.PI * t)) / 2;
-}
 
 export function mix(a: Box, b: Box, p: number): Box {
   return {
@@ -34,4 +21,16 @@ export function corner(): Box {
     top: innerHeight - width * RATIO - gap,
     width,
   };
+}
+
+// Until it is lifted it moves inside the page, so it never trails behind the text.
+export function moveWindow(pip: HTMLElement, home: Box, box: Box, lifted: boolean, shadow: number) {
+  const origin = lifted ? { left: 0, top: 0 } : home;
+  const zoom = box.width / home.width;
+
+  pip.style.position = lifted ? 'fixed' : 'absolute';
+  pip.style.width = `${home.width}px`;
+  pip.style.transform = `translate(${box.left - origin.left}px, ${box.top - origin.top}px) scale(${zoom})`;
+  pip.style.setProperty('--lift', String(shadow));
+  pip.style.setProperty('--zoom', String(zoom));
 }

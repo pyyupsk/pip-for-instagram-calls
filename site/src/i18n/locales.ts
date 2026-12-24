@@ -16,7 +16,6 @@ function isLanguageTag(tag: string): boolean {
   }
 }
 
-// Reads an Accept-Language header such as "th-TH,th;q=0.9,en;q=0.8".
 export function pickLocale(header: string | null): string {
   const wanted = (header ?? '')
     .split(',')
@@ -30,3 +29,5 @@ export function pickLocale(header: string | null): string {
 
   return match(wanted, LOCALES, FALLBACK);
 }
+
+export const languagePaths = () => LOCALES.map((lang) => ({ params: { lang } }));

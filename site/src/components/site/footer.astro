@@ -1,6 +1,6 @@
 ---
 import { textFor } from '@/i18n/messages';
-import { CHANGELOG_URL, PRIVACY_URL, SOURCE_URL } from '@/links';
+import { CHANGELOG_URL, CONTACT_EMAIL, PRIVACY_URL, SOURCE_URL } from '@/utils/site';
 
 const t = textFor(Astro.params.lang);
 ---
@@ -10,8 +10,8 @@ const t = textFor(Astro.params.lang);
     <a href={CHANGELOG_URL} class="py-2.5 underline underline-offset-4">{t.nav.changelog}</a>
     <a href={PRIVACY_URL} class="py-2.5 underline underline-offset-4">{t.nav.privacy}</a>
     <a href={SOURCE_URL} class="py-2.5 underline underline-offset-4">{t.nav.source}</a>
-    <a href="mailto:contact@fasu.dev" class="py-2.5 underline underline-offset-4"
-      >contact@fasu.dev</a
+    <a href={`mailto:${CONTACT_EMAIL}`} class="py-2.5 underline underline-offset-4"
+      >{CONTACT_EMAIL}</a
     >
   </nav>
   <p class="mt-5 max-w-2xl">{t.legal}</p>
