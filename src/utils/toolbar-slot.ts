@@ -1,8 +1,10 @@
 const FULLSCREEN = /^(Enter|Exit) full screen$/;
+const CONTROLS = 'button,[role="button"]';
+const SETTINGS_ICON = 'path[d^="M19.842 7.526A1.5 1.5 0 0 0 18.419 6.5h-"]';
+const FULLSCREEN_ICONS = 'path[d^="M20.928 10.121a1 1 0 0 1"],path[d^="M27.069 13.875a1 1 0 0 1"]';
 
-export type ToolbarSlot = Readonly<{ toolbar: Element; slot: Element | null }>;
+export type ToolbarSlot = Readonly<{ toolbar: Element; slot: Element; settings: Element }>;
 
-// shortcut: anchors on the English call controls; add locales after testing them.
 export function findToolbarSlot(controls: Iterable<Element>): ToolbarSlot | null {
   let settings: Element | undefined;
   let fullscreen: Element | undefined;
@@ -17,17 +19,25 @@ export function findToolbarSlot(controls: Iterable<Element>): ToolbarSlot | null
   while (slot.parentElement && !slot.parentElement.contains(fullscreen)) slot = slot.parentElement;
 
   const toolbar = slot.parentElement;
-  return toolbar ? { toolbar, slot } : null;
+  return toolbar ? { toolbar, slot, settings } : null;
 }
 
-// Label-free fallback for non-English call UI.
-export function findToolbarByVideo(video: Element | null): ToolbarSlot | null {
-  let node = video?.parentElement ?? null;
-  for (let depth = 0; node && depth < 8; depth += 1) {
-    if (node.querySelectorAll('button,[role="button"]').length >= 3) {
-      return { toolbar: node, slot: null };
-    }
-    node = node.parentElement;
+// Instagram translates the labels but keeps the icons. The lobby has no full screen control.
+export function findToolbarByIcon(controls: Iterable<Element>): ToolbarSlot | null {
+  let settings: Element | undefined;
+  let inCall = false;
+  for (const control of controls) {
+    if (control.querySelector(SETTINGS_ICON)) settings ??= control;
+    else if (control.querySelector(FULLSCREEN_ICONS)) inCall = true;
   }
-  return null;
+  if (!settings || !inCall) return null;
+
+  let slot = settings;
+  while (slot.parentElement && slot.parentElement.querySelectorAll(CONTROLS).length < 2) {
+    slot = slot.parentElement;
+  }
+
+  const toolbar = slot.parentElement;
+
+  return toolbar ? { toolbar, slot, settings } : null;
 }

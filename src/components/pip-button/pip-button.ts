@@ -4,7 +4,7 @@ const TOOLTIP_DELAY = 300;
 
 const STYLES = `
 :host { color-scheme: dark; font: 13px/16px var(--font-family-segoe, "Segoe UI Historic", "Segoe UI", Helvetica, Arial, sans-serif); }
-button { position: relative; display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 24px; background: transparent; color: var(--primary-icon, #e4e6eb); cursor: pointer; }
+button { position: relative; display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 24px; background: var(--pip-background, transparent); color: var(--primary-icon, #e4e6eb); cursor: pointer; }
 button::after { content: ''; position: absolute; inset: 0; border-radius: 999px; pointer-events: none; opacity: 0; background: transparent; transition: opacity 100ms linear; }
 button:hover::after { background: var(--non-media-pressed-on-dark, rgba(255, 255, 255, .3)); opacity: 1; transition-duration: 0s; }
 button:active { transform: scale(.96); }
@@ -51,7 +51,7 @@ export function createPipButton(): PipButton {
   const host = document.createElement('div');
   host.id = PIP_BUTTON_ID;
   host.style.cssText =
-    'display:none;position:relative;vertical-align:top;margin-top:8px;padding:4px;width:40px;height:40px;box-sizing:content-box;pointer-events:auto;';
+    'display:none;position:relative;align-self:flex-start;vertical-align:top;margin-top:8px;padding:4px;width:40px;height:40px;box-sizing:content-box;pointer-events:auto;';
 
   const root = host.attachShadow({ mode: 'open' });
   root.innerHTML = MARKUP;

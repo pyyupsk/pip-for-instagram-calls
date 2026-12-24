@@ -1,7 +1,7 @@
 import { PIP_BUTTON_ID, createPipButton } from '@/components/pip-button/pip-button';
 import { createPip, type PipFailure } from '@/lib/pip';
 import { pickVideo } from '@/utils/pick-video';
-import { findToolbarByVideo, findToolbarSlot } from '@/utils/toolbar-slot';
+import { findToolbarByIcon, findToolbarSlot } from '@/utils/toolbar-slot';
 
 const MESSAGES: Record<PipFailure, string> = {
   'no-video': 'No video in this call yet',
@@ -24,22 +24,22 @@ function startSession() {
     typeof HTMLVideoElement.prototype.requestPictureInPicture === 'function';
 
   function place() {
-    const target =
-      findToolbarSlot(document.querySelectorAll('button,[role="button"]')) ??
-      findToolbarByVideo(document.querySelector('video'));
+    const controls = document.querySelectorAll('button,[role="button"]');
+    const target = findToolbarSlot(controls) ?? findToolbarByIcon(controls);
     if (!target || target.toolbar === document.body) {
       ui.hideTooltip();
       ui.host.style.display = 'none';
       if (!ui.host.isConnected) document.body.append(ui.host);
       return;
     }
-    const before = target.slot;
-    const placed = before ? ui.host.nextSibling === before : ui.host.nextSibling === null;
-    if (ui.host.parentElement !== target.toolbar || !placed) {
+    if (ui.host.nextSibling !== target.slot) {
       ui.hideTooltip();
-      if (before) target.toolbar.insertBefore(ui.host, before);
-      else target.toolbar.append(ui.host);
+      target.toolbar.insertBefore(ui.host, target.slot);
     }
+    ui.host.style.setProperty(
+      '--pip-background',
+      getComputedStyle(target.settings).backgroundColor,
+    );
     ui.host.style.display = 'inline-block';
   }
 
