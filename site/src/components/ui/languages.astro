@@ -1,0 +1,33 @@
+---
+import Chevron from '@/components/ui/chevron.astro';
+import { LOCALES, textFor } from '@/i18n/locales';
+
+const { lang } = Astro.params;
+const t = textFor(lang);
+const nameOf = (locale: string) =>
+  new Intl.DisplayNames(locale, { type: 'language' }).of(locale) ?? locale;
+---
+
+<details class="group unfold mt-5">
+  <summary
+    class="inline-flex cursor-pointer list-none items-center gap-2 py-2.5 font-medium [&::-webkit-details-marker]:hidden"
+  >
+    {t.nav.language}: {nameOf(lang ?? 'en')}
+    <Chevron />
+  </summary>
+  <ul class="flex flex-wrap gap-x-6">
+    {LOCALES.map((locale) => (
+      <li>
+        <a
+          href={Astro.url.pathname.replace(`/${lang}/`, `/${locale}/`)}
+          hreflang={locale}
+          lang={locale}
+          aria-current={locale === lang ? 'page' : undefined}
+          class="aria-[current=page]:text-ink inline-block py-2.5 underline underline-offset-4 aria-[current=page]:no-underline"
+        >
+          {nameOf(locale)}
+        </a>
+      </li>
+    ))}
+  </ul>
+</details>

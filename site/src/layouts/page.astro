@@ -1,16 +1,19 @@
 ---
 import '@/styles/global.css';
+import { FALLBACK, LOCALES } from '@/i18n/locales';
 import icon from '../../../assets/logo/mark-small.svg?url';
 
 type Props = Readonly<{ title: string; description: string; hidden?: boolean }>;
 
 const { title, description, hidden = false } = Astro.props;
+const { lang } = Astro.params;
+const path = lang ? Astro.url.pathname.replace(`/${lang}/`, '/') : null;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const image = new URL('/og.png', Astro.site);
 ---
 
 <!doctype html>
-<html lang="en" class="text-ink bg-white font-sans">
+<html lang={lang ?? FALLBACK} class="text-ink bg-white font-sans">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -25,6 +28,14 @@ const image = new URL('/og.png', Astro.site);
     </style>
     <meta name="description" content={description}>
     {hidden ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    {path && !hidden && (
+      <Fragment>
+        {LOCALES.map((locale) => (
+          <link rel="alternate" hreflang={locale} href={new URL(`/${locale}${path}`, Astro.site)} />
+        ))}
+        <link rel="alternate" hreflang="x-default" href={new URL(path, Astro.site)} />
+      </Fragment>
+    )}
     <link rel="icon" type="image/svg+xml" href={icon}>
     <meta property="og:site_name" content="PiP for Instagram Calls">
     <meta property="og:title" content={title}>

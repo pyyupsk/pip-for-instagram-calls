@@ -4,13 +4,6 @@ const demo = document.querySelector<HTMLElement>('[data-demo]');
 const say = document.querySelector<HTMLElement>('[data-say]');
 const pop = document.querySelector<HTMLElement>('[data-pop]');
 
-const LINES = {
-  call: 'Click “Pop out” in the call.',
-  'call out': 'It is floating. Now open the other tab.',
-  other: 'The call is still going, but you cannot see it. Go back and pop it out.',
-  'other out': 'You switched tabs, and they are still there.',
-};
-
 if (demo && say && pop) {
   const tabs = demo.querySelectorAll<HTMLElement>('[data-show]');
 
@@ -19,7 +12,7 @@ if (demo && say && pop) {
 
     demo.dataset.tab = tab;
     for (const button of tabs) button.ariaPressed = String(button.dataset.show === tab);
-    say.textContent = LINES[out ? (`${tab} out` as const) : tab];
+    say.textContent = say.dataset[out ? (`${tab}Out` as const) : tab] ?? '';
   };
 
   for (const button of tabs) {

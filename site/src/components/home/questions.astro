@@ -1,48 +1,24 @@
 ---
 import Button from '@/components/ui/button.astro';
+import Chevron from '@/components/ui/chevron.astro';
+import { textFor } from '@/i18n/locales';
 import { STORE_URL } from '@/links';
 
-const QUESTIONS = [
-  {
-    question: 'Why is picture-in-picture not working in Instagram calls?',
-    answer:
-      'Instagram turns it off for the call video, together with the right-click menu. Chrome can still show that video in a small window, but the page has no button for it. This extension adds the button.',
-  },
-  {
-    question: 'I installed it and nothing changed',
-    answer:
-      'That is normal. The button only appears during a call, at the top right of the call page.',
-  },
-  {
-    question: 'Can it show a voice call?',
-    answer: 'No. The window shows video, so the other person’s camera has to be on.',
-  },
-  {
-    question: 'Can you see my calls?',
-    answer:
-      'No. Everything happens in your browser. The extension has no account and no tracking, and it sends nothing anywhere.',
-  },
-];
+const t = textFor(Astro.params.lang);
 ---
 
 <section class="py-20 lg:py-32">
   <div class="wrap grid gap-x-16 gap-y-10 md:grid-cols-5">
     <div class="md:col-span-2">
-      <h2 class="text-section mb-7 font-extrabold">Questions</h2>
-      <Button href={STORE_URL}>Add to Chrome</Button>
+      <h2 class="text-section mb-7 font-extrabold">{t.questions.title}</h2>
+      <Button href={STORE_URL}>{t.home.install}</Button>
     </div>
     <div class="border-line border-b md:col-span-3">
-      {QUESTIONS.map(({ question, answer }, index) => (
+      {t.questions.list.map(({ question, answer }, index) => (
         <details class="group unfold border-line border-t" open={index === 0}>
           <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-xl font-bold [&::-webkit-details-marker]:hidden">
             {question}
-            <svg
-              viewBox="0 0 24 24"
-              class="ease-settle size-6 shrink-0 fill-none stroke-current stroke-2 transition-transform duration-250 group-open:rotate-180 motion-reduce:transition-none"
-              aria-hidden="true"
-            >
-              <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"></path>
-            </svg>
+            <Chevron />
           </summary>
           <p class="text-mute max-w-2xl pb-5 text-pretty">{answer}</p>
         </details>

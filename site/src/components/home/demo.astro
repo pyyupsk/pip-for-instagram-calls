@@ -1,10 +1,13 @@
 ---
 import Window from '@/components/brand/window.astro';
+import { textFor } from '@/i18n/locales';
+
+const t = textFor(Astro.params.lang).demo;
 ---
 
 <section class="border-line border-t py-20 lg:py-32">
   <div class="wrap">
-    <h2 class="text-section mb-10 font-extrabold text-balance">Try it here</h2>
+    <h2 class="text-section mb-10 font-extrabold text-balance">{t.title}</h2>
     <div
       data-demo
       data-empty
@@ -18,7 +21,7 @@ import Window from '@/components/brand/window.astro';
           aria-pressed="true"
           class="text-ink-soft aria-pressed:bg-ink cursor-pointer rounded-t-xl px-4 pt-3 pb-3.5 text-base font-semibold aria-pressed:text-white"
         >
-          Video call
+          {t.call}
         </button>
         <button
           type="button"
@@ -26,7 +29,7 @@ import Window from '@/components/brand/window.astro';
           aria-pressed="false"
           class="text-ink-soft aria-pressed:text-ink cursor-pointer rounded-t-xl px-4 pt-3 pb-3.5 text-base font-semibold aria-pressed:bg-white"
         >
-          Another tab
+          {t.other}
         </button>
       </div>
       <div class="bg-ink relative h-96 group-data-[tab=other]:bg-white lg:h-140">
@@ -46,8 +49,8 @@ import Window from '@/components/brand/window.astro';
             ></path>
           </svg>
           <span class="grid *:col-start-1 *:row-start-1">
-            <span class="label-swap group-not-data-out:label-shown">Pop out</span>
-            <span class="label-swap group-data-out:label-shown">Put back</span>
+            <span class="label-swap group-not-data-out:label-shown">{t.popOut}</span>
+            <span class="label-swap group-data-out:label-shown">{t.putBack}</span>
           </span>
         </button>
         <div
@@ -69,7 +72,17 @@ import Window from '@/components/brand/window.astro';
         </div>
       </div>
     </div>
-    <p data-say role="status" class="mt-4 min-h-14 font-semibold">Click “Pop out” in the call.</p>
+    <p
+      data-say
+      data-call={t.sayCall}
+      data-call-out={t.sayCallOut}
+      data-other={t.sayOther}
+      data-other-out={t.sayOtherOut}
+      role="status"
+      class="mt-4 min-h-14 font-semibold"
+    >
+      {t.sayCall}
+    </p>
   </div>
 </section>
 

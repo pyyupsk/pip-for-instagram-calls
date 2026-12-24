@@ -2,13 +2,16 @@
 import Letters from '@/components/brand/letters.astro';
 import Window from '@/components/brand/window.astro';
 import Button from '@/components/ui/button.astro';
+import { textFor } from '@/i18n/locales';
 import { CHANGELOG_URL, PRIVACY_URL, SOURCE_URL, STORE_URL } from '@/links';
+
+const t = textFor(Astro.params.lang);
 ---
 
 <header class="wrap flex min-h-svh flex-col gap-6 pt-3.5 pb-11">
   <nav aria-label="Site" class="flex justify-end gap-6 font-medium">
-    <a href={CHANGELOG_URL} class="py-2.5 hover:underline">Changelog</a>
-    <a href={PRIVACY_URL} class="py-2.5 hover:underline">Privacy</a>
+    <a href={CHANGELOG_URL} class="py-2.5 hover:underline">{t.nav.changelog}</a>
+    <a href={PRIVACY_URL} class="py-2.5 hover:underline">{t.nav.privacy}</a>
     <a href={SOURCE_URL} class="py-2.5 hover:underline max-sm:hidden">GitHub</a>
   </nav>
   <div class="fit-wordmark relative mx-auto my-auto">
@@ -24,10 +27,11 @@ import { CHANGELOG_URL, PRIVACY_URL, SOURCE_URL, STORE_URL } from '@/links';
   </div>
   <div class="flex flex-wrap items-end justify-between gap-x-14 gap-y-7">
     <div class="max-w-xl">
-      <h1 class="text-title mb-4 font-extrabold text-balance">Switch tabs. They stay.</h1>
+      <h1 class="text-title mb-4 font-extrabold text-balance whitespace-pre-line">
+        {t.home.headline}
+      </h1>
       <p class="text-lead text-mute text-pretty">
-        PiP for Instagram Calls adds picture-in-picture to Instagram video calls. The call stays in
-        a small window on top of everything else you do.
+        {t.home.lead}
       </p>
     </div>
     <div class="relative grid gap-2.5 max-sm:w-full">
@@ -35,8 +39,8 @@ import { CHANGELOG_URL, PRIVACY_URL, SOURCE_URL, STORE_URL } from '@/links';
         data-perch
         class="pointer-events-none absolute right-0 bottom-full mb-2 aspect-42/31 w-32 max-sm:top-17 max-sm:bottom-auto max-sm:mb-0 max-sm:w-16"
       ></div>
-      <Button href={STORE_URL}>Add to Chrome</Button>
-      <p class="text-mute text-base">Free, for Chrome on a computer</p>
+      <Button href={STORE_URL}>{t.home.install}</Button>
+      <p class="text-mute text-base">{t.home.price}</p>
     </div>
   </div>
 </header>

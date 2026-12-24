@@ -3,14 +3,15 @@ import Window from '@/components/brand/window.astro';
 import Footer from '@/components/home/footer.astro';
 import Steps from '@/components/home/steps.astro';
 import Button from '@/components/ui/button.astro';
+import { LOCALES, textFor } from '@/i18n/locales';
 import Page from '@/layouts/page.astro';
+
+export const getStaticPaths = () => LOCALES.map((lang) => ({ params: { lang } }));
+
+const t = textFor(Astro.params.lang);
 ---
 
-<Page
-  title="Welcome to PiP for Instagram Calls | pip"
-  description="How to use the extension you installed."
-  hidden
->
+<Page title={`${t.welcome.title} | pip`} description={t.welcome.lead} hidden>
   <main>
     <div
       class="wrap grid min-h-svh place-content-center justify-items-center gap-6 py-16 text-center"
@@ -23,16 +24,15 @@ import Page from '@/layouts/page.astro';
           <Window class="w-full" />
         </div>
       </div>
-      <h1 class="text-title font-extrabold text-balance">Pip is ready to float</h1>
+      <h1 class="text-title font-extrabold text-balance">{t.welcome.headline}</h1>
       <p class="text-lead text-mute max-w-xl text-pretty">
-        PiP for Instagram Calls is installed. Start a video call on Instagram and look at the top
-        right corner. It works in tabs you already had open, so there is nothing to reload.
+        {t.welcome.lead}
       </p>
-      <Button href="https://www.instagram.com/direct/inbox/">Open Instagram</Button>
+      <Button href="https://www.instagram.com/direct/inbox/">{t.welcome.open}</Button>
     </div>
     <Steps />
   </main>
   <Footer />
 </Page>
 
-<script src="../components/welcome/float.ts"></script>
+<script src="../../components/welcome/float.ts"></script>

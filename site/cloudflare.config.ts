@@ -7,8 +7,8 @@ export default defineConfig({
     domains: ['pip.fasu.dev'],
     assets: {
       notFoundHandling: '404-page',
-      // Without this, a form sent from a browser gets a 405 from the static files.
-      runWorkerFirst: ['/goodbye/send/'],
+      // Without this, a browser gets a 404 or 405 from the static files at these addresses.
+      runWorkerFirst: ['/', '/welcome', '/welcome/', '/goodbye', '/goodbye/', '/goodbye/send/'],
     },
     env: {
       DB: bindings.d1({ name: 'pip-site', id: 'b58562ca-926c-489d-a599-5711d1b423f5' }),

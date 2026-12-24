@@ -4,8 +4,13 @@ import Footer from '@/components/home/footer.astro';
 import Hero from '@/components/home/hero.astro';
 import Questions from '@/components/home/questions.astro';
 import Steps from '@/components/home/steps.astro';
+import { LOCALES, textFor } from '@/i18n/locales';
 import Page from '@/layouts/page.astro';
 import { SOURCE_URL, STORE_URL } from '@/links';
+
+export const getStaticPaths = () => LOCALES.map((lang) => ({ params: { lang } }));
+
+const t = textFor(Astro.params.lang);
 
 const NAME = 'PiP for Instagram Calls';
 
@@ -16,7 +21,7 @@ const GRAPH = {
     {
       '@type': 'SoftwareApplication',
       name: NAME,
-      description: 'A Chrome extension that adds picture-in-picture to Instagram video calls.',
+      description: t.home.lead,
       applicationCategory: 'BrowserApplication',
       operatingSystem: 'Chrome',
       url: Astro.site,
@@ -28,10 +33,7 @@ const GRAPH = {
 };
 ---
 
-<Page
-  title="Picture in Picture for Instagram Video Calls | pip"
-  description="Add picture in picture to Instagram video calls in Chrome. The call stays in a small window on top of every tab and app. Free, with no account or tracking."
->
+<Page title={`${t.home.title} | pip`} description={t.home.description}>
   <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(GRAPH)} />
   <Hero />
   <main>

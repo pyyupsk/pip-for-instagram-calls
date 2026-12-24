@@ -1,6 +1,7 @@
 import { env } from 'cloudflare:workers';
 import type { APIRoute } from 'astro';
 import { DETAIL_LENGTH, REASONS } from '@/goodbye';
+import { FALLBACK, LOCALES } from '@/i18n/locales';
 
 export const prerender = false;
 
@@ -9,7 +10,11 @@ export const POST: APIRoute = async ({ request, redirect }) => {
   const reason = form.get('reason');
   const text = form.get('detail') ?? '';
   // A field can also hold a file.
-  if (typeof reason !== 'string' || typeof text !== 'string' || !Object.hasOwn(REASONS, reason)) {
+  if (
+    typeof reason !== 'string' ||
+    typeof text !== 'string' ||
+    !REASONS.some((known) => known === reason)
+  ) {
     return new Response('Go back and pick a reason.', { status: 400 });
   }
 
@@ -27,5 +32,7 @@ export const POST: APIRoute = async ({ request, redirect }) => {
     .bind(reason, detail)
     .run();
 
-  return redirect('/goodbye/thanks/', 303);
+  const lang = LOCALES.find((locale) => locale === form.get('lang')) ?? FALLBACK;
+
+  return redirect(`/${lang}/goodbye/thanks/`, 303);
 };

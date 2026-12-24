@@ -3,29 +3,31 @@ import Window from '@/components/brand/window.astro';
 import Footer from '@/components/home/footer.astro';
 import Button from '@/components/ui/button.astro';
 import { DETAIL_LENGTH, REASONS } from '@/goodbye';
+import { LOCALES, textFor } from '@/i18n/locales';
 import Page from '@/layouts/page.astro';
 import { STORE_URL } from '@/links';
+
+export const getStaticPaths = () => LOCALES.map((lang) => ({ params: { lang } }));
+
+const t = textFor(Astro.params.lang).goodbye;
 ---
 
-<Page
-  title="Goodbye from PiP for Instagram Calls | pip"
-  description="Say why you removed the extension, if you want to."
-  hidden
->
+<Page title={`${t.title} | pip`} description={t.question} hidden>
   <main class="wrap grid items-center gap-x-20 gap-y-12 py-16 md:grid-cols-2 lg:py-24">
     <div class="grid justify-items-start gap-6">
       <Window face="sad" class="w-40 lg:w-64" />
-      <h1 class="text-title font-extrabold text-balance">Pip has left the call</h1>
+      <h1 class="text-title font-extrabold text-balance whitespace-pre-line">{t.headline}</h1>
       <p class="text-lead text-mute text-pretty">
-        PiP for Instagram Calls is removed from Chrome. If that was a mistake, you can{' '}
-        <a href={STORE_URL} class="text-ink underline underline-offset-4">add it again</a>.
+        {t.lead}{' '}
+        <a href={STORE_URL} class="text-ink underline underline-offset-4">{t.restore}</a>
       </p>
     </div>
     <form method="post" action="/goodbye/send/" class="grid gap-7">
+      <input type="hidden" name="lang" value={Astro.params.lang}>
       <fieldset>
-        <legend class="mb-3 text-2xl font-extrabold tracking-tight">Why did you remove it?</legend>
+        <legend class="mb-3 text-2xl font-extrabold tracking-tight">{t.question}</legend>
         <div class="grid gap-2">
-          {Object.entries(REASONS).map(([value, label]) => (
+          {REASONS.map((value) => (
             <label class="press bg-fog hover:bg-line has-checked:bg-ink flex min-h-14 cursor-pointer items-center gap-4 rounded-2xl px-5 font-medium has-checked:text-white">
               <input
                 type="radio"
@@ -34,13 +36,13 @@ import { STORE_URL } from '@/links';
                 required
                 class="border-mute checked:border-leaf checked:bg-leaf ease-settle aspect-42/31 w-7 shrink-0 cursor-pointer appearance-none rounded-lg border-2 transition-transform duration-250 checked:scale-125 motion-reduce:transition-none forced-colors:appearance-auto"
               />
-              {label}
+              {t.reasons[value]}
             </label>
           ))}
         </div>
       </fieldset>
       <label class="grid gap-2 font-bold">
-        What happened? You can leave this empty.
+        {t.detail}
         <textarea
           name="detail"
           rows="3"
@@ -49,10 +51,9 @@ import { STORE_URL } from '@/links';
         ></textarea>
       </label>
       <div class="grid justify-items-start gap-4">
-        <Button>Send answer</Button>
+        <Button>{t.send}</Button>
         <p class="text-mute text-base text-pretty">
-          Only the reason, your text and the date are stored. Please leave out names and other
-          personal details.
+          {t.stored}
         </p>
       </div>
     </form>

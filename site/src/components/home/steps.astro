@@ -1,26 +1,15 @@
 ---
-const STEPS = [
-  {
-    title: 'Start a video call',
-    text: 'On instagram.com, in Chrome. The button is not there before the call starts.',
-  },
-  {
-    title: 'Click the button in the corner',
-    text: 'It is at the top right of the call, next to the settings.',
-  },
-  {
-    title: 'Go to any tab or app',
-    text: 'The video floats on top. Move it or resize it. Click again to put it back.',
-  },
-];
+import { textFor } from '@/i18n/locales';
+
+const t = textFor(Astro.params.lang).steps;
 ---
 
 <section class="bg-ink py-20 text-white lg:py-32">
   <div class="wrap grid items-center gap-x-20 gap-y-14 md:grid-cols-2">
     <div>
-      <h2 class="text-section mb-10 font-extrabold text-balance">How to pop it out</h2>
+      <h2 class="text-section mb-10 font-extrabold text-balance">{t.title}</h2>
       <ol class="grid gap-8">
-        {STEPS.map(({ title, text }, index) => (
+        {t.list.map(({ title, text }, index) => (
           <li class="flex gap-5">
             <span class="text-mute-on-ink text-2xl font-extrabold tabular-nums" aria-hidden="true">
               {index + 1}
@@ -75,8 +64,7 @@ const STEPS = [
         </span>
       </div>
       <figcaption class="text-mute-on-ink mt-auto w-full">
-        The top right corner of a call. The first button is the one this extension adds. In a real
-        call it matches the others.
+        {t.caption}
       </figcaption>
     </figure>
   </div>
