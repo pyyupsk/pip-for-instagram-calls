@@ -1,7 +1,12 @@
 ---
-type Props = Readonly<{ class?: string }>;
+type Props = Readonly<{ class?: string; sad?: boolean }>;
 
-const { class: className } = Astro.props;
+const { class: className, sad = false } = Astro.props;
+
+const SMILE =
+  'M112.4 106A6.24 6.24 0 0 0 103.82 115.36A37.44 37.44 0 0 0 152.18 115.36A6.24 6.24 0 0 0 143.6 106A24.96 24.96 0 0 1 112.4 106Z';
+const FROWN =
+  'M112.4 126.36A6.24 6.24 0 0 1 103.82 117A37.44 37.44 0 0 1 152.18 117A6.24 6.24 0 0 1 143.6 126.36A24.96 24.96 0 0 0 112.4 126.36Z';
 ---
 
 <svg viewBox="44 30 168 124" class={className} aria-hidden="true">
@@ -11,10 +16,7 @@ const { class: className } = Astro.props;
       <rect x="97" y="60" width="20" height="34" rx="10"></rect>
       <rect x="139" y="60" width="20" height="34" rx="10"></rect>
     </g>
-    <path
-      class="mouth group-data-out:opacity-0"
-      d="M112.4 106A6.24 6.24 0 0 0 103.82 115.36A37.44 37.44 0 0 0 152.18 115.36A6.24 6.24 0 0 0 143.6 106A24.96 24.96 0 0 1 112.4 106Z"
-    ></path>
+    <path class="mouth group-data-out:opacity-0" d={sad ? FROWN : SMILE}></path>
     <path
       class="mouth scale-75 opacity-0 group-data-out:scale-100 group-data-out:opacity-100"
       d="M106 103H150A5 5 0 0 1 155 108A27 24 0 0 1 101 108A5 5 0 0 1 106 103Z"

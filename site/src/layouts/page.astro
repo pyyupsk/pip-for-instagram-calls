@@ -2,10 +2,11 @@
 import '@/styles/global.css';
 import icon from '../../../assets/logo/mark-small.svg?url';
 
-type Props = Readonly<{ title: string; description: string }>;
+type Props = Readonly<{ title: string; description: string; hidden?: boolean }>;
 
-const { title, description } = Astro.props;
+const { title, description, hidden = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const image = new URL('/og.png', Astro.site);
 ---
 
 <!doctype html>
@@ -15,12 +16,21 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{title}</title>
     <meta name="description" content={description}>
-    <link rel="canonical" href={canonical}>
+    {hidden ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <link rel="icon" type="image/svg+xml" href={icon}>
     <meta property="og:title" content={title}>
     <meta property="og:description" content={description}>
     <meta property="og:url" content={canonical}>
     <meta property="og:type" content="website">
+    <meta property="og:image" content={image}>
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta
+      property="og:image:alt"
+      content="The word pip, with a smiling video window as the dot of the i"
+    >
+    <meta name="twitter:card" content="summary_large_image">
+    <slot name="head" />
   </head>
   <body class="text-lg">
     <slot />
