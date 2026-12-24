@@ -5,17 +5,26 @@ import Hero from '@/components/home/hero.astro';
 import Questions from '@/components/home/questions.astro';
 import Steps from '@/components/home/steps.astro';
 import Page from '@/layouts/page.astro';
-import { STORE_URL } from '@/links';
+import { SOURCE_URL, STORE_URL } from '@/links';
 
-const APP = {
+const NAME = 'PiP for Instagram Calls';
+
+const GRAPH = {
   '@context': 'https://schema.org',
-  '@type': 'SoftwareApplication',
-  name: 'PiP for Instagram Calls',
-  applicationCategory: 'BrowserApplication',
-  operatingSystem: 'Chrome',
-  url: Astro.site,
-  installUrl: STORE_URL,
-  offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' },
+  '@graph': [
+    { '@type': 'WebSite', name: NAME, alternateName: 'pip', url: Astro.site },
+    {
+      '@type': 'SoftwareApplication',
+      name: NAME,
+      description: 'A Chrome extension that adds picture-in-picture to Instagram video calls.',
+      applicationCategory: 'BrowserApplication',
+      operatingSystem: 'Chrome',
+      url: Astro.site,
+      installUrl: STORE_URL,
+      sameAs: [STORE_URL, SOURCE_URL],
+      offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' },
+    },
+  ],
 };
 ---
 
@@ -23,7 +32,7 @@ const APP = {
   title="Picture in Picture for Instagram Video Calls | pip"
   description="Add picture in picture to Instagram video calls in Chrome. The call stays in a small window on top of every tab and app. Free, with no account or tracking."
 >
-  <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(APP)} />
+  <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(GRAPH)} />
   <Hero />
   <main>
     <Demo />

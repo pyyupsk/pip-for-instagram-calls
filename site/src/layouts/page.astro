@@ -26,6 +26,7 @@ const image = new URL('/og.png', Astro.site);
     <meta name="description" content={description}>
     {hidden ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <link rel="icon" type="image/svg+xml" href={icon}>
+    <meta property="og:site_name" content="PiP for Instagram Calls">
     <meta property="og:title" content={title}>
     <meta property="og:description" content={description}>
     <meta property="og:url" content={canonical}>
