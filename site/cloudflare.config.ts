@@ -8,7 +8,7 @@ export default defineConfig({
     assets: {
       notFoundHandling: '404-page',
       // Without this, a form sent from a browser gets a 405 from the static files.
-      runWorkerFirst: ['/goodbye/send'],
+      runWorkerFirst: ['/goodbye/send/'],
     },
     env: {
       DB: bindings.d1({ name: 'pip-site', id: 'b58562ca-926c-489d-a599-5711d1b423f5' }),
